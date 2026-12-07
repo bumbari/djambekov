@@ -1,3 +1,12 @@
+Deprecated, no macron symbols here, see nf_resources.docx for the up-to-date list
+
+
+ā	0101	Ā	0100
+ē	0113	Ē	0112
+ī	012B	Ī	012A
+ō	014D	Ō	014C
+ū	016B	Ū	016A
+
 Словарь к сборнику "Нохчийн фольклор".
 
 Ага (аганаш) (ду) - колыбель
