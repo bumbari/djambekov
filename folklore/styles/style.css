@@ -1,36 +1,5 @@
-.p_grid_image {
-	width: 45%;
-	float: left;
-}
-.p_grid_title {
-	width: 50%;
-	float: right;
-}
-.p_img {
-	width: 100%;
-}
-.p_number {
-	text-align: center;
-	font-weight: bold;
-}
-.p_title {
-	text-align: center;
-	font-weight: bold;
-}
-.p_subtitle {
-	font-weight: 600;
-	text-align: center;
-}
 .p_newline {
 	clear: both;
-}
-.hr_newline {
-	width: 30%; 
-	align: center;
-}
-
-.gold_metallic {
-	color: #D4AF37;
 }
 .header_img {
 	float: left;
