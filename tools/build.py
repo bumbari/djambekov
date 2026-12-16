@@ -111,7 +111,11 @@ def prose_panel(p, l, ents, G, used):
         else:
             h = fmt(para)
         out.append(f'<p>{h}</p>')
-    if p.get("sign", {}).get(l):
+    note = p.get('note')
+    if l == 'ce' and note:
+        lab = f' (варианты {note["range"]})' if note.get('range') else ''
+        out.append(f'<details class="note"><summary>Источник записи / Source{lab}</summary><p>{fmt(note["text"])}</p></details>')
+    elif p.get("sign", {}).get(l):
         out.append(f'<p class="sign">{fmt(p["sign"][l])}</p>')
     if l == 'ce':
         if p.get('summary_only'):
