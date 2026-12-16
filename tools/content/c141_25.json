@@ -1,0 +1,23 @@
+{
+ "id": "c141_25",
+ "kind": "prose",
+ "parent": "c141",
+ "summary_only": true,
+ "title": {
+  "ce": "БӀАЬСТЕНАН ЮЬХХЬЕХЬ ПОЛЛА БАЙЧА, ОЛУШ ДОЛУ ДЕШНАШ",
+  "ru": "Слова, произносимые при виде бабочки в начале весны",
+  "en": "Words Said at the Sight of a Butterfly in Early Spring"
+ },
+ "paras": {
+  "ce": [
+   "Полла бай - сан дегӀ дай,",
+   "Полла бай - сан дегӀ дай."
+  ],
+  "ru": [
+   "Весенняя приговорка, которую произносят при виде первых бабочек."
+  ],
+  "en": [
+   "A springtime saying for when the first butterflies appear."
+  ]
+ }
+}

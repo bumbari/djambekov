@@ -1,0 +1,23 @@
+{
+ "id": "c141_26",
+ "kind": "prose",
+ "parent": "c141",
+ "summary_only": true,
+ "title": {
+  "ce": "ЛАЬХЬА ГИЧА, ОЛУШ ДОЛУ ДЕШНАШ",
+  "ru": "Слова, произносимые при виде змеи",
+  "en": "Words Said at the Sight of a Snake"
+ },
+ "paras": {
+  "ce": [
+   "Хьан бос, сан бос цхьаъ бац!",
+   "Хьан бос, сан бос цхьаъ бац!"
+  ],
+  "ru": [
+   "Детская приговорка при виде змеи."
+  ],
+  "en": [
+   "A children’s chant for seeing a snake."
+  ]
+ }
+}

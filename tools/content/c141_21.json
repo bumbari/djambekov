@@ -1,0 +1,23 @@
+{
+ "id": "c141_21",
+ "kind": "prose",
+ "parent": "c141",
+ "summary_only": true,
+ "title": {
+  "ce": "БЕРАША, ЛИЙЧИНА А ДЕВЛЛА, ХИ ЧУЬРА ХЬАЛАДЕВЛЧА, ОЛУШ\nДОЛУ ДЕШНАШ",
+  "ru": "Слова, произносимые детьми, когда они выходят из воды после купания",
+  "en": "Words Said When Getting Out of the Water After Bathing"
+ },
+ "paras": {
+  "ce": [
+   "Суна тӀера хи дожийта,",
+   "Лаьхьана тӀера чкъор дожийта."
+  ],
+  "ru": [
+   "Приговорка для выхода из воды после купания."
+  ],
+  "en": [
+   "A saying for leaving the water after bathing."
+  ]
+ }
+}
