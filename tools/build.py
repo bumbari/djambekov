@@ -207,8 +207,14 @@ def main():
                 lis.append(f'<li><a href="./{c}.html"><span class="t-ce" lang="ce">{esc(t["ce"])}</span>'
                            f'<span class="t-tr"><span lang="ru">{esc(t["ru"])}</span><span lang="en">{esc(t["en"])}</span></span></a></li>')
             t = p['title']
+            notes = []
+            for l, n in LANGS:
+                paragraphs = p.get('notes', {}).get(l, [])
+                if paragraphs:
+                    notes.append(f'<div class="toc-notes" lang="{l}"><p class="lang-tag">{n}</p>'
+                                 + ''.join(f'<p>{fmt(para)}</p>' for para in paragraphs) + '</div>')
             body = (f'<h1 class="title" lang="ce">{esc(t["ce"])}</h1><p class="sub" lang="ru">{esc(t["ru"])}</p>'
-                    f'<p class="sub" lang="en">{esc(t["en"])}</p><ol class="toc">{"".join(lis)}</ol>')
+                    f'<p class="sub" lang="en">{esc(t["en"])}</p>{"".join(notes)}<ol class="toc">{"".join(lis)}</ol>')
         else:
             tabs = ''.join(f'<button type="button" role="tab" id="t-{l}" data-l="{l}" aria-controls="p-{l}" lang="{l}">{n}</button>'
                            for l, n in LANGS)
