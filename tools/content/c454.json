@@ -1,0 +1,20 @@
+{
+ "id": "c454",
+ "kind": "toc",
+ "parent": null,
+ "summary_only": true,
+ "title": {
+  "ce": "Лирика",
+  "ru": "Лирика",
+  "en": "Lyrics"
+ },
+ "children": [
+  "c454_00",
+  "c457",
+  "c471",
+  "c488",
+  "c490",
+  "c493",
+  "c498"
+ ]
+}

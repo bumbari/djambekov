@@ -6,6 +6,8 @@ Usage:  python3 tools/build.py        (run from the site root, next to folklore/
 Add a page:  put tools/content/<id>.json next to the others (see c005_01.json for songs,
 c003.json for prose), add its id to "order" in content/book.json, add glossary entries
 (page = the id) to glossary.json, run the script.
+
+Numbered song collections can set a localized "item_label" to replace "Вариант".
 """
 import json, re, html, pathlib
 
@@ -75,7 +77,8 @@ def songs_panel(p, l, ents, G, used):
         if n:
             title = v.get('title', {}).get(l)
             caption = f' <span class="variant-title" lang="{l}">{esc(title)}</span>' if title else ''
-            out.append(f'<h2 class="vn"><span class="vh">Вариант </span>{n}{caption}</h2>')
+            label = p.get('item_label', {}).get(l, 'Вариант')
+            out.append(f'<h2 class="vn"><span class="vh">{esc(label)} </span>{n}{caption}</h2>')
         ids = []
         for st in v[l]:
             lines = []
