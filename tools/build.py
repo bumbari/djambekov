@@ -73,7 +73,9 @@ def songs_panel(p, l, ents, G, used):
         n = v['n']
         out.append(f'<article class="song" id="{l}-v{n or 0}">')
         if n:
-            out.append(f'<h2 class="vn"><span class="vh">Вариант </span>{n}</h2>')
+            title = v.get('title', {}).get(l)
+            caption = f' <span class="variant-title" lang="{l}">{esc(title)}</span>' if title else ''
+            out.append(f'<h2 class="vn"><span class="vh">Вариант </span>{n}{caption}</h2>')
         ids = []
         for st in v[l]:
             lines = []
