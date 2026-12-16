@@ -106,7 +106,8 @@ def prose_panel(p, l, ents, G, used):
         else:
             h = fmt(para)
         out.append(f'<p>{h}</p>')
-    out.append(f'<p class="sign">{fmt(p["sign"][l])}</p>')
+    if p.get("sign", {}).get(l):
+        out.append(f'<p class="sign">{fmt(p["sign"][l])}</p>')
     if l == 'ce':
         out.append(vocab(ids, G))
         used.update(ids)
