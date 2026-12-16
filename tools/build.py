@@ -109,11 +109,13 @@ def prose_panel(p, l, ents, G, used):
     if p.get("sign", {}).get(l):
         out.append(f'<p class="sign">{fmt(p["sign"][l])}</p>')
     if l == 'ce':
+        if p.get('summary_only'):
+            ids.extend(e['id'] for e in ents)
         out.append(vocab(ids, G))
         used.update(ids)
     return ''.join(out)
 
-def head(title, desc, path, depth_css='./styles/style.css'):
+def head(title, desc, path, depth_css='./styles/style.css', default_lang='ce'):
     url = f'{BASE}/folklore/{path}'
     return f'''<!DOCTYPE html>
 <html lang="ru">
@@ -137,7 +139,7 @@ def head(title, desc, path, depth_css='./styles/style.css'):
 <meta property="og:image:type" content="image/png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="{BASE}/og-image.png">
-<script>(function(){{var d=document.documentElement,l=location.hash.slice(1);d.classList.add('js');if(!/^(ce|ru|en)$/.test(l)){{try{{l=localStorage.getItem('lang')}}catch(e){{}}}}if(!/^(ce|ru|en)$/.test(l))l='ce';d.dataset.lang=l}})()</script>
+<script>(function(){{var d=document.documentElement,l=location.hash.slice(1);d.classList.add('js');if(!/^(ce|ru|en)$/.test(l)){{try{{l=localStorage.getItem('lang')}}catch(e){{}}}}if(!/^(ce|ru|en)$/.test(l))l='{default_lang}';d.dataset.lang=l}})()</script>
 <link rel="stylesheet" href="{depth_css}">
 <script src="./scripts/main.js" defer></script>
 </head>
@@ -193,8 +195,11 @@ def main():
         crumbs.append(f'<span lang="ce" aria-current="page">{esc(p["title"]["ce"])}</span>')
         ents = [e for e in G if e['page'] == pid]
         used = set()
-        desc = (f'{p["title"]["ru"]}. Чеченский фольклор из сборника Ш.А. Джамбекова: оригинал, '
-                f'переводы на русский и английский, слова для запоминания.')
+        if p.get('summary_only'):
+            desc = f'{p["title"]["ru"]}. Краткое содержание на русском и английском языках.'
+        else:
+            desc = (f'{p["title"]["ru"]}. Чеченский фольклор из сборника Ш.А. Джамбекова: оригинал, '
+                    f'переводы на русский и английский, слова для запоминания.')
         if p['kind'] == 'toc':
             lis = []
             for c in p['children']:
@@ -221,7 +226,8 @@ def main():
             data = {i: {k: GI[i][k] for k in ('hw', 'pl', 'cls', 'ru', 'en') if k in GI[i]} for i in sorted(used)}
             gl = f'<script type="application/json" id="gl">{json.dumps(data, ensure_ascii=False)}</script>'
         (OUT / f'{pid}.html').write_text(
-            head(p['title']['ce'], desc, pid) + chrome(pid, crumbs, body, pg, gl), encoding='utf-8')
+            head(p['title']['ce'], desc, pid, default_lang='en' if p.get('summary_only') else 'ce')
+            + chrome(pid, crumbs, body, pg, gl), encoding='utf-8')
         print('built', pid, f'({len(used)} glossary words)')
     # book index
     top, last = [], None
