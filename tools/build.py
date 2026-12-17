@@ -246,7 +246,10 @@ def main():
         print('built', pid, f'({len(used)} glossary words)')
     # book index
     top, last = [], None
+    visible_toc = set(book['toc_ids'])
     for it in book['toc']:
+        if it['id'] not in visible_toc:
+            continue
         if it['child'] and last is not None:
             last['kids'].append(it)
         else:
@@ -259,10 +262,7 @@ def main():
     lis = []
     for it in top:
         kids = ''
-        if it['id'] in pages and pages[it['id']]['kind'] == 'toc':
-            kids = '<ul>' + ''.join(f'<li><a lang="ce" href="./{c}.html">{esc(titles[c])}</a></li>'
-                                    for c in pages[it['id']]['children']) + '</ul>'
-        elif it['kids']:
+        if it['kids']:
             kids = '<ul>' + ''.join(f'<li>{entry(k)}</li>' for k in it['kids']) + '</ul>'
         lis.append(f'<li>{entry(it)}{kids}</li>')
     col = ''.join(f'<p>{fmt(x)}</p>' for x in book['colophon'])
