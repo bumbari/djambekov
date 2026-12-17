@@ -148,7 +148,7 @@ def head(title, desc, path, depth_css='./styles/style.css', default_lang='ce'):
 <meta property="og:image:type" content="image/png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="{BASE}/og-image.png">
-<script>(function(){{var d=document.documentElement,l=location.hash.slice(1);d.classList.add('js');if(!/^(ce|ru|en)$/.test(l)){{try{{l=localStorage.getItem('lang')}}catch(e){{}}}}if(!/^(ce|ru|en)$/.test(l))l='{default_lang}';d.dataset.lang=l}})()</script>
+<script>(function(){{var d=document.documentElement,l=location.hash.slice(1);d.classList.add('js');if(!/^(ce|ru|en)$/.test(l))l='{default_lang}';d.dataset.lang=l}})()</script>
 <link rel="stylesheet" href="{depth_css}">
 <script src="./scripts/main.js" defer></script>
 </head>
@@ -241,7 +241,7 @@ def main():
             data = {i: {k: GI[i][k] for k in ('hw', 'pl', 'cls', 'ru', 'en') if k in GI[i]} for i in sorted(used)}
             gl = f'<script type="application/json" id="gl">{json.dumps(data, ensure_ascii=False)}</script>'
         (OUT / f'{pid}.html').write_text(
-            head(p['title']['ce'], desc, pid, default_lang='en' if p.get('summary_only') else 'ce')
+            head(p['title']['ce'], desc, pid, default_lang='ce')
             + chrome(pid, crumbs, body, pg, gl), encoding='utf-8')
         print('built', pid, f'({len(used)} glossary words)')
     # book index

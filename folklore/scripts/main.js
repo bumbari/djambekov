@@ -2,24 +2,23 @@
   var d = document.documentElement;
   var tabs = [].slice.call(document.querySelectorAll('[role=tab]'));
 
-  function setLang(l, store) {
+  function setLang(l) {
     d.dataset.lang = l;
     tabs.forEach(function (t) {
       var on = t.dataset.l === l;
       t.setAttribute('aria-selected', on);
       t.tabIndex = on ? 0 : -1;
     });
-    if (store) { try { localStorage.setItem('lang', l); } catch (e) {} }
   }
   if (tabs.length) {
-    setLang(d.dataset.lang || 'ce', false);
+    setLang(d.dataset.lang || 'ce');
     tabs.forEach(function (t, i) {
-      t.addEventListener('click', function () { setLang(t.dataset.l, true); });
+      t.addEventListener('click', function () { setLang(t.dataset.l); });
       t.addEventListener('keydown', function (e) {
         var j = e.key === 'ArrowRight' ? i + 1 : e.key === 'ArrowLeft' ? i - 1 : null;
         if (j === null) return;
         j = (j + tabs.length) % tabs.length;
-        tabs[j].focus(); setLang(tabs[j].dataset.l, true); e.preventDefault();
+        tabs[j].focus(); setLang(tabs[j].dataset.l); e.preventDefault();
       });
     });
   }
