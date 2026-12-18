@@ -276,7 +276,6 @@ def main():
     col = ''.join(f'<p>{fmt(x)}</p>' for x in book['colophon'])
     body = ('<h1 class="title" lang="ce">Нохчийн фольклор</h1>'
             '<p class="sub">Сборник Ш.А. Джамбекова. Оригинал, переводы на русский и английский, слова для запоминания.</p>'
-            '<p class="legend">Разделы серым цветом появятся позже.</p>'
             f'<ul class="toc book">{"".join(lis)}</ul>'
             f'<details class="note"><summary>Выходные данные книги</summary><div class="colophon">{col}</div></details>')
     desc = ('Чеченский фольклор: сборник Ш.А. Джамбекова (Грозный, 1990). '
