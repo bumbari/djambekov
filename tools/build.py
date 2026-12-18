@@ -67,7 +67,7 @@ def vocab(ids, G):
                     f'<span lang="en" class="en">{esc(e["en"])}</span></dd></div>')
     if not rows:
         return ''
-    return ('<details class="vocab" open><summary>Слова / Words</summary><dl>' + ''.join(rows) + '</dl></details>')
+    return ('<details class="vocab"><summary>Слова / Words</summary><dl>' + ''.join(rows) + '</dl></details>')
 
 def songs_panel(p, l, ents, G, used):
     out = []
