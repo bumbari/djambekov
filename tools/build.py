@@ -28,8 +28,10 @@ def qa(s):
     return html.escape(s, quote=True)
 
 def fmt(s):
-    """Escape text and keep letter+macron clusters in one (system) font."""
-    return re.sub('([А-Яа-яЁё\u04c0])\u0304', lambda m: f'<span class="lv">{m.group(1)}\u0304</span>', esc(s))
+    """Escape text, preserve line breaks, and keep letter+macron clusters in one (system) font."""
+    s = s.replace('\r\n', '\n').replace('\r', '\n')
+    escaped = esc(s).replace('\n', '<br>\n')
+    return re.sub('([А-Яа-яЁё\u04c0])\u0304', lambda m: f'<span class="lv">{m.group(1)}\u0304</span>', escaped)
 
 def mark(line, ents):
     """Wrap glossary words of a Chechen line. Returns (html, [entry ids in order])."""
