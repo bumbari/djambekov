@@ -104,13 +104,19 @@ def songs_panel(p, l, ents, G, used):
 
 def prose_panel(p, l, ents, G, used):
     out, ids = [], []
-    for para in p['paras'][l]:
+    paras = p['paras'][l]
+    source_note = None
+    if l == 'ce' and p.get('parent') == 'c209':
+        paras, source_note = paras[:-1], paras[-1]
+    for para in paras:
         if l == 'ce':
             h, i = mark(para, ents)
             ids += i
         else:
             h = fmt(para)
         out.append(f'<p>{h}</p>')
+    if source_note is not None:
+        out.append(f'<details class="note"><summary>Источник записи / Source</summary><p>{fmt(source_note)}</p></details>')
     note = p.get('note')
     if l == 'ce' and note:
         lab = f' (варианты {note["range"]})' if note.get('range') else ''
