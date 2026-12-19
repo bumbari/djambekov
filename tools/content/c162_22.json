@@ -3,6 +3,7 @@
  "kind": "prose",
  "parent": "c162",
  "summary_only": true,
+ "ru_full": true,
  "title": {
   "ce": "НЕӀ",
   "ru": "Дверь",
@@ -16,7 +17,8 @@
    "*Вон (диал.)"
   ],
   "ru": [
-   "В давние времена для защиты дома вместо двери использовали звериную шкуру. Предание объясняет название двери словом «неӀ» — «кожа»."
+   "В прежние времена люди жили бедно: без окон и без дверной коробки в доме. На дверь, чтобы в доме не было холодно, прибивали шкуру животного.",
+   "Поэтому и сейчас дверь называют «неӀ» (кожа/шкура)."
   ],
   "en": [
    "Long ago, people used animal hide instead of a door to keep their homes warm. The tale connects the Chechen word for door with the word for skin."

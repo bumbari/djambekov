@@ -212,7 +212,10 @@ def main():
         crumbs.append(f'<span lang="ce" aria-current="page">{esc(p["title"]["ce"])}</span>')
         ents = [e for e in G if e['page'] == pid]
         used = set()
-        if p.get('summary_only'):
+        if p.get('ru_full'):
+            desc = (f'{p["title"]["ru"]}. Чеченский фольклор из сборника Ш.А. Джамбекова: оригинал, '
+                    f'русский перевод, краткое содержание на английском языке.')
+        elif p.get('summary_only'):
             desc = f'{p["title"]["ru"]}. Краткое содержание на русском и английском языках.'
         else:
             desc = (f'{p["title"]["ru"]}. Чеченский фольклор из сборника Ш.А. Джамбекова: оригинал, '
