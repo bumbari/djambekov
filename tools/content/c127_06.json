@@ -4,6 +4,7 @@
  "parent": "c127",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ВУОНАХ КХИЙРИНАРГ",
   "ru": "Тот, кто страшился беды",
@@ -39,7 +40,19 @@
    "Так падишах вновь обрел своих потерянных сыновей. Они поехали, забрали свою мать из чужого дворца, вернули ей честное имя царицы и зажили в великом счастье и покое."
   ],
   "en": [
-   "A padishah fears a foretold disaster and loses his wife and sons. When his grown sons return, they discover their origins and restore their mother’s good name."
+   "Once there lived a padishah. And it was predicted to him: \"Perform your prayers diligently! You are to go through a great shock and misfortune.\" The padishah, mortally afraid of this great misfortune, began zealously to perform lamaz (prayers).",
+   "He grew old, but his fear did not leave him, and he prayed even more fervently around the clock. In time he grew quite poor, losing his kingdom and throne. All he had left were his two sons and his faithful wife. And then, gathering his family, he set out to beg alms through the world.",
+   "They wandered like this, begging for alms, and one day, when they were passing through a forest, a fierce wolf dragged off his elder son.",
+   "The old man, still fearing the great misfortune to come, thought: \"This is not yet the terrible misfortune I was warned about, it is only a small calamity,\" and went on praying.",
+   "Some time later, when they were crossing a turbulent river, his second son was swept away by the current.",
+   "But even after this the old man assured himself: \"I still have to go through the true great misfortune, and the loss of my sons is only the prelude to it,\" and still prayed fervently.",
+   "He wandered with his wife, begging alms, and they came to the lands of another padishah, who took pity on them and said: \"Rather than wander like this, stay with me in the palace as servants.\" They agreed to his offer. The former padishah's wife set about washing linen, and did it so skilfully that the local ruler's wife was greatly struck by her noble manners and cleanliness. She showed the servant to her husband the padishah, and they decided to keep the woman at court, and let her husband go.",
+   "And the old man was left quite alone, continuing to wander.",
+   "At that time in a neighbouring state the padishah died, and the people had to choose a new ruler. In their main temple (tower) lived a sacred bird. On whose head this bird alighted, him the people proclaimed their padishah. As soon as the bird was released, it flew straight to this old beggar and alighted on his head. The people caught the bird and released it a second time, but it again settled on the head of the beggar traveller. Then the bird was shut in a cage, but it managed to peck a hole, broke out and for the third time alighted on the old man's head.",
+   "And then the people unanimously proclaimed him their new padishah. Having become ruler, he wondered whom to send to find and bring back his lawful wife. Two young warriors answered his call.",
+   "When the padishah asked what families they came from, one answered that as a child he had been dragged off by a wolf, and the other told how he had been carried off by a river current.",
+   "So the padishah found his lost sons again. They went, took their mother from the foreign palace, restored to her the honourable name of queen and lived in great happiness and peace."
   ]
- }
+ },
+ "en_from_ru": true
 }

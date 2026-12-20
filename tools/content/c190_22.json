@@ -4,6 +4,7 @@
  "parent": "c190",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "КЪИНХЬЕГАМ",
   "ru": "Труд",
@@ -45,7 +46,22 @@
    "15. Под лежачий камень вода не течет."
   ],
   "en": [
-   "Proverbs about work, diligence, and earned results."
+   "1. Laziness in summer is hardship in winter.",
+   "2. A summer day feeds a winter month.",
+   "3. To work is one labour; not to work is two labours.",
+   "4. Rather than beg for alms, it is more honourable to become a shepherd.",
+   "5. What is sown cannot fail to grow.",
+   "6. If you have not climbed the slope, you will not reach the terrace.",
+   "7. Without effort you cannot even pull a fish out of the water.",
+   "8. White hands love what others have laboured over.",
+   "9. The sweetest thing in the world is honest labour.",
+   "10. Do not covet another's goods; let your own hands work.",
+   "11. What you sowed at ploughing you found at threshing.",
+   "12. The fly that sat on the ox's horn said, \"I am coming from ploughing.\"",
+   "13. Do not flinch from work because it is hard, and do not abandon it because it is easy.",
+   "14. The sheep of the shepherd who rose early bore twins.",
+   "15. Water does not flow under a lying stone."
   ]
- }
+ },
+ "en_from_ru": true
 }

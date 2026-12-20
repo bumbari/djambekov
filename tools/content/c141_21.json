@@ -4,6 +4,7 @@
  "parent": "c141",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "БЕРАША, ЛИЙЧИНА А ДЕВЛЛА, ХИ ЧУЬРА ХЬАЛАДЕВЛЧА, ОЛУШ\nДОЛУ ДЕШНАШ",
   "ru": "Слова, произносимые детьми, когда они выходят из воды после купания",
@@ -19,7 +20,9 @@
    "Пусть со змеи шкура упадет."
   ],
   "en": [
-   "A saying for leaving the water after bathing."
+   "May the water fall off me,",
+   "May the skin fall off the snake."
   ]
- }
+ },
+ "en_from_ru": true
 }

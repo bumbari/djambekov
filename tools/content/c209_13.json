@@ -4,6 +4,7 @@
  "parent": "c209",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "САРДАМАШ",
   "ru": "Проклятия",
@@ -22,7 +23,10 @@
    "3. Если надеть брюки поверх обуви — говорят, это станет проклятием."
   ],
   "en": [
-   "Signs concerning curses and the fulfillment of ill wishes."
+   "1. If firewood is laid the wrong way round (with the wrong side up), they say the wood is asking for curses until it burns.",
+   "2. A curse sent by a sister who has no brother, they say, comes true.",
+   "3. If you pull your trousers on over your shoes, they say it will become a curse."
   ]
- }
+ },
+ "en_from_ru": true
 }

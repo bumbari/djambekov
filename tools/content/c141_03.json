@@ -4,6 +4,7 @@
  "parent": "c141",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ТӀЕХБЕТТАМ",
   "ru": "Дразнилка",
@@ -39,7 +40,19 @@
    "Я стою перед тобой."
   ],
   "en": [
-   "A short teasing rhyme uses playful words and rhythm to poke fun at someone."
+   "Someone teased:",
+   "\"When a plague falls on mice,",
+   "It turns into a bat,",
+   "When a plague falls on birds,",
+   "It turns into a mouse.",
+   "You walking creature,",
+   "Get lost!\"",
+   "They answered him:",
+   "\"Though I am ugly as a mouse,",
+   "Though I am small as a ball,",
+   "With a full heart in my breast",
+   "I stand before you.\""
   ]
- }
+ },
+ "en_from_ru": true
 }

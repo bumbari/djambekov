@@ -4,6 +4,7 @@
  "parent": "c190",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ДОГЦӀЕНАЛЛА",
   "ru": "Искренность",
@@ -17,7 +18,8 @@
    "1. Из глаз, плакавших от всей души, пошла кровь."
   ],
   "en": [
-   "Proverbs about sincerity and honesty in words and actions."
+   "1. Blood came from the eyes that wept with all their heart."
   ]
- }
+ },
+ "en_from_ru": true
 }

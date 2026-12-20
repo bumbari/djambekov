@@ -4,6 +4,7 @@
  "parent": "c202",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "СТОЬМЕХ, ХАССТОЬМЕХ, ДУУШ-МОЛУШ ДОЛЧУ СУРСАТЕХ ЛАЬЦНА ДЕРШ",
   "ru": "О фруктах, овощах и продуктах питания",
@@ -33,7 +34,16 @@
    "64. Отгадай загадку: ложится в землю, встает к небу, пока тело не увянет?\n(кукуруза)"
   ],
   "en": [
-   "Riddles about fruits, vegetables, and food."
+   "56. Guess the riddle: one head, nine ears, five bones?\n(a medlar)",
+   "57. Guess the riddle: the rope gets longer and the ox gets fatter?\n(a pumpkin)",
+   "58. Guess the riddle: tiny chicks at a hunchbacked grandmother's?\n(pumpkin seeds)",
+   "59. Guess the riddle: a house full of guests, and neither doors nor windows?\n(watermelon seeds)",
+   "60. Guess the riddle: the one whose hat was left in the heavens is walking along?\n(a walnut)",
+   "61. Guess the riddle: a sweet dish from a little pot?\n(a walnut)",
+   "62. Guess the riddle: a stone that melts in water?\n(sugar)",
+   "63. Guess the riddle: when it is ripe, it cannot be eaten?\n(a cucumber)",
+   "64. Guess the riddle: it lies down in the earth and rises toward the sky until its body withers?\n(maize)"
   ]
- }
+ },
+ "en_from_ru": true
 }

@@ -4,6 +4,7 @@
  "parent": "c162",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ВАРАНДА",
   "ru": "Варанда",
@@ -31,7 +32,15 @@
    "Так и назвали этого мальчика. От него и произошли варандоевцы, а именем этого мальчика назвали и село — Варанда."
   ],
   "en": [
-   "The legend explains the origins of Varanda and the Varandoi people through the naming of a newcomer’s son."
+   "A very long time ago an army, having boarded sea ships, came to these parts. One man was left behind by this army. Wandering, he reached the place where the two Varandas now stand. At that time no one lived here. True, higher up the Chanty-Argun gorge and in Shatoy people lived. They were Nart-Orstkhoy.",
+   "And so that man, left behind by the army, married a woman of the Nart clan and settled where the two Varandas now stand (on the mountain Varandoy, opposite the tower at the exit from Shatoy).",
+   "Children were born to him. One day he had a quarrel with a neighbour, a Nart-Orstkhoy. They began shooting at each other with bows. This man's arrow hit the Nart-Orstkhoy's donkey, and the Nart's arrow hit this man in a sensitive place. Later, when people intervened to reconcile them, the newcomer demanded a large compensation from the Nart-Orstkhoy for the wound inflicted on him, saying that he would no longer be able to have children. The other gave him the compensation that was asked.",
+   "And a few years later a son was born to the newcomer. His rival demanded the compensation back. So a quarrel flared up between them again.",
+   "\"A son has been born to you?\" people asked the newcomer.",
+   "\"Well, born he was, but because of his birth there is a quarrel among us (Varan dov).\"",
+   "\"In that case we should name him Varandov.\"",
+   "So this boy was named. From him the Varandoy people descended, and with this boy's name the village was named too: Varanda."
   ]
- }
+ },
+ "en_from_ru": true
 }

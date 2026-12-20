@@ -4,6 +4,7 @@
  "parent": "c083",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ЧОМ-БУЦ",
   "ru": "Трава Чом-буц",
@@ -20,7 +21,11 @@
    "(Говорят, трава чом-буц растет в горах. Если человек носит её при себе, то все проникаются к нему любовью. Более того, верят, что перед человеком, у которого в руках есть эта трава, рушатся любые преграды на свете)."
   ],
   "en": [
-   "Three young men return from cutting hay and find a village celebration underway. The least noticeable of them attracts remarkable affection thanks to the magical chom-buts grass."
+   "Three young men went up into the mountains to mow hay. They mowed grass there until evening, and when they were returning home, they saw that a festive gathering (lovzar) had begun in the village. Just as they were, in their worn work clothes, they came up and stood among the onlookers. The plainest of them had hardly stood among the onlookers when the girls at once turned to him and cried: \"Let that young man go and dance!\" Everyone present froze, looking only at him.",
+   "\"Leave me alone, I am dressed in rags, it is no time for me to dance,\" the young man said in embarrassment and hurried home. At home he took off his old clothes, dressed in his best things and returned to the festival, but now nobody paid him the slightest attention. The young man was greatly astonished, not understanding what had happened. Returning home again, he searched his boots and found a plant, chom-buts, behind the top of one boot.",
+   "Then he understood why he had suddenly pleased the girls so much.",
+   "(They say the chom-buts plant grows in the mountains. If a person carries it with him, everyone is filled with love for him. Moreover, it is believed that before a person who holds this plant in his hands, all obstacles in the world fall away.)"
   ]
- }
+ },
+ "en_from_ru": true
 }

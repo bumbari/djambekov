@@ -4,6 +4,7 @@
  "parent": "c209",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "НУСКАЛ",
   "ru": "Невестка",
@@ -20,7 +21,9 @@
    "2. Если невестка пойдет в пляс — говорят, муж зазнается."
   ],
   "en": [
-   "Signs concerning a daughter-in-law, marriage, and family life."
+   "1. If a tray of halva is stolen from those who brought the bride, they say the woman will return home (divorce).",
+   "2. If the daughter-in-law breaks into a dance, they say her husband will grow arrogant."
   ]
- }
+ },
+ "en_from_ru": true
 }

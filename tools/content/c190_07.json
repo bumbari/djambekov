@@ -4,6 +4,7 @@
  "parent": "c190",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ЙОӀ",
   "ru": "Девушка / дочь",
@@ -25,7 +26,12 @@
    "5. Красивой девушке и старое платье к лицу."
   ],
   "en": [
-   "Folk views on girls and daughters, their upbringing, and dignity."
+   "1. Only by her manners (her upbringing) do you know whether a girl is good.",
+   "2. Silk clothes do not make a girl beautiful: however fine the colour, a thistle can be seen from afar.",
+   "3. A daughter praised by her mother did not become precious.",
+   "4. A father who has raised a worthy daughter gains in honour.",
+   "5. An old dress suits a beautiful girl too."
   ]
- }
+ },
+ "en_from_ru": true
 }

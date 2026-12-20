@@ -4,6 +4,7 @@
  "parent": "c141",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ЛИЙЧИНА ДЕВЛЧА, ОЛУШ ДОЛУ ДЕШНАШ",
   "ru": "Слова, произносимые после купания",
@@ -21,7 +22,10 @@
    "Для села, где мы живем."
   ],
   "en": [
-   "Sayings associated with finishing a bath."
+   "O Hogalay, Hogalay,",
+   "May your blessing not diminish",
+   "For the village where we live."
   ]
- }
+ },
+ "en_from_ru": true
 }

@@ -4,6 +4,7 @@
  "parent": "c097_00",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ЦКЪА КАТОЬХЧИ, КХО ЛОМ ЛОЦУ БЕКСОЛТА",
   "ru": "Бексолта, который одним махом ловит трех львов",
@@ -36,10 +37,31 @@
    "А слова \"Бексолта, который одним махом ловит трех львов\" - прочно закрепились за ним."
   ],
   "en": [
-   "A timid boy bears a prophecy that he will become Beksolta, who catches three lions at one blow. Unexpected feats and trials gradually make the prophecy his reputation."
+   "Once there lived a husband and wife. They had a son who had words written on his hand: \"Beksolta, who catches three lions at one blow.\" But this boy was afraid to go out of the house even by day, let alone catch lions.",
+   "\"No man will come of him if at fifteen he does not dare to go out of the house either by day or by night. We cannot guard him all the time,\" decided the parents, took Beksolta to the forest and left him there.",
+   "Finding himself in the dark forest, Beksolta quickly climbed to the top of a plane tree, afraid that wolves would attack him.",
+   "In the meantime a wolf that killed people had taken to visiting one of the nearby villages. The people had lost all hope of killing this wolf. When they went out hunting once again, these people came upon Beksolta, sitting in the plane tree. They helped him down and asked:",
+   "\"What are you doing here?\"",
+   "\"Well, I came to the forest to catch lions,\" said Beksolta, shaking with fright. He held out his hand so that they could read the inscription on it.",
+   "The hunters were very glad to have found such a brave man. Soon the whole village learned of this, and people spoke of Beksolta as a deliverer who had miraculously appeared on their path. \"We have found Beksolta, who catches three lions at one blow! He will kill the wolf that has taken to coming to our village,\" they said.",
+   "The villagers prepared weapons for Beksolta and went to the forest to track the wolf.",
+   "\"I will lie in wait at the place where the wolf will come, and you lead him to me,\" said Beksolta and climbed up the plane tree, afraid that the wolf would carry him off.",
+   "At the very moment when the wolf, heading for the village, came up to the plane tree, Beksolta looked down. Noticing the wolf, he froze with fear, and then unexpectedly fell on it and broke its back. Dragging the wolf he had killed behind him, Beksolta entered the village.",
+   "\"How did you manage to kill it?\" the villagers marvelled.",
+   "And he answered them:",
+   "\"As soon as the wolf came near me, I suddenly seized it, bent it and broke its spine,\" said Beksolta.",
+   "From then on Beksolta became a very famous man throughout the district, and the villagers were very proud of him.",
+   "And at that time the village where Beksolta lived got into a legal dispute with another village, which gradually began to turn into a real war. The villagers went to Beksolta to take counsel with him on what to do next.",
+   "\"We can fight them! Bring a herd of horses here so that I can choose a horse for myself!\" said Beksolta. Taking a wooden peg, Beksolta went into the very middle of the herd. Passing by the horses, he pricked them with the peg. He passed a horse that began to kick at the prick, and finally found one that stood firm. Beksolta decided to himself that in this way he would find a horse that would stand firm after such pricks. In fact he was looking for the one that might lag behind in battle. But by an irony of fate he came upon a very hardy horse that had been in battle more than once.",
+   "The villagers were once again surprised that Beksolta had managed to choose a horse that had been in battle many times. They prepared for battle and stood waiting. As soon as enemy warriors appeared in the distance, Beksolta's horse rushed into battle, leaving the villagers far behind. Feeling the heat of the passions, Beksolta, to keep his horse from racing on at such a pace, steered it between two logs sticking out of the ground. Seizing one log with each hand, Beksolta tore them out of the ground. The horse, used to battle, entering the very thick of the fighting, began to race about the field with its rider. With the help of the logs Beksolta struck down enemies left and right. In this way he destroyed the whole enemy army.",
+   "Having won the victory, the villagers returned home together with Beksolta.",
+   "Having twice performed a brave deed against his will, Beksolta became the most famous man in the district.",
+   "And the words \"Beksolta, who catches three lions at one blow\" stuck firmly to him."
   ]
  },
  "sign": {
-  "ru": "(Перевод Шамиля Асталова)"
- }
+  "ru": "(Перевод Шамиля Асталова)",
+  "en": "(Russian translation by Shamil Astalov)"
+ },
+ "en_from_ru": true
 }

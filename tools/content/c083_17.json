@@ -4,6 +4,7 @@
  "parent": "c083",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ГЕЗГАШ",
   "ru": "Пауки",
@@ -19,7 +20,10 @@
    "Говорят, с тех самых пор в народе заведено, что пауков нельзя убивать, так как они спасли пророка."
   ],
   "en": [
-   "A pursued prophet hides in a cave. Spiders quickly web over the entrance, causing the pursuers to pass by; for this reason, people regard spiders as the prophet's protectors."
+   "In ancient times unbelievers persecuted believers, subjecting them to torment. And one day they chased a prophet, intending to seize him. Fleeing the pursuit, the prophet climbed into a cave and hid there. He had hardly fallen silent inside when spiders instantly covered the entrance to the hollow with thick webs.",
+   "Soon the pursuers arrived. They came up to the cave, saw the web at the entrance whole and undamaged and decided: \"If everything here is covered with webs, there can be no one inside,\" and went on.",
+   "They say that since then it has been the custom among the people not to kill spiders, since they saved the prophet."
   ]
- }
+ },
+ "en_from_ru": true
 }

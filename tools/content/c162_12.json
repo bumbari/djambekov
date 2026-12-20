@@ -4,6 +4,7 @@
  "parent": "c162",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ДОТТАГӀИЙ",
   "ru": "Друзья",
@@ -33,7 +34,16 @@
    "Тут они помирились, их родство еще больше укрепилось, и они стали жить дальше."
   ],
   "en": [
-   "A poor young man falls in love with his wealthy friend’s daughter, straining their friendship. A wedding and a frank exchange bring them together again."
+   "There once lived two friends. One lived very richly, and the other was poor. The poor man fell in love with the daughter of rich people. And the young man's mother did not want any other daughter-in-law for him either.",
+   "The rich friend gave all his property to his friend. He was very glad, married that girl and began to live well.",
+   "One day, after a long time, the friend who had given away his property came to the gate in the guise of a beggar, without giving his name. He was given nothing and was driven away. He felt very hurt, and went off in thought to the market. An old man came up to him and asked him to watch a sack until he returned. \"If I do not return before noon, keep it for yourself,\" said the old man and went away. When two or three days had passed and the old man had still not come, he looked inside and saw a sack full of money.",
+   "Taking this money, he bought three homesteads and began to live as before. When he had settled in well, an elderly woman came to his gate. She asked to be taken to serve in the house. The young man said that from this day she would be a mother to him. Soon this woman, who was considered his mother, found him a bride, and he gladly married.",
+   "The friend remembered that he should visit the one who called himself his friend, invite him to the wedding and reproach him. The other sent his mother to invite him.",
+   "When the bride was brought and everyone was making merry, the young man began a conversation:",
+   "\"I had a friend. When he told me that the rich man's daughter was not being given to him because he was poor, sparing nothing, I gave him my homestead and went away...\" and while he was saying this, the other began his own tale:",
+   "\"May I tell something too? One day you came to my gate, and I sent you away with nothing. After that in the market an old man came up to you and went away leaving a sack of money? That was my father, whom I sent. When you had settled in, a woman came to you asking you to take her as a servant? That was my mother, whom I sent, knowing that you would make her your mother. And the girl whom our mother matched for you? That is my sister, whom I sent to you. What do you take me for, sitting at my sister's wedding?\" he finished his tale.",
+   "Then they made peace, their kinship grew even stronger, and they went on living."
   ]
- }
+ },
+ "en_from_ru": true
 }

@@ -4,6 +4,7 @@
  "parent": "c141",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "БЕРАША ВОВШИЙН ХЬОВЗОШ ЛОКХУ ЭШАРШ",
   "ru": "Песенки, которыми дети поднимают друг друга на смех",
@@ -84,7 +85,41 @@
    "* Элита - имя девочки"
   ],
   "en": [
-   "Songs and rhyming lines children use to joke with and tease one another."
+   "1. The bus is coming,",
+   "Bringing noise along,",
+   "Come out, Hasan,",
+   "Your bride is coming.",
+   "2. Elita-lita,",
+   "The fish went bathing,",
+   "A great flood came,",
+   "It carried the fish away.",
+   "3. Khavazhi, graze,",
+   "Do not graze in our vegetable garden.",
+   "4. They tease a boy named Israpil:",
+   "One rapil, two rapil... Israpil.",
+   "5. A boy named Iskhazha:",
+   "One khazha, two khazha...",
+   "Iskhazha.",
+   "6. Tov, tov. Tovsari,",
+   "Baysari sat on the nest,",
+   "She hatched nine chicks,",
+   "Among them a little chick.",
+   "7. Isa and Musa are two brothers,",
+   "Their mother is Alpatu,",
+   "Alpatu's husband is Shikhmirza,",
+   "Shikhmirza has a moustache two metres long.",
+   "8. Abu-Bakar,",
+   "Bakar who lost his way,",
+   "The car honks:",
+   "\"Ti-ti-it.\"",
+   "9. Rose, little bird,",
+   "Hang on the tree.",
+   "10. Zhovzha, Zhovza,",
+   "Hand of the clock, turn,",
+   "Do not turn fast,",
+   "Your head is spinning.",
+   "* Elita: a girl's name"
   ]
- }
+ },
+ "en_from_ru": true
 }

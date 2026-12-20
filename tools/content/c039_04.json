@@ -4,6 +4,7 @@
  "parent": "c039",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "СОСКАН СОЛСЕХ ДОЛУ ДИЙЦАР",
   "ru": "Рассказ про Соскан Солса",
@@ -31,7 +32,15 @@
    "Соскан Солса не давал тем трем девушкам спокойно жить, и они, испугавшись его, перебрались на гору Башлам."
   ],
   "en": [
-   "Local rocks, hollows, and tracks are linked to Soskan Solsa's sword and horse. Three girls he has been troubling escape by moving to Mount Bashlam."
+   "On the mountain Tumsoy, on the road to Galanchozh, lies the village of Posha. Not far from this village is a place called \"the rock that Soskan Solsa's sword struck.\" This stone rises higher than a house. Around it there are no other stones or boulders, only grass.",
+   "They say that when Soskan Solsa was testing his sword, he cut this stone in half.",
+   "Not far away there is another place. There is a hole there into which a sugar loaf would fit (in the form of a hollow). They say it was formed by a blow of the hoof of Soskan Solsa's horse. So that people and livestock would not stumble there, people filled this place with earth.",
+   "In the Shatoy district, in Zonakh-Yurt, there is a ravine. They say that many centuries ago there was a spring there. Thirty paces higher up from the road there is a cave in which a man could hide. They say three girls lived in it (now this place is called the place where the three girls lived).",
+   "When these girls needed water, they tied a jug to their hair and lowered it down to the spring thirty paces below.",
+   "Opposite the mountain where the three girls lived, in western Varandoy, there is another mountain. When the three girls appeared, Soskan Solsa would send his horse from that mountain in their direction.",
+   "There are hoof prints there which, they say, were left by Soskan Solsa's horse.",
+   "Soskan Solsa would not let those three girls live in peace, and, frightened of him, they moved to the mountain Bashlam."
   ]
- }
+ },
+ "en_from_ru": true
 }

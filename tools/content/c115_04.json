@@ -4,6 +4,7 @@
  "parent": "c115",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ХӀИЛЛАНЕ ЦХЬОГАЛ",
   "ru": "Хитрая лиса",
@@ -31,7 +32,22 @@
    "— Ну уж нет, кабан, не проси меня выходить вперед. Мне и здесь, сзади, как-то совестно перед тобой."
   ],
   "en": [
-   "A hungry fox joins a wild boar, then realizes he is plotting against her. She finds an excuse to stay behind and avoids danger."
+   "At one time the fox found herself in such a position that, from fierce hunger, she did not know what to do.",
+   "Wandering through the forest, she thought: \"Why not make friends with the wild boar? I will deceive him, win his trust, wait for a convenient moment, and eat him.\" With these thoughts the fox went to the boar.",
+   "\"Listen, boar, food is scarce these days. Let us stick together and look for food together, if you do not mind,\" the fox suggested.",
+   "The boar thought that the fox was a clever creature and that friendship with her would do no harm, and so he answered:",
+   "\"You are right. I agree to look for food together!\"",
+   "Having made the agreement, the boar and the fox set off in search of food. After a while the fox said to the boar:",
+   "\"However much we wander through the forest, we find nothing worthwhile. Let us visit the human dwellings, perhaps we can get hold of some hen or chick there.\"",
+   "On the way they came to a boggy marsh.",
+   "\"Will we be able to cross this quagmire?\" the boar wondered doubtfully.",
+   "\"You step exactly in my footprints, wherever I put my knee, there you step too,\" the cunning fox instructed, planning to trap the boar in the marsh and eat him.",
+   "The boar followed her, stepping in her tracks, but in one place the mire turned out to be deep, and the huge boar sank in the mud right up to his belly.",
+   "\"Well, now you are caught!\" the fox rejoiced, went around behind him and began to calmly devour the boar.",
+   "The boar, understanding that the fox had betrayed him and was going to eat him, begged: \"Fox, I see you have decided to eat me. But before you begin your meal, do me the favour of walking around me and showing yourself to me from the front.\"",
+   "The boar planned to seize the moment when the fox came to the front and slash her with his sharp tusks. But the cunning fox saw through his intention and answered:",
+   "\"Oh no, boar, do not ask me to come to the front. Even here, behind you, I feel somehow ashamed before you.\""
   ]
- }
+ },
+ "en_from_ru": true
 }

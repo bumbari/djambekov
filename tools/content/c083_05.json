@@ -4,6 +4,7 @@
  "parent": "c083",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ДУЬНЕНАН БАЛА",
   "ru": "Мирские заботы",
@@ -20,7 +21,11 @@
    "Тогда Пророк повернулся к курице и молвил: \"И вправду, оказывается, в этом мире нет ни одного существа, у которого не было бы своих забот и хлопот. Прости меня грешного\"."
   ],
   "en": [
-   "The Prophet Musa assumes a chicken lives without a care, then realizes that every creature has its own troubles and worries."
+   "They say the Prophet Musa was walking along the road. He saw a hen carelessly scratching in the dust of the road. \"What a happy creature you are, you have no worldly cares or sorrows,\" the Prophet thought to himself.",
+   "The hen ran up after him and reproached him:",
+   "\"By Allah, Prophet, for three weeks I sit on eggs, hatching them, so that my breast is rubbed raw. Then, when the chicks hatch, I try to raise them, endlessly running after gnats to feed them. And then, when they grow up, the one who has become a hen turns into my rival, and the one who has become a rooster into my husband. What easy life are you talking about, how unjustly you have thought of me!\"",
+   "Then the Prophet turned to the hen and said: \"Indeed, it turns out that in this world there is not a single creature that has no cares and troubles of its own. Forgive me, sinner that I am.\""
   ]
- }
+ },
+ "en_from_ru": true
 }

@@ -4,6 +4,7 @@
  "parent": "c141",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ЧЕХКААЛАРШ",
   "ru": "Скороговорки",
@@ -100,7 +101,48 @@
    "27. У двух ламп две бутылки, у двух двоюродных братьев две сестры."
   ],
   "en": [
-   "A collection of tongue twisters built around repeated sounds and difficult word combinations."
+   "1. There goes a hen, going to Grandmother's henhouse.",
+   "2. A white-backed raven, a sharp narrow knife.",
+   "3. The quail has a back, the duck has a back.",
+   "4. The grey cow's two grey two-year-olds, thick buttermilk churned early in the morning.",
+   "5. Where I slide, the bear does not slide; where the bear slides, I do not slide.",
+   "6. Two goats that drank buttermilk, two two-year-olds standing on the ice.",
+   "7. The master is strong, the shepherd is strong, a strong shepherd is a strong dog.",
+   "8. At dusk the approaching kite flies in to take the dough in front of my mother's henhouse.",
+   "9. The raven has a heart, the hen has dough.",
+   "10. The one who stretched upward slipped downward; the one who stretched downward slipped upward.",
+   "11. One pot,",
+   "Two pots,",
+   "Two-three giba.",
+   "12. \"What is there where our arrow reaches?\"",
+   "A white-backed raven is there.",
+   "13. Two-three kopecks, three-two kopecks.",
+   "14. Three ravens, three mists (tens), three doves.",
+   "15. A path for dragging the bear, a bear for trampling the path.",
+   "16. A bag on the hill with parched flour sifted through a sieve",
+   "17. Far away there is a mountain,",
+   "On the mountain there is a lion,",
+   "Leave the lion to one side,",
+   "Whoever saw him is lost.",
+   "18. The old raven is a tiger.",
+   "19. A dark night,",
+   "An unripe pear,",
+   "A stubborn horse.",
+   "20. The blue sky",
+   "Has covered itself with clouds,",
+   "In my hot breast",
+   "My heart has melted.",
+   "21. The white raven takes sips of vodka,",
+   "The ravens frighten the spotted ravens.",
+   "22. In your pocket two matches,",
+   "In my pocket two five-kopeck pieces.",
+   "23. Through five gorges they walk, five at a time,",
+   "A dog as fat as five collars follows after them.",
+   "24. Millet does not stay in a sieve.",
+   "25. My buttermilk is for you, your milk is for me.",
+   "26. Foam in the skimmer, the skimmer in the soup.",
+   "27. Two lamps have two bottles, two cousins have two sisters."
   ]
- }
+ },
+ "en_from_ru": true
 }

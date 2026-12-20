@@ -4,6 +4,7 @@
  "parent": "c209",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "СИЙ",
   "ru": "Честь",
@@ -18,7 +19,8 @@
    "1. Если девушка наденет папаху (шапку) юноши — говорят, честь юноши пропадет."
   ],
   "en": [
-   "A sign concerning a young man’s honor."
+   "1. If a girl puts on a young man's papakha (hat), they say the young man's honour will be lost."
   ]
- }
+ },
+ "en_from_ru": true
 }

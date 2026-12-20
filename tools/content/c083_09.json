@@ -4,6 +4,7 @@
  "parent": "c083",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "МАЙРАЛЛА, НИЦКЪ, ХЬЕКЪАЛ",
   "ru": "Мужество, Сила и Мудрость",
@@ -49,7 +50,40 @@
    "И тогда Мужество и Сила попросили Мудрость никогда не расставаться с ними. С тех самых пор эти трое неразлучны и всегда ходят вместе."
   ],
   "en": [
-   "Courage, Strength, and Wisdom argue over which is most important, and a wise elder tests them with two tasks. Wisdom succeeds through good judgment, and the others ask it never to leave them."
+   "Courage, Strength and Wisdom fell to quarrelling among themselves. Courage said:",
+   "\"If it were not for me, none of you would dare do anything at all!\"",
+   "Strength objected:",
+   "\"If it were not for me, you would not be able to do anything at all!\"",
+   "Wisdom judged:",
+   "\"If it were not for me, you would not even know how to stand against the enemy.\"",
+   "They argued and argued, and decided to go to a wise old man to judge which of them was right.",
+   "The old man answered: \"If you do not mind, I will ask you to carry out one task for me.\" They agreed.",
+   "The old man handed each of them a piece of gold and told them to hide it in the earth, agreeing that they would take the gold back when he gave the sign.",
+   "Courage buried its gold on a path where wild beasts roamed, thinking: \"When I come back, I will find it here without fear.\"",
+   "Strength buried its gold facing the sun, deciding that it would easily find it by this landmark.",
+   "Wisdom buried its gold in the level steppe at the foot of a lone burial mound.",
+   "After some time the old man summoned them again and told them to bring back the hidden gold.",
+   "Courage went to look for its piece on the animal path, but there turned out to be too many paths, and it came back with nothing. Strength dug up the ground where the sun had once stood, but the sun had long since moved on, and it did not find the gold. Wisdom came to the very mound where she had buried the treasure, easily dug up the gold and returned it to the old man. The old man asked Courage and Strength:",
+   "\"Why did you not bring the gold?\"",
+   "\"We could not find it,\" they admitted.",
+   "Then the old man asked where exactly they had buried it.",
+   "Courage answered that it had buried it on the animal path. The old man said:",
+   "\"The animal paths are countless. You will never get it back.\"",
+   "Strength answered that it had buried it facing the sun. The old man said:",
+   "\"The sun is constantly moving across the sky. You too will never find your gold.\"",
+   "Then he turned to Wisdom, and she answered that she had dug a hole and hidden the gold by a conspicuous mound in the open field.",
+   "Then the old man gave them one more task:",
+   "\"In a certain place grows an ancient beech from which a whole house could be made. A lion lies beside it and guards it. You must go, tear out this tree and bring it here. Then we will finally know which of you is the greatest.\"",
+   "Strength went first to cut down the beech. But the lion fell on it, tore off its arm, and Strength came back a cripple.",
+   "Courage went next. The lion took fright at its bravery and backed away, but however much Courage hacked at the tree with an axe, the ancient beech did not so much as stir.",
+   "Then Wisdom went there.",
+   "She came up to the lion and said:",
+   "\"I will bring Courage and Strength, and they will destroy you if you do not at once summon all the forest beasts and order them to fell this beech.\"",
+   "The lion took fright, summoned the beasts, they felled the beech, and Wisdom delivered the tree to the old man.",
+   "Then the old man said to them:",
+   "\"Now you can see for yourselves which of you is above all.\"",
+   "And then Courage and Strength asked Wisdom never to part from them. Ever since then these three have been inseparable and always go together."
   ]
- }
+ },
+ "en_from_ru": true
 }

@@ -4,6 +4,7 @@
  "parent": "c115",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "БОРЗ",
   "ru": "Волк-паломник",
@@ -47,10 +48,42 @@
    "– Ой, горе мне! Горе! Я ведь не хаджа, чтобы отправляться в паломничество, я не кузнец, чтобы вытаскивать гвоздь из конского копыта, я не врач, чтобы вытаскивать червя из бычьего рога, я не гость, чтобы слушать песню осла. О, горе мне! Так он плакал в лесной чаще, и его жалобный вой долго был слышен далеко вокруг."
   ],
   "en": [
-   "A self-satisfied wolf pretends to be a pilgrim to impress others and get his way. When exposed, he must admit that he is neither a pilgrim, a craftsman, nor a healer."
+   "Once there lived a wolf who did not know what hunger was. He was always cheerful, pleased with himself and with his way of life. Grown proud, the wolf decided to go on a pilgrimage. He climbed into the bushes, wound plants around his head to make something like a turban, and set off like that.",
+   "He walked for a long time and had already gone a fair distance from his native parts. On the way he met a donkey. Frightened, the donkey darted aside.",
+   "\"Donkey, do not shy away from me, I am on the righteous path now, I have decided to make a pilgrimage. You have nothing to fear from me,\" said the wolf. Hearing these words, the donkey went back to its former place and began to nibble grass.",
+   "And the wolf went on in the meantime. On the way he met an ox. Frightened of the wolf, the ox sprang aside. And the wolf, as always well fed, said:",
+   "\"You, ox, do not shun me. I am on the righteous path, and I will not touch you. Do not be afraid of me.\"",
+   "Hearing these words, the ox calmly began to graze.",
+   "And the wolf continued on his way. After a while a horse met him on the road. Like the donkey and the ox, the horse took fright on seeing the wolf and sprang aside. But the wolf stopped him:",
+   "\"Why do you shy away from me, horse? You must not be afraid of me, because I have chosen the righteous path, I have decided to go on a pilgrimage.\"",
+   "The horse calmed down and began to graze.",
+   "The farther the wolf went from his native places, the more he felt tired and hungry, and thoughts came to his mind about the pointlessness of the journey he had undertaken. He thought: \"Why not go back, take this grass turban off my head and eat the donkey, the ox and the horse? What do I need this pilgrimage for? Better to eat my fill of meat and live in peace.\"",
+   "After thinking a little, the wolf decided to go home. He ran into the horse again. The horse said to the wolf:",
+   "\"Were you not going on a pilgrimage? Were you not the one who said you had taken the righteous path?\"",
+   "\"I changed my mind. I would rather live at home and eat the flesh of the horse, the ox and the donkey,\" the wolf answered.",
+   "\"Very well,\" said the horse. \"You may feed on my flesh to the end of your days. But before you eat me, pull the nail out of my hoof; my leg hurts badly.\"",
+   "Approaching the horse, the wolf asked:",
+   "\"In which hoof is your nail?\" As soon as the wolf came near, the horse, taking his chance, struck him on the head with his hoof and sent him flying aside.",
+   "The wolf lay for a long time before he came to. Then, rising, he set off again. On the way he met the ox. Noticing the returning wolf, the ox asked:",
+   "\"Why have you come back, wolf? You said you had taken the righteous path...\"",
+   "\"I changed my mind. I would rather feed on the flesh of the ox and the donkey than travel to the ends of the earth,\" the wolf answered.",
+   "\"All right, you may eat my flesh to the end of your life and after it, only before you begin to eat me, pull the worm out of my horn,\" the ox asked.",
+   "\"Show me where it is,\" with these words the wolf approached the ox. As soon as the wolf came near, the ox struck him hard with his horns and threw him aside.",
+   "Coming to, the wolf slowly got up and again continued on his way home. On the way he met the donkey. The donkey said to the wolf:",
+   "\"Why are you coming back, wolf? Were you not the one who said you were going on a pilgrimage, that you had taken the righteous path?\"",
+   "\"I changed my mind and decided to go back. I would rather live at home and eat donkey meat,\" the wolf answered.",
+   "\"Good, if that is so,\" the donkey answered. \"You may feed on my flesh to the end of your days. Only let me, at the last, climb that hill over there and sing the song of Pikh-mulla,\" the donkey asked. The wolf, who had not been invited to go near either horns or hooves, suspecting nothing, allowed the donkey to climb the hill:",
+   "\"All right. Sing your song.\"",
+   "Having climbed the hill, the donkey brayed:",
+   "\"Hee-haw-aw, hee-haw-aw-aw!\"",
+   "The people heard the donkey's voice. \"Our donkeys are in danger!\" With these words they rushed to the donkey's aid and took him home, and with sticks, hoes and shovels they drove the wolf away.",
+   "Having escaped his pursuers, the wolf went into the forest thicket, lay down on the grass and wept bitterly:",
+   "\"Oh, woe is me! Woe! I am no hajji to go on a pilgrimage, I am no blacksmith to pull a nail out of a horse's hoof, I am no doctor to pull a worm out of an ox's horn, I am no guest to listen to the song of a donkey. Oh, woe is me!\" So he wept in the forest thicket, and his plaintive howl could be heard far around for a long time."
   ]
  },
  "sign": {
-  "ru": "(Перевод Тамары Чагаевой)"
- }
+  "ru": "(Перевод Тамары Чагаевой)",
+  "en": "(Russian translation by Tamara Chagaeva)"
+ },
+ "en_from_ru": true
 }

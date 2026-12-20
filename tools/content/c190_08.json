@@ -4,6 +4,7 @@
  "parent": "c190",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ЗУДА",
   "ru": "Женщина / жена",
@@ -31,7 +32,15 @@
    "8. Упавший с крыши отделается раной; упавший из сердца женщины исчезает бесследно."
   ],
   "en": [
-   "Proverbs about women and wives, family life, and character."
+   "1. They said: a woman quick to speak will also prove quick at work.",
+   "2. A good wife is wealth, a bad wife is misfortune.",
+   "3. A good wife is happiness, a bad wife is discord.",
+   "4. The husband of a good wife will not be badly dressed.",
+   "5. He who makes his wife cry makes his children cry too.",
+   "6. A curse sent by a woman makes one forget a gunshot wound.",
+   "7. He married off his son, and another jug was added to his mother's jug.",
+   "8. He who falls from a roof gets away with a wound; he who falls out of a woman's heart vanishes without trace."
   ]
- }
+ },
+ "en_from_ru": true
 }

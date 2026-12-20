@@ -4,6 +4,7 @@
  "parent": "c202",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ЦӀИЙНАХ, ЧОХЬ-АРАХЬ АДАМАША ЛЕЛОШ ЙОЛЧУ ХӀУМАНЕХ ЛАЬЦНА ДЕРШ",
   "ru": "О доме и бытовых предметах",
@@ -25,7 +26,12 @@
    "45. Отгадай загадку: пока за хвост не схватишь, в нору не идет?\n(ложка)"
   ],
   "en": [
-   "Riddles about the home and household items."
+   "41. Guess the riddle: until evening two enemies, and in the evening two friends?\n(a door)",
+   "42. Guess the riddle: the one that always looks up at the sky?\n(the chimney)",
+   "43. Guess the riddle: fire above, water below?\n(a kerosene lamp)",
+   "44. Guess the riddle: no bigger than a fist, but it lights up the whole house?\n(an electric bulb)",
+   "45. Guess the riddle: it will not go into the hole until you grab it by the tail?\n(a spoon)"
   ]
- }
+ },
+ "en_from_ru": true
 }

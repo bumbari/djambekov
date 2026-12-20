@@ -4,6 +4,7 @@
  "parent": "c141",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ЛИЙЧИНА ДЕВЛЧА, БЕРАША ОЛУШ ДОЛУ ДЕШНАШ",
   "ru": "Слова, произносимые детьми после купания",
@@ -27,7 +28,13 @@
    "Мою голову гладкой сделай."
   ],
   "en": [
-   "Another group of short sayings recited after bathing."
+   "Angel, angel,",
+   "Anoint with your oil.",
+   "Run your comb through,",
+   "Part it to one side,",
+   "Part it straight.",
+   "Make my head smooth."
   ]
- }
+ },
+ "en_from_ru": true
 }

@@ -4,6 +4,7 @@
  "parent": "c115",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "МОХАНА АЬЛЛА БАРКАЛЛА",
   "ru": "Спасибо, сказанное ветру",
@@ -42,10 +43,37 @@
    "Гнездо освободилось, все вернулись назад, и муравей закрутился вокруг гнезда. Он и сейчас говорит спасибо ветру."
   ],
   "en": [
-   "An ant cannot leave its nest because a blade of grass blocks the way, so it asks increasingly powerful forces for help. At last the wind clears the entrance, and the ant thanks it."
+   "Once, long, long ago, an ant, having spent the winter underground, tried in spring to come out of its nest, but a blade of grass blocked its way out. The ant said to it:",
+   "\"Get off my nest, let me open it, I have a lot of work to do.\"",
+   "The blade of grass did not budge. Then the ant went to the goat.",
+   "\"Hey, goat, spring has come, I tried to open my nest, but a blade of grass is lying on it. Please come with me and eat it.\"",
+   "\"Oh, rather than go there, I would rather eat the green grass and drink the cold spring water here.\"",
+   "\"Then I will send the wolf to eat you.\"",
+   "\"Hey, wolf,\" the ant called, \"a blade of grass is lying on my nest. I told it to leave, but it will not get up. The goat will not come to eat it. Please come and eat the goat.\"",
+   "\"Rather than go there, I would rather eat the fat sheep of the flock here.\"",
+   "\"Then I will set the sheepdogs on you, so that they fight you.\"",
+   "\"Hey, sheepdogs,\" the ant called, \"the blade lying on my nest will not get up, the goat will not come to eat this blade, the wolf will not come to eat this goat. Come and fight the wolf.\" The sheepdogs answered him:",
+   "\"Rather than go there, we would rather gnaw the bones the shepherd throws us and carry out his orders here. We will not go and fight the wolf.\"",
+   "\"Then I will send the shepherd to beat you with a stick.\"",
+   "\"Hey, shepherd, the blade of grass lying on my nest will not get up, the goat will not come to eat this blade, the wolf will not come to eat this goat, the dogs will not come to fight the wolf. Go and beat them with a stick.\"",
+   "\"Rather than go there, I will take my balalaika, play it and sing a quiet song.\"",
+   "\"Then I will send a mouse to gnaw through the string of your balalaika.\"",
+   "\"Hey, mouse, the blade of grass lying on my nest will not get up, the goat will not come to eat this blade, the wolf will not come to eat this goat, the dogs will not come to fight the wolf, the shepherd will not come to beat the dogs with a stick. Please go and gnaw through the string of the shepherd's balalaika,\" the ant asked the mouse, but she would not agree. The mouse said:",
+   "\"Oh, rather than go there, I would rather run from hole to hole here.\" The ant grew angry and said:",
+   "\"Then I will send the cat to eat you,\" and he called the cat.",
+   "\"Hey, cat, the blade of grass lying on my nest will not get up, the goat will not come to eat this blade, the wolf will not come to eat this goat, the dogs will not come to fight the wolf, the shepherd will not come to beat the dogs with a stick, the mouse will not come to gnaw through the string of his balalaika. Please come and eat the mouse.\"",
+   "\"Rather than go there, I would rather lie on the downy bedding made of my mother's fur.\"",
+   "\"Then I will send the wind to scatter your downy bedding.\"",
+   "\"Hey, wind, please come to my aid. A blade of grass is lying on my nest, it will not get up; I asked the goat to eat it, she will not come; I asked the wolf to eat the goat, the wolf will not come; I asked the dogs to fight the wolf, the dogs will not come; when I asked the shepherd to beat the dogs, the shepherd did not go. Then the mouse did not come to gnaw through the string of the shepherd's balalaika. The cat will not come to eat the mouse. Come and scatter the cat's bedding made of her mother's fur.\"",
+   "Then the wind answered:",
+   "\"Wait, I will see off a guest, say my prayer and come.\"",
+   "With a whistle the wind blew; the cat saw the blowing wind and ran to eat the mouse, the mouse saw the running cat and ran to gnaw through the string of the shepherd's balalaika, the shepherd went to beat the dogs with a stick. When the dogs saw him, they ran to fight the wolf, the wolf ran to eat the goat, the goat ran to eat the blade of grass, the blade of grass swayed, resisting, but the goat quickly swallowed it.",
+   "The nest was freed, everyone went back, and the ant bustled around its nest. And even now it says thank you to the wind."
   ]
  },
  "sign": {
-  "ru": "(Зулай Хамидова)"
- }
+  "ru": "(Зулай Хамидова)",
+  "en": "(Russian translation by Zulay Khamidova)"
+ },
+ "en_from_ru": true
 }

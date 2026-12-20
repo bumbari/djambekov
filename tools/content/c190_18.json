@@ -4,6 +4,7 @@
  "parent": "c190",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ЭРНА ЛЕР",
   "ru": "Пустословие",
@@ -41,7 +42,20 @@
    "13. Пустой сосуд громко звенит."
   ],
   "en": [
-   "Sayings about empty words and excessive talk."
+   "1. Eggs fried by the tongue in the mouth do not get fried.",
+   "2. Even a short rope is better than idle talk.",
+   "3. Many words are silver, and silence is gold.",
+   "4. Many words are a sign of too little wit.",
+   "5. He whose heart is weak grows cream in his mouth.",
+   "6. A sharp tongue is a gift; a long tongue is a punishment.",
+   "7. He who does little talks a lot.",
+   "8. Talk held while the drink is still poured is empty talk; talk held after it has been drunk is drunken talk.",
+   "9. Porridge is better than chatter.",
+   "10. He who talks a lot works little.",
+   "11. If you say what is fitting for you, you will never weary people.",
+   "12. A tooth is gold, and a tongue is trouble.",
+   "13. An empty vessel rings loudly."
   ]
- }
+ },
+ "en_from_ru": true
 }

@@ -4,6 +4,7 @@
  "parent": "c141",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ЦӀАЗА ПӀЕЛГ ТӀЕРА НАНА ПӀЕЛГ ТӀЕ КХАЧЧАЛЦ Я НАНА\nПӀЕЛГ ТӀЕРА ЦӀАЗА ПӀЕЛГ ТӀЕ КХАЧЧАЛЦ ДАГАРДЕШ ОЛУШ ДОЛУ ДЕШНАШ",
   "ru": "Слова, произносимые при считании от мезинца к большому пальцу или от большого к мезинцу",
@@ -50,7 +51,24 @@
    "* Поэтому он остался таким маленьким."
   ],
   "en": [
-   "A counting rhyme that moves along the fingers from the little finger to the thumb, or back again."
+   "1. This one brought it.",
+   "This one slashed it with a knife.",
+   "This one plucked it,",
+   "This one cooked it,",
+   "This one put it in his mouth",
+   "And swallowed it.",
+   "2. \"Let us get up!\" said the thumb.",
+   "\"If we get up, what shall we do?\" asked the forefinger.",
+   "\"Shall we go stealing?\" said the middle finger.",
+   "\"If we go stealing, will we not have a sin?\" asked the ring finger.",
+   "\"I take the trouble and the sin upon myself,\" said the little finger. That is why it stayed so small.",
+   "3. Thumb: shall we eat?",
+   "Forefinger: where from shall we eat?",
+   "Middle finger: from what God has given!",
+   "Ring finger: and if God has not given, what shall we do?",
+   "Little finger: we will steal, hide it and eat it.*",
+   "* That is why it stayed so small."
   ]
- }
+ },
+ "en_from_ru": true
 }

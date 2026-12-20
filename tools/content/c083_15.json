@@ -4,6 +4,7 @@
  "parent": "c083",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "СЕСКА СОЛСИН ХЬУЬНАР",
   "ru": "Подвиг Сески Солсы",
@@ -23,7 +24,14 @@
    "К полудню тень от этой скалы становится похожей на голову коня."
   ],
   "en": [
-   "A huge boulder threatens to crush the people, but the hero Seska Solsa stops it. By midday, the rock's shadow resembles a horse's head."
+   "They say that in our land a huge boulder, as big as a whole mountain, broke loose from a slope and began to roll, threatening to destroy and crush every person in its path. The famous Nart Seska Solsa barred its way and asked:",
+   "\"What are you doing and where are you heading?\"",
+   "\"I am going to wipe people from the face of the earth,\" answered the boulder.",
+   "\"Do not dare! Freeze and do not move from the spot!\" ordered Seska Solsa.",
+   "But the great block of stone did not obey, and went on rolling, bringing terrible destruction to the Chechens and their neighbours.",
+   "Then the angry Seska Solsa seized his mighty sword, struck a crushing blow and split the stone mountain into two halves. They say these two parts of the huge rock stand to this day on the mountaintop. If the Nart had not stopped the boulder then, it would have brought great misfortune to the people.",
+   "By noon the shadow of this rock looks like the head of a horse."
   ]
- }
+ },
+ "en_from_ru": true
 }

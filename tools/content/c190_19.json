@@ -4,6 +4,7 @@
  "parent": "c190",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "СОНТАЛЛА",
   "ru": "Глупость, безрассудство, спесь",
@@ -31,7 +32,15 @@
    "8. Чрезмерно выгнувшийся назад остался со сломанной спиной."
   ],
   "en": [
-   "Proverbs condemn recklessness, overconfidence, and arrogance."
+   "1. When the donkey cried \"donkey,\" the donkey threw itself into the abyss.",
+   "2. He who does not give out of pity gives out of arrogance.",
+   "3. \"Do not press against the edge of the cliff, you donkey! You will fall on my neck,\" said the ox.",
+   "4. He who curses another's village will be driven out of his own.",
+   "5. Haste is foolishness, patience is wisdom.",
+   "6. A foolish man, when he grows rich, takes two wives; a wise one builds a tall house.",
+   "7. A fool's wisdom lies in his silence.",
+   "8. He who bent too far backward was left with a broken back."
   ]
- }
+ },
+ "en_from_ru": true
 }

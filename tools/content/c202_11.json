@@ -4,6 +4,7 @@
  "parent": "c202",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ХЬАЙБАНЕХ А, ЦӀАХЬ ЛЕЛОЧУ ДИЙНАТЕХ А ДОХУЧУ СУРСАТЕХ ЛАЬЦНА ДЕРШ",
   "ru": "О продуктах животноводства и птицеводства",
@@ -21,7 +22,10 @@
    "74. Отгадай загадку: в одной бочке вода двух цветов?\n(яйцо)"
   ],
   "en": [
-   "Riddles about livestock and poultry products."
+   "72. Guess the riddle: white rain beating on a red cliff?\n(milk)",
+   "73. Guess the riddle: a vessel without a neck and without a handle, for pouring?\n(an egg)",
+   "74. Guess the riddle: water of two colours in one barrel?\n(an egg)"
   ]
- }
+ },
+ "en_from_ru": true
 }

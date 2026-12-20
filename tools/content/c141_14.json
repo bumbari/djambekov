@@ -4,6 +4,7 @@
  "parent": "c141",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "БЕРАША ЛУЬЙЧУ ЧУХЕНАХЬ ОЛУШ ДОЛУ ДЕШНАШ",
   "ru": "Слова, произносимые детьми во время купания",
@@ -30,7 +31,14 @@
    "*Хьогалай - одно из божеств вайнахов во время язычества."
   ],
   "en": [
-   "Rhymes and songs that accompany children’s play in the water."
+   "O Hogalay, Hogalay,",
+   "You have worn me out with thirst,",
+   "You beautiful water,",
+   "Cleanse us from the evil eye,",
+   "From sickness,",
+   "With your blessing.",
+   "*Hogalay: one of the deities of the Vainakhs in pagan times."
   ]
- }
+ },
+ "en_from_ru": true
 }

@@ -4,6 +4,7 @@
  "parent": "c209",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ТӀЕХЬИЙЗА ЙОӀ",
   "ru": "Девушка, за которой ухаживают",
@@ -26,7 +27,12 @@
    "5. Если любимая девушка вышла замуж за другого, помыть руки с желанием, чтобы она вернулась домой — говорят, она вернется."
   ],
   "en": [
-   "Signs concerning courtship and a beloved girl."
+   "1. If a morsel falls from your hands while eating, they say the girl you love is hungry.",
+   "2. If a person sneezes, they say his beloved is thinking of him.",
+   "3. If the girl you love has married someone else, perform a dance with scissors in your sleeves, they say, and she will return home.",
+   "4. If you throw into the fire a letter that came from your beloved, they say the love will pass.",
+   "5. If the girl you love has married someone else, wash your hands wishing for her to come home, they say, and she will return."
   ]
- }
+ },
+ "en_from_ru": true
 }

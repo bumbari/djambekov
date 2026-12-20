@@ -4,6 +4,7 @@
  "parent": "c202",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ЙОЗАНАХ, КЕХАТАХ ЛАЬЦНА ДЕРШ",
   "ru": "О письме и бумаге",
@@ -21,7 +22,10 @@
    "77. Отгадай загадку: с неба на мост упадет — не разлетится, а с моста в воду упадет — размокнет?\n(бумага)"
   ],
   "en": [
-   "Riddles about writing, books, and paper."
+   "75. Guess the riddle: seeds on a white sheet?\n(the letters in a book)",
+   "76. Guess the riddle: black stripes on a white slab?\n(the lines in a book)",
+   "77. Guess the riddle: if it falls from the sky onto a bridge it does not scatter, but if it falls from the bridge into water it turns soggy?\n(paper)"
   ]
- }
+ },
+ "en_from_ru": true
 }

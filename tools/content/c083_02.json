@@ -4,6 +4,7 @@
  "parent": "c083",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ЗУНАН ХЬЕХАР",
   "ru": "Мысли ежа",
@@ -21,7 +22,12 @@
    "— И вправду, ёж говорит истину, — согласился Сулейман и смирился со смертью."
   ],
   "en": [
-   "When everyone pleads for the Prophet Suleiman's life to be extended, a hedgehog arrives last and reflects on life's transience. His words help the prophet accept that death is inevitable."
+   "All the people and animals gathered to ask the Almighty to prolong the life of the Prophet Suleiman. Every single beast and creature that lives in the world gathered, except the hedgehog. They sent a horse to fetch the hedgehog. But the hedgehog would not go with the horse. Then they sent a dog, and with the dog he came.",
+   "When the hedgehog arrived, the Prophet Suleiman asked him: \"Why did you not come with the horse?\" The hedgehog answered: \"The horse will go on even if his master is killed and an enemy mounts him, but the dog protects his master from every misfortune.\" After that the hedgehog asked: \"And for what purpose have you summoned me now?\"",
+   "They told him of their plan. The hedgehog thought and said:",
+   "\"By Allah, Prophet Suleiman, will the Eternal Lord grant you eternal youth? Centuries will pass, and you will lie a decrepit old man, and everyone will point at you and say: 'Once this was the Prophet Suleiman himself.' It is better to die while you are still dear to people.\"",
+   "\"Truly, the hedgehog speaks the truth,\" Suleiman agreed, and resigned himself to death."
   ]
- }
+ },
+ "en_from_ru": true
 }

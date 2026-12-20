@@ -4,6 +4,7 @@
  "parent": "c115",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "СУТАРАЛЛА",
   "ru": "Жадность",
@@ -24,7 +25,15 @@
    "— Да как только хозяин капкана придет, так сразу тебя и «разговеет», — ответила лиса и скрылась в лесу."
   ],
   "en": [
-   "The fox warns the wolf about a trap baited with fat, but he cannot resist the food. The wolf is caught, and the fox leaves him to await the trapper."
+   "A trap had been set, and a piece of fat-tail fat had been laid on it as bait. The fox lay down nearby and stared fixedly at the fat, thinking: \"As soon as I stretch out a paw, this trap will snap me up.\" At that moment a wolf ran past. Seeing the fox sitting in such a pose, he was surprised:",
+   "\"Why are you sitting there guarding this fat, my friend?\"",
+   "\"Well, I am fasting (markha),\" the fox answered, \"so I am sitting here waiting for evening to come, to break my fast.\"",
+   "Then the hungry wolf, deciding to take the fat for himself, rushed forward. No sooner had he touched the bait than the trap slammed shut with a crash and gripped the wolf fast. The fatty piece flew aside, and the fox at once leapt up and swallowed it. The wolf, howling with pain, asked her:",
+   "\"You said, my friend, that you were fasting?\"",
+   "\"Well, I have just broken my fast!\" the fox answered.",
+   "\"Oh, my friend, and when will it be time for me to break my fast and be freed from this trap?\" the wolf begged.",
+   "\"Why, as soon as the trap's owner comes, he will 'break your fast' for you at once,\" the fox answered and vanished into the forest."
   ]
- }
+ },
+ "en_from_ru": true
 }

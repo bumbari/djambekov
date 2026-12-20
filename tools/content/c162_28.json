@@ -4,6 +4,7 @@
  "parent": "c162",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ЖОЬЖАХАТ-ӀИН",
   "ru": "Адское ущелье",
@@ -21,7 +22,10 @@
    "И пока солдаты прокладывали так дорогу, внезапно напавшие воины Батако истребили их."
   ],
   "en": [
-   "Batako’s warriors defend Hell Gorge from the tsar’s soldiers. They trick the army into the gorge and destroy it."
+   "To the north of the village of Lower Varanda there is a gorge called the Hell Gorge. According to the stories, the tsarist soldiers who were going through Lower Varanda and Upper Varanda to Shatoy climbed through this gorge.",
+   "The warriors of Batako (one of Shamil's naibs) guarded this gorge, not letting the tsarist army climb through it. Since it could not be taken by force, the commander of the tsarist troops offered Batako gold if he would let them through to Shatoy. Batako resorted to a trick. Taking the gold, he let the tsarist army through. Passing through Lower Varanda, when they entered the forest between Lower and Upper Varanda (at that time a very dense forest), the soldiers laid down their arms and began to cut down the forest, making a road. The felled trees they laid in a windfall. Hence the name Chalkhi-tye (Through the Windfall), which has stuck to this place.",
+   "And while the soldiers were making the road like that, Batako's warriors, attacking suddenly, destroyed them."
   ]
- }
+ },
+ "en_from_ru": true
 }

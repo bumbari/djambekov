@@ -4,6 +4,7 @@
  "parent": "c039",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "НАЬРТ-ЭРСТХО А, ЛУРВОЬЛЛА СТАГ А",
   "ru": "Нарт и скрывавшийся от мести человек",
@@ -25,7 +26,12 @@
    "Когда ранним утром они проснулись, нарт обратился к скрывавшемуся человеку: \"А ну-ка, загляни себе под мышки.\" Посмотрев под мышки, человек обнаружил, что там у него выросли наросты (оказалось, что мясо, которое он ел ночью, было мясом тех удавов). Тогда нарт снова заговорил: \"А теперь ступай своей дорогой. Отныне ты обрел богатырскую силу. И теперь ни одна вещь на этом свете не представляет для тебя опасности\". С этими напутственными словами нарт проводил скрывавшегося человека в путь."
   ],
   "en": [
-   "Fleeing a blood feud, a man hides in the mountains and encounters a nart. The nart shares strange food with him, and the fugitive gains heroic strength before continuing his journey without fear."
+   "In one village lived a man who was hiding from a blood feud. Guarding himself against his enemies, he constantly wandered in remote forests. One day, sensing that his enemies were near, he climbed high into the mountains and then descended into a deep gorge. While he sat there resting, a strong rumble reached his ears, like the noise of a raging wind. Evening was coming, the sun was already sinking toward the west. Looking around, the man saw boa constrictors approaching him. Afraid that they would surround him, the hiding man trembled violently with fear. And while he sat like that, a Nart came to him with a huge crash.",
+   "\"What kind of man are you and who are you?\" the Nart asked the fugitive. The hiding man told the giant in detail of his trouble and how he lived. Then the Nart said: \"Well then, come to me, we will spend this night together.\" Overtaking both of them, the boas crawled toward the giant's dwelling.",
+   "When the boas went inside, the Nart and the man went in after them. Having driven the boas into their usual place in the pen and closed the entrance with a huge boulder, the Nart, together with the man who had become his guest, went into his living quarters.",
+   "Having built a huge fire, the giant hung a lot of meat over the hearth to boil. After they had eaten their fill of this fare, they both lay down to sleep.",
+   "When they woke early in the morning, the Nart said to the hiding man: \"Go on, look under your armpits.\" Looking under his armpits, the man found that growths had sprouted there (it turned out that the meat he had eaten in the night was the meat of those boas). Then the Nart spoke again: \"And now go your way. From now on you have gained heroic strength. And now nothing in this world poses any danger to you.\" With these parting words the Nart saw the hiding man on his way."
   ]
- }
+ },
+ "en_from_ru": true
 }

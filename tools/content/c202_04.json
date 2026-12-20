@@ -4,6 +4,7 @@
  "parent": "c202",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "АДАМАН ТӀЕ-КОГА ЮХУЧУ ХӀУМАНЕХ ЛАЬЦНА ДЕРШ",
   "ru": "Об одежде и обуви",
@@ -19,7 +20,9 @@
    "35. Отгадай загадку: с утра до вечера полные, а до рассвета — голодные?\n(туфли)"
   ],
   "en": [
-   "Riddles about clothing and footwear."
+   "34. Guess the riddle: turn it upward, it is empty; turn it downward, it is full?\n(a hat)",
+   "35. Guess the riddle: full from morning till evening, and hungry until dawn?\n(shoes)"
   ]
- }
+ },
+ "en_from_ru": true
 }

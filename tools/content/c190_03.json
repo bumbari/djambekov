@@ -4,6 +4,7 @@
  "parent": "c190",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ГӀИЛЛАКХ, ОЬЗДАНГАЛЛА",
   "ru": "Этикет, благородство",
@@ -41,7 +42,20 @@
    "13. И тот, кто выпил воду, не предложив рядом стоящему, и тот, кто выпил ее после предложения — оба собаки."
   ],
   "en": [
-   "Proverbs about good manners, nobility, and respectful treatment of others."
+   "1. If you come to people working, work; if you come to people eating, eat.",
+   "2. If you are not a younger man to an elder, you will not be an elder to a younger man.",
+   "3. What an elder has said is never lost.",
+   "4. He who carried out what an elder said never regretted it.",
+   "5. He who did not carry out what an elder said fell off the cliff.",
+   "6. For him who loves etiquette, it is never far away.",
+   "7. Do not argue with your father; speak through your mother.",
+   "8. Good manners made a prince out of a slave, and bad character made a slave out of a prince.",
+   "9. Even a crow stands up when another crow approaches.",
+   "10. A noble man eats in his own home as if he were a guest.",
+   "11. A man is worth what he has set his own price at.",
+   "12. To do good to one who has done you harm is as good as taking revenge on your enemy.",
+   "13. The one who drank the water without offering it to the man standing next to him, and the one who drank it only after being offered it, are both dogs."
   ]
- }
+ },
+ "en_from_ru": true
 }

@@ -4,6 +4,7 @@
  "parent": "c190",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ДЕШАР, ХЬЕКЪАЛ, КХЕТОШ-КХИОР",
   "ru": "Учение, ум, воспитание",
@@ -37,7 +38,18 @@
    "11. Знать что-либо — значит слушать людей."
   ],
   "en": [
-   "Folk sayings on the value of learning, wisdom, and upbringing."
+   "1. Learning is light, and ignorance is darkness.",
+   "2. An illiterate man is like a cow without milk.",
+   "3. If there is no sense in the head, the feet suffer.",
+   "4. A truly wise man is brief in speech.",
+   "5. What you learned as a puppy you will not give up even as a grown dog.",
+   "6. Do not be proud of being brave, and do not boast of being clever.",
+   "7. Wisdom is acquired only by mixing with people.",
+   "8. Value in a person not beauty but kindness and wisdom.",
+   "9. The wit you did not have at twenty, you never will have.",
+   "10. They asked, \"Who is wise?\" They answered, \"The one who asks other people.\"",
+   "11. To know something means to listen to people."
   ]
- }
+ },
+ "en_from_ru": true
 }

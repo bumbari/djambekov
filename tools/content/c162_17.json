@@ -4,6 +4,7 @@
  "parent": "c162",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ГӀИЛЛАКХ",
   "ru": "Этикет",
@@ -21,7 +22,10 @@
    "Когда тот мальчик женился, его жена пришла к постаревшему Дуде. Она принесла ему бурку, оружие, и другие подарки."
   ],
   "en": [
-   "Duda Ismailov sees a woman step aside with her infant to avoid crossing a man’s path. He leaves a weapon beside the boy, who later returns with gifts."
+   "Duda Ismailov was going along his road. A young woman with a child in her arms came toward him. Seeing that he was coming, the mother laid down the child and stepped aside.",
+   "Duda, coming up quickly, as soon as he learned that it was a boy, took a pistol from his belt and laid it beside him.",
+   "When that boy married, his wife came to the aged Duda. She brought him a felt cloak, weapons and other gifts."
   ]
- }
+ },
+ "en_from_ru": true
 }

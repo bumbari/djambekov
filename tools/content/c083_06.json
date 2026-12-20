@@ -4,6 +4,7 @@
  "parent": "c083",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "БУХӀАНАН, МАЛХАН КЪОВСАМ",
   "ru": "Спор совы и солнца",
@@ -26,7 +27,17 @@
    "Вот что происходит с тем, кто пытается жить обманом и ложью."
   ],
   "en": [
-   "An owl boasts that its eyes light the world. When the sun disappears, the darkness exposes the lie, and from then on the owl appears only at night."
+   "In ancient times, when the world was still young, the owl boasted to her bird friends, assuring them that the whole world was lit and made to shine by her own two eyes. Learning of this, the sun addressed the owl:",
+   "\"Do not try to claim my glory and honour for yourself.\"",
+   "But the owl answered contemptuously:",
+   "\"It is you who are trying to claim my glory!\"",
+   "When their quarrel flared up, all living creatures gathered to judge which of them spoke the truth. Some of the beasts and birds believed the owl's words, and the rest took the sun's side.",
+   "\"Very well,\" said the sun, \"I will hide for a while, and you will see how the owl lights up this world.\"",
+   "The sun hid. Utter darkness fell. The owl goggled and rolled her huge eyes with all her might, but the world around her was not lit. When the sun rose again, the world was flooded with bright light. The sun asked:",
+   "\"What do you say now?\"",
+   "Everyone rushed to reproach the owl, and not knowing what to answer for shame, she had to flap her wings and fly away. She hid, and ever since then the owl has never shown herself in daylight, but comes out only at night.",
+   "That is what happens to one who tries to live by deceit and lies."
   ]
- }
+ },
+ "en_from_ru": true
 }

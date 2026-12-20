@@ -4,6 +4,7 @@
  "parent": "c162",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ШОТОЙН АЬСТМАР",
   "ru": "Астамар из шатоя",
@@ -21,7 +22,10 @@
    "Навстречу Астамару из Шатоя попалась молодая женщина с ребенком на руках. Заметив его, она положила сына на землю и отошла в сторону. Подошедший Астамар, узнав, что это мальчик, положил рядом ружье, много денег и ушел."
   ],
   "en": [
-   "Astamar of Shatoi shows respect to a woman and her infant, leaving a weapon and money beside the boy."
+   "There was a good lad named Astamar of Shatoy. People said of him that he was courageous and brave. He was very noble and well brought up.",
+   "In former times, if a man was walking toward a young woman, she would hand the child from her arms to someone else or lay it on the ground and step aside.",
+   "A young woman with a child in her arms came toward Astamar of Shatoy. Noticing him, she laid her son on the ground and stepped aside. Astamar, coming up and learning that it was a boy, laid his rifle and a lot of money beside him and went away."
   ]
- }
+ },
+ "en_from_ru": true
 }

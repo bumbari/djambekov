@@ -4,6 +4,7 @@
  "parent": "c209",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ХЬАША",
   "ru": "Гость",
@@ -24,7 +25,11 @@
    "4. Нерадостный (скучный) гость — говорят, к беде."
   ],
   "en": [
-   "Signs foretelling visitors and related customs of hospitality."
+   "1. If a rooster crows facing the house, they say a guest will come.",
+   "2. If a thrown object lands standing upright, they say a guest will come.",
+   "3. If a guest changes the master of the house, they say the guest must give a goat.",
+   "4. A joyless (dull) guest, they say, means trouble."
   ]
- }
+ },
+ "en_from_ru": true
 }

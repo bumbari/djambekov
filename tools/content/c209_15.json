@@ -4,6 +4,7 @@
  "parent": "c209",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ИРС",
   "ru": "Счастье",
@@ -20,7 +21,9 @@
    "2. Если ласточка вьет гнездо в доме — говорят, будет счастье (благодать)."
   ],
   "en": [
-   "Signs associated with happiness and well-being."
+   "1. If you mend a garment without taking it off, they say your happiness will go away; you may sew it with your little finger in your mouth.",
+   "2. If a swallow builds its nest in the house, they say there will be happiness (blessing)."
   ]
- }
+ },
+ "en_from_ru": true
 }

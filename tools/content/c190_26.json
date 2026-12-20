@@ -4,6 +4,7 @@
  "parent": "c190",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ДОШ",
   "ru": "Слово",
@@ -51,7 +52,25 @@
    "18. Пока слово не вылетело из губ, оно твой раб; вылетело — ты его раб."
   ],
   "en": [
-   "Sayings about the power of words, promises, and responsibility for what is said."
+   "1. Do not say a word that you will regret having said.",
+   "2. Even a deaf man hears an evil word.",
+   "3. At the people's assembly, the word of a father with seven sons is listened to with respect.",
+   "4. A word spoken from a pure heart reaches the heart.",
+   "5. A kind word counts as alms, an evil word as a sin.",
+   "6. Where a worthy man goes, he carries a word; where a crow goes, it carries shame.",
+   "7. On the longest road, one stroke of the whip is enough for a good horse; in the largest square, one word is enough for a wise man.",
+   "8. What a man has on his mind, his tongue blurts out.",
+   "9. A gun killed one man, and the tongue killed a thousand.",
+   "10. \"I do not know\" is one word; \"I saw\" and \"I noticed\" are a thousand words.",
+   "11. A kind word has melted even a mountain.",
+   "12. A kind word has turned even a mountain to gold.",
+   "13. A kind word has lured even a snake out of its hole.",
+   "14. If your word is not a word, your oath is not an oath either.",
+   "15. Do not take a step without looking ahead; do not speak a word without looking back.",
+   "16. Every word has its place.",
+   "17. A word spoken out of place is not heard.",
+   "18. As long as the word has not flown from your lips, it is your slave; once it has flown, you are its slave."
   ]
- }
+ },
+ "en_from_ru": true
 }

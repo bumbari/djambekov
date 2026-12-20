@@ -4,6 +4,7 @@
  "parent": "c209",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ӀАЛАМАН ХИЙЦАМАШ",
   "ru": "Изменения в природе",
@@ -66,7 +67,32 @@
    "25. Если убитую змею повесить на кусты или на забор — говорят, к ненастью."
   ],
   "en": [
-   "Folk signs about changing weather, animal behavior, and seasonal events."
+   "1. If the morning is red, they say there will be foul weather (bad weather), and if the evening is red, the weather will be fair.",
+   "2. If smoke goes straight up, they say the weather will be fair, and if it drifts sideways (along the ground), it will be overcast.",
+   "3. If a horse lies down (on the ground), they say bad weather is coming.",
+   "4. If a cat lies curled up in a ball, they say bad weather is coming.",
+   "5. If the stars in the sky are thick (close together), they say bad weather is coming.",
+   "6. If a ring (halo) forms around the moon, they say bad weather is coming, and when the moon is clear and bright, the weather will be good.",
+   "7. If swallows fly low, almost touching the ground, they say bad weather will come, and if they fly very high in the sky, there will be no bad weather.",
+   "8. If a child who cannot yet talk makes \"bur-bur\" sounds, they say bad weather is coming.",
+   "9. If the joints of a person with rheumatism (aching joints) suddenly begin to hurt, they say bad weather is near.",
+   "10. If the eyes of a blue-eyed (light-eyed) person become too bright, they say bad weather is coming.",
+   "11. If snails climb up onto greenery (plants, trees), they say the winter will be cold.",
+   "12. If in autumn the intestines of a slaughtered animal are shrivelled, they say the winter will be cold.",
+   "13. If a cat washes its face with its right paw, they say the weather will be fair, and if with its left paw, bad weather is coming.",
+   "14. If a dog rolls in the snow, they say there will be a blizzard.",
+   "15. If crows raise a clamour (cawing) in the morning, they say bad weather is coming.",
+   "16. If hens cluck, they also say bad weather is coming.",
+   "17. If an oriole sings, that too means bad weather.",
+   "18. If thunder rumbles from the south for the first time, they say the weather will be fair.",
+   "19. If ants scurry restlessly to and fro, it means bad weather is approaching.",
+   "20. If the rivers (waters) roar, they say the weather will be fair.",
+   "21. If people splash each other with water, they say bad weather is coming.",
+   "22. If children play with old knucklebones, they say bad weather is coming.",
+   "23. If, while a sapling is being planted, the moon shines at night and there are many stars in the sky, they say the planted tree will bear abundant fruit.",
+   "24. If an anthill is destroyed, they say bad weather is coming.",
+   "25. If a killed snake is hung on bushes or on a fence, they say bad weather is coming."
   ]
- }
+ },
+ "en_from_ru": true
 }

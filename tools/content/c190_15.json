@@ -4,6 +4,7 @@
  "parent": "c190",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ӀОВДАЛАЛЛА",
   "ru": "Глупость",
@@ -21,7 +22,10 @@
    "3. Глупец чем дольше живет, тем больше глупеет."
   ],
   "en": [
-   "Proverbs mock foolishness and unreasonable decisions."
+   "1. The donkey that was driven out onto the grass wandered off into the thorns.",
+   "2. \"You have shown that you are a fool,\" someone was told. \"I did not show it; they found out for themselves,\" he answered.",
+   "3. The longer a fool lives, the more foolish he becomes."
   ]
- }
+ },
+ "en_from_ru": true
 }

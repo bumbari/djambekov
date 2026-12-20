@@ -4,6 +4,7 @@
  "parent": "c141",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "БЕРИЙН ЛОВЗАРШ",
   "ru": "Детские игры",
@@ -82,7 +83,40 @@
    "Дар-ров!"
   ],
   "en": [
-   "Descriptions of children’s games and how to play them."
+   "1. The game of takhtarg",
+   "A takhtarg is a bowl made of clay. It is laid on the hand and struck flat against a sheaf or smooth ground. When it is struck flat, this bowl must burst with a noise, \"takh.\" If two or three or four compete, the one whose bowl has the smaller hole (or has not burst at all) is considered the loser. The loser must pinch off a bit of clay from his own bowl and plug the hole in the winner's bowl.",
+   "Striking the bowl against the ground, the children sing this little song:",
+   "Takhtarg, takhtarg, burst,",
+   "Knock out both of Shaytan's eyes.",
+   "2. The game \"Stand in a Circle\"",
+   "The players stand in a circle, having sent one into the middle. Then, by putting the questions below to the one standing in the middle, the game goes on, and he gives the answers with song and gestures:",
+   "Those standing in the circle: Tell us, our brother, how is wheat sown?",
+   "The one in the middle: This is how wheat is sown, this is how wheat is sown (showing it with gestures).",
+   "Those standing in the circle: Tell us, our brother, how does wheat come up?",
+   "The one in the middle: This is how it comes up, this is how it comes up (showing it with gestures).",
+   "Those standing in the circle: Tell us, our brother, how is wheat reaped?",
+   "The one in the middle: This is how it is reaped, this is how it is reaped... (imitating reaping with a scythe).",
+   "Those standing in the circle: Tell us, our brother, how is wheat threshed?",
+   "The one in the middle: This is how it is threshed, this is how it is threshed (having laid down a sheaf, he imitates blows with a flail).",
+   "Those standing in the circle: Tell us, our brother, how is wheat ground?",
+   "The one in the middle: This is how it is ground, this is how it is ground (imitating the turning of a millstone).",
+   "Those standing in the circle: Tell us, our brother, how is bread made from flour?",
+   "The one in the middle: This is how it is made, this is how it is made (imitating the kneading of dough).",
+   "Those standing in the circle: Tell us, our brother, how is bread eaten?",
+   "The one in the middle: This is how it is eaten...",
+   "3. The game of kulek",
+   "A short wooden stick the size of a forefinger is set up (it is called the kulek). From it five lines are drawn, leaving about a metre between each line. The one who must \"drive\" is decided by measuring fists along the stick.",
+   "The driver is freed only when he catches the kulek thrown up by the stick. If he catches it, the one who struck with the stick takes his place as driver.",
+   "The first strike of the stick against the kulek is made from the farthest (fifth) line. If the driver does not catch the kulek, the striker moves to the fourth line. Then to the third, then the second. And finally to the first line.",
+   "Only once you are on the first line, without letting the stick out of your hands, do you have the right to strike the kulek. This right is earned by reaching the first line. Then you strike the kulek five times with all your strength, each time knocking it far away.",
+   "From the other four lines, the thrown stick must be knocked out of the fist toward the kulek.\nAfter you yourself have struck with the stick five times on the first line, the game begins again from the farthest, fifth line.",
+   "Before throwing the stick at the kulek, they sing this song, and then throw the stick at the kulek:",
+   "There goes a cart,",
+   "Behind the cart a dog,",
+   "Behind the dog a kulek,",
+   "Behind the kulek Musa,",
+   "Dar-rov!"
   ]
- }
+ },
+ "en_from_ru": true
 }

@@ -4,6 +4,7 @@
  "parent": "c209",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ДЕГӀ ДАККХАР",
   "ru": "Рост тела",
@@ -22,7 +23,10 @@
    "3. Если ударить ивовым прутом быка — говорят, он не вырастет."
   ],
   "en": [
-   "Signs concerning height and physical growth."
+   "1. If you are touched (struck) with the broom used to sweep the ground, they say you will remain short.",
+   "2. If you strike someone with a willow switch, or carry one in your hands, they say you will remain short.",
+   "3. If you strike an ox with a willow switch, they say it will not grow."
   ]
- }
+ },
+ "en_from_ru": true
 }

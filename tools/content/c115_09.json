@@ -4,6 +4,7 @@
  "parent": "c115",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ЦХЬОГАЛЛИЙ, КЪИГГИЙ",
   "ru": "Лисица и ворона",
@@ -35,7 +36,26 @@
    "Лиса упала на землю и разбилась. С тех пор ворона спокойно отправлялась на охоту, не беспокоясь о судьбе своего птенца.\n(перевод Тамары Чагаевой)"
   ],
   "en": [
-   "The fox steals one of the crow’s chicks while the crow is away searching for food. The crow devises revenge that sends the fox falling to her death."
+   "A fox and a crow lived in a thick forest. Each of them had three young. One day the crow set off to find food for her little ones.",
+   "As soon as she was out of sight, the fox decided to eat one of the crow's chicks. \"The crow will never know who did it,\" the fox decided, and she ate the chick.",
+   "The crow, returning home, told the fox that someone had stolen her chick, and asked whether she knew who had done it.",
+   "\"I do not know,\" the fox answered. \"While I was at home, nobody came here.\"",
+   "On the second day too the crow set off for food for her chicks. She was hardly out of sight when the fox ate another chick. Licking her lips thoroughly, she returned to her burrow and sat down calmly at the entrance.",
+   "Having lost her second chick as well, the crow was very upset.",
+   "\"Again this time you did not notice who carried off my chick?\" the crow asked the fox.",
+   "\"I do not know who could have done such a thing,\" the fox answered. \"And today too nobody came here.\"",
+   "When the fox gave the same answer the second time, the crow suspected foul play. \"Who could have eaten them except her, if nobody came here?\" she thought.",
+   "Having made certain that this was the fox's doing, on the third day the crow pretended to be going hunting and said to the fox:",
+   "\"Would you not like to come hunting with me? There are hens, ducks and other creatures there that you might like. You will eat your fill and come home.\"",
+   "\"Oh, come now,\" the fox said to the crow. \"How do you imagine that? You will get there through the air, and how am I to keep up with you? I do not want to drag myself there on foot,\" the fox answered.",
+   "\"In that case I will carry you on my back,\" the crow answered.",
+   "\"In that case I can go with you,\" said the fox.",
+   "Having seated the fox on her back, the crow set off hunting. Rising high into the sky, she shook her off sharply, and the fox fell like a stone.",
+   "Drawing near her in flight, the crow asked:",
+   "\"What is on your mind, fox?\"",
+   "\"A lot is on my mind, including your third chick, which I did not manage to eat,\" the fox answered.",
+   "The fox hit the ground and was smashed. From then on the crow went hunting in peace, not worrying about the fate of her chick.\n(Russian translation by Tamara Chagaeva)"
   ]
- }
+ },
+ "en_from_ru": true
 }

@@ -4,6 +4,7 @@
  "parent": "c162",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ВОРХӀ ВЕШИН ЙИШИН ЭКЪА",
   "ru": "Плита семеро братьев и их сестры",
@@ -19,7 +20,9 @@
    "В те древние времена у людей были большие тела. Теперь эту плиту не поднимут и несколько человек."
   ],
   "en": [
-   "According to the legend, the sister of seven brothers lifted a massive stone by herself near a tower in Tazbichi."
+   "In Tazbichi on the slope of a mountain a tower still stands. They say it was built by seven brothers. Where this tower stands lies a big stone. People tell that in former times, during the building of this tower, the sister of the seven brothers laid down this stone with one hand, having brought food on it to her brothers who were building the tower.",
+   "In those ancient times people had large bodies. Now even several people could not lift this slab."
   ]
- }
+ },
+ "en_from_ru": true
 }

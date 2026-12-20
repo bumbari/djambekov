@@ -4,6 +4,7 @@
  "parent": "c209",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "КХИБОЛУ ТИДАМАШ",
   "ru": "Другие приметы",
@@ -74,7 +75,35 @@
    "28. Когда начнет петь кукушка и зацветет мушмула — говорят, вспашку поля дальше прекращают."
   ],
   "en": [
-   "Other signs about health, relationships, everyday actions, and future events."
+   "1. If you wash your hair for the first time while snow still lies on the firewood, they say you will go grey early.",
+   "2. If two people say the same word at the same moment, they say there will be joy on the day they named.",
+   "3. If before saying what you had in mind you forget it, they say it is true.",
+   "4. If you look in the mirror often, they say the mirror will take your beauty.",
+   "5. If you stick something into the ground and leave it so, they say your mother's head will ache.",
+   "6. If you step on someone's foot or heel, they say you will shorten your mother's life, unless you are stepped on in return.",
+   "7. If you sit on the threshold, they say you will shorten your mother's life.",
+   "8. If you look at a girl from behind, they say the love will pass.",
+   "9. If you choke while eating or drinking, they say you are eating without appetite at the house of the host.",
+   "10. If you point a blade at a person, they say he will cut himself.",
+   "11. If you see a frog at the beginning of spring, they say your body will feel heavy this year, and if you see a butterfly, your body will feel light.",
+   "12. What you do must be done three times; they say if you do not, a black dog will bite you.",
+   "13. If you draw an unused needle across it, they say a boil (abscess) will go away.",
+   "14. What you mocked, they say, will happen to you.",
+   "15. At the place where twin brothers ploughed with a wooden plough and twin oxen, they say a spring that never dries up must flow.",
+   "16. A good horse sleeps standing.",
+   "17. If you throw away the shells of fried eggs, they say the hens will stop laying.",
+   "18. If you hang eggshells on fruit trees, they say there will be much fruit.",
+   "19. If you draw a tail torn from a living wolf across the girl you love, they say she will fall madly in love with you.",
+   "20. If you get a hedgehog's spine and wear it pinned in your clothes, they say money will never run out.",
+   "21. A marriage made in spring, they say, is a city built on ice.",
+   "22. She who marries in spring, they say, will return, and she who marries in autumn will stay.",
+   "23. If the word \"snake\" is spoken in the yard, they say the milk will not curdle.",
+   "24. A good housewife will not seat the master of the house with the children, nor feed the ox together with the calves.",
+   "25. If you go to sleep wearing socks, they say a disease you have caught will not go away.",
+   "26. Joy ends with a wedding (merrymaking), and sorrow ends with a funeral feast.",
+   "27. If you turn the shoes of a person who raves in his sleep the other way round, they say he will fall silent.",
+   "28. When the cuckoo begins to sing and the medlar blooms, they say ploughing of the field is stopped from then on."
   ]
- }
+ },
+ "en_from_ru": true
 }

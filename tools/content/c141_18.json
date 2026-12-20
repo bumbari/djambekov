@@ -4,6 +4,7 @@
  "parent": "c141",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ЛИЙЧИНА А ДЕВЛЛА, ХИ ЧУЬРА ХЬАЛАДОВЛУШ ОЛУШ ДОЛУ\nДЕШНАШ",
   "ru": "Слова, произносимые после купания, выходя из воды",
@@ -25,7 +26,12 @@
    "Я выберусь."
   ],
   "en": [
-   "Short sayings children recite as they climb out of the water."
+   "One foot, two feet,",
+   "The foot of Shaytan.",
+   "In spite of Shaytan.",
+   "Having dived three times,",
+   "I will get out."
   ]
- }
+ },
+ "en_from_ru": true
 }

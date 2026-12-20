@@ -4,6 +4,7 @@
  "parent": "c141",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ПХЬИД ГИЧА, ОЛУШ ДОЛУ ДЕШНАШ",
   "ru": "Слова, произносимые при виде лягушки",
@@ -23,7 +24,11 @@
    "Посох муллы волоча."
   ],
   "en": [
-   "Short words recited when a frog is spotted."
+   "Toad-frog, toad-frog,",
+   "You came to my yard,",
+   "Wearing Musa's shoes,",
+   "Dragging the mullah's staff."
   ]
- }
+ },
+ "en_from_ru": true
 }

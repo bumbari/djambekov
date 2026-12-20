@@ -4,6 +4,7 @@
  "parent": "c190",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ӀАЛАМ",
   "ru": "Природа",
@@ -31,7 +32,15 @@
    "8. Вода не всегда течет по одному руслу."
   ],
   "en": [
-   "Folk observations about nature, weather, animals, and the world around us."
+   "1. The darker the night, the brighter the stars.",
+   "2. The spring wind carries soot, the autumn wind carries lime.",
+   "3. In autumn one spoonful of rain makes a cartload of mud; in summer a cartload of rain makes a spoonful of mud.",
+   "4. However long it flows, water will not run dry.",
+   "5. Water has its troubles from the very source.",
+   "6. When a kite settles on the haystack, it is a sign that autumn has come.",
+   "7. There is no winter without snow, and no summer without warmth.",
+   "8. Water does not always flow in one channel."
   ]
- }
+ },
+ "en_from_ru": true
 }

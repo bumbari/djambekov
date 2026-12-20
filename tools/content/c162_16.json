@@ -4,6 +4,7 @@
  "parent": "c162",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ИСМАЙЛИН ДУДА",
   "ru": "Дуда исмаилов",
@@ -29,7 +30,14 @@
    "— У нее есть и теленок, ты придешь увести и его, — сказал он. Свекры узнали о том, что он сделал."
   ],
   "en": [
-   "Duda Ismailov meets a woman crying because her promised wedding cow was withheld. He gives her a cow and its calf from his own herd."
+   "In his youth Duda Ismailov tended his livestock. A young woman was coming toward him. This woman was weeping. Going out to meet her, Duda asked:",
+   "\"Why are you weeping, what has happened to you?\"",
+   "Seeing that she would not be let go, the young woman answered: when she had come to her father's house after her marriage, her father had said that he would give her a cow, but her stepmother had not given it, and she was weeping because she had nothing to show to her parents-in-law.",
+   "Duda asked: \"What colour was she, and did you say whether she has a calf or not?\"",
+   "The woman answered that she had not said.",
+   "Then Duda caught and made her take the cow from his own livestock.",
+   "\"She has a calf too, you will come to take it as well,\" he said. The parents-in-law learned of what he had done."
   ]
- }
+ },
+ "en_from_ru": true
 }

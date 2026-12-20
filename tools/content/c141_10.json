@@ -4,6 +4,7 @@
  "parent": "c141",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "БЕРАША, ЦӀЕРАНА ГОНДХЬА ХЕВШИЧА ЛОКХУШ ЙОЛУ ЙИШ",
   "ru": "Песня, которую поют детьми, когда они сидят вокруг огня",
@@ -19,7 +20,9 @@
    "Огненная курица, сюда."
   ],
   "en": [
-   "A song children sing while sitting around a fire."
+   "Smoke, smoke, go over there,",
+   "Fiery hen, come over here."
   ]
- }
+ },
+ "en_from_ru": true
 }

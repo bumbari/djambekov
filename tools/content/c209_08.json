@@ -4,6 +4,7 @@
  "parent": "c209",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "КЪОЬЛЛА",
   "ru": "Бедность",
@@ -20,7 +21,9 @@
    "2. Сборы (наряды) бедного человека — говорят, это бритье бороды."
   ],
   "en": [
-   "Signs associated with poverty and hardship."
+   "1. If you cut your nails on a Friday, they say you will become poor.",
+   "2. A poor man's preparations (his finery), they say, is shaving his beard."
   ]
- }
+ },
+ "en_from_ru": true
 }

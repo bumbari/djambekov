@@ -110,6 +110,8 @@ def prose_panel(p, l, ents, G, used):
     source_note = None
     if l == 'ce' and p.get('parent') == 'c209':
         paras, source_note = paras[:-1], paras[-1]
+    if l == 'en' and p.get('en_from_ru'):
+        out.append('<p class="sub">English translation made from the Russian text.</p>')
     for para in paras:
         if l == 'ce':
             h, i = mark(para, ents)
@@ -212,7 +214,10 @@ def main():
         crumbs.append(f'<span lang="ce" aria-current="page">{esc(p["title"]["ce"])}</span>')
         ents = [e for e in G if e['page'] == pid]
         used = set()
-        if p.get('ru_full'):
+        if p.get('ru_full') and p.get('en_full'):
+            desc = (f'{p["title"]["ru"]}. Чеченский фольклор из сборника Ш.А. Джамбекова: оригинал, '
+                    f'переводы на русский и английский, слова для запоминания.')
+        elif p.get('ru_full'):
             desc = (f'{p["title"]["ru"]}. Чеченский фольклор из сборника Ш.А. Джамбекова: оригинал, '
                     f'русский перевод, краткое содержание на английском языке.')
         elif p.get('summary_only'):

@@ -4,6 +4,7 @@
  "parent": "c083",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ЛАЙКЪЕДАРАН БУЬЙСА",
   "ru": "Ночь Лайлат аль-Кадр",
@@ -24,7 +25,15 @@
    "Говорят, этот камень по сей день стоит у того родника."
   ],
   "en": [
-   "On a sacred night, a mother grows angry when her daughter is late returning from the spring and utters a curse. The girl instantly turns to stone, which legend says still stands by the water."
+   "They say that a couple had an only daughter. She was a famous beauty, and in the whole village there was no girl lovelier than she. It was the holy month of Ramadan.",
+   "One night, when the moon was at its zenith, honoured guests unexpectedly came to the house. The mother rushed to prepare a meal, but found that there was no drinking water left in the house. She turned to her daughter:",
+   "\"Run quickly to the spring and bring water for the guests.\"",
+   "The girl went off to the spring. Time passed, but there was still no water. The mother, not knowing how to entertain the guests without tea and food, grew agitated and exclaimed in anger:",
+   "\"May you turn to stone, how long can we wait for you!\"",
+   "And that night, they say, was the holy Night of Power (Laylat al-Qadr), when any words and curses come true instantly.",
+   "And the girl, standing by the stream with a jug of water, was at that same instant turned into a cold block of stone.",
+   "They say this stone stands by that spring to this day."
   ]
- }
+ },
+ "en_from_ru": true
 }

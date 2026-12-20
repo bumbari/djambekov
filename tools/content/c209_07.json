@@ -4,6 +4,7 @@
  "parent": "c209",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "РИЦКЪА",
   "ru": "Пропитание (достаток)",
@@ -22,7 +23,10 @@
    "3. Ищущему неправедное богатство, мир сам ставит подножку."
   ],
   "en": [
-   "Signs concerning money, prosperity, and livelihood."
+   "1. If at the new moon, when you first see the crescent, you happen to hold money or food in your hands, they say there will be enough money or sustenance until the end of that month.",
+   "2. If sparks from the fire fly at you, they say wealth will come.",
+   "3. For one who seeks unrighteous wealth, the world itself sets a snare."
   ]
- }
+ },
+ "en_from_ru": true
 }

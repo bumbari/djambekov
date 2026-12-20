@@ -4,6 +4,7 @@
  "parent": "c209",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ӀОЖАЛЛА",
   "ru": "Смерть",
@@ -20,7 +21,9 @@
    "2. Если в селе закричит сова — говорят, кто-то умрет."
   ],
   "en": [
-   "Omens associated with death and misfortune."
+   "1. If a dog howls and the cattle bellow, they say someone in the village will die.",
+   "2. If an owl screeches in the village, they say someone will die."
   ]
- }
+ },
+ "en_from_ru": true
 }

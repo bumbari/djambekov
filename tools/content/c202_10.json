@@ -4,6 +4,7 @@
  "parent": "c202",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ХЬАЙБАНЕХ, ДИЙНАТЕХ ЛАЬЦНА ДЕРШ",
   "ru": "О животных и птицах",
@@ -29,7 +30,14 @@
    "71. Отгадай загадку: вода — этот мир, а мир — тот свет?\n(рыба)"
   ],
   "en": [
-   "Riddles about animals and birds."
+   "65. Guess the riddle: on leaving, it leaves what goes away; on arriving, it brings what is brought?\n(a cow)",
+   "66. Guess the riddle: a bridge for water, a companion for the road?\n(a horse)",
+   "67. Guess the riddle: a prince by day, and a slave by night?\n(a dog)",
+   "68. Guess the riddle: a scrap of carpet lying on white stones?\n(a brooding hen)",
+   "69. Guess the riddle: a speckled purse by the water?\n(a frog)",
+   "70. Guess the riddle: it bellows, but it is not a bull; it digs the earth, but it is not a pig?\n(a beetle)",
+   "71. Guess the riddle: water is this world, and the world is the next?\n(a fish)"
   ]
- }
+ },
+ "en_from_ru": true
 }

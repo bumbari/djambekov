@@ -4,6 +4,7 @@
  "parent": "c141",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "БЕРИЙН ЭШАРШ",
   "ru": "Детские песни",
@@ -83,7 +84,41 @@
    "Терпение — на краю моей шапки."
   ],
   "en": [
-   "A collection of children’s songs and rhyming verses."
+   "1. The cat played the accordion,",
+   "The mouse beat the drum,",
+   "Aset broke into a dance,",
+   "Duda brought home a wife.",
+   "2. Kitty, kitty, big one,",
+   "Nur-Baki is as big as she is,",
+   "When I am not at home,",
+   "He may eat our sour cream.",
+   "3. The fox's song:",
+   "\"Come, fox,",
+   "Come, fox,",
+   "To the neighbouring village",
+   "Let us go with you",
+   "To steal the grassy alder.\"",
+   "\"I would go,",
+   "I would go,",
+   "If the Chechen lad",
+   "In the white hat",
+   "Would not comb",
+   "The fibrous ropes,",
+   "Would not take aim",
+   "With a flintlock gun,",
+   "Would not hang me",
+   "On the market stall.\"",
+   "4. I walked and walked,",
+   "I walked on a pilgrimage,",
+   "The Hajji gave me a gift for the glad tidings,",
+   "I gave the gift to the dog,",
+   "The dog gave me a puppy,",
+   "I gave the puppy to the shepherd,",
+   "The shepherd gave me a ram,",
+   "I gave the ram to God,",
+   "God gave me patience.",
+   "The patience is on the edge of my hat."
   ]
- }
+ },
+ "en_from_ru": true
 }

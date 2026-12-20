@@ -4,6 +4,7 @@
  "parent": "c162",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "САТИЙСАР",
   "ru": "Ожидание",
@@ -37,7 +38,18 @@
    "С тех пор прошло много времени. Девушке исполнилось более ста лет, а замуж она так и не вышла. О том, почему она не вышла замуж, девушка рассказывала так: в ту минуту, когда она сидела опечаленная и опозоренная, он сделал ее лицо светлым, не забывая о чести, оказанной им, и она ждала его прихода. Сколько бы лет ни прошло, ей и в голову не приходило, что он не придет."
   ],
   "en": [
-   "Zelimkhan defends a poor young woman humiliated by her wealthy suitor at a celebration. His intervention stays with her, and she waits for him all her life."
+   "In one village there lived a girl who was courted by a young man from a rich family of the same village. The girl herself came from a poor family. Because of his wealth the young man spoke to the girl from above.",
+   "One day there was a big lovzar in the village, and the young man who was courting her sent word to the girl sitting next to her proposing to amuse themselves. The girl sat, not knowing whether she was on earth or in heaven, disgraced before her peers.",
+   "While she sat in this hard position, a young horseman sitting in the opposite corner sent her word. He was dressed in modest clothes and a long black felt cloak. The girl was glad.",
+   "The horseman himself did not dance, but made others dance. Every time the girl came out to dance, the horseman fired a pistol. So quite a long time passed. The rich young man, wishing to know who had dared to do such honour to the girl he had mocked, said:",
+   "\"Do not fire pistols; the one who fired will still have business with me, there are children here.\"",
+   "But the horseman fired his pistol again when the girl came out to dance. The rich young man leapt up and ran over. The horseman, who did not like noise, said:",
+   "\"People from the authorities may arrive here any moment, so it is time for me to go, and our business we will settle without witnesses, we will meet again!\"",
+   "Then he went up to the girl and said:",
+   "\"I will come back for you, do not marry, I am Zelimkhan from Kharachoy.\"",
+   "Having said these words, the horseman mounted his horse and rode away. The girl stood for a long time as if spellbound. And the rich young man's face changed as soon as he heard Zelimkhan's name.",
+   "A great deal of time has passed since then. The girl is over a hundred years old, and she never married. Why she did not marry the girl told like this: at the moment when she sat sad and disgraced, he had made her face bright, not forgetting the honour he had shown, and she waited for his coming. However many years passed, it never entered her head that he would not come."
   ]
- }
+ },
+ "en_from_ru": true
 }

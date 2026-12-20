@@ -4,6 +4,7 @@
  "parent": "c162",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "КЪИЗА ӀАДАТ",
   "ru": "Жестокий обычай",
@@ -41,7 +42,20 @@
    "— После того как ты ушел с дедушкой, я остался в смятении, думая, что и мне когда-нибудь придется сделать со своим отцом то, что мой отец сделал со своим отцом. Как хорошо, что ты привез дедушку домой и успокоил мою душу."
   ],
   "en": [
-   "A son takes his aged father away to abandon him, following a cruel custom. His own son’s words make him reconsider and bring his father home."
+   "When an old man had grown old and lost his strength, and had become a burden to the family, his son, following a custom rooted among the people, would put his father in a basket and take him on a horse cart to throw him out. He took him far, where people do not go. He brought him to the edge of a cliff, and when he was about to throw him down, the father said to his son:",
+   "\"When you throw me out, do not throw the basket out with me.\"",
+   "The son asked his father:",
+   "\"Why do you say that?\"",
+   "The father answered:",
+   "\"This basket will be of use to you yourself when your son brings you to throw you out in the same way as you are doing to me now.\"",
+   "When he gave this advice, the son thought hard and carried his father back home.",
+   "As they were approaching the house, the man's son ran out to meet them. Surprised, he said to his father:",
+   "\"Oh, you are bringing our grandfather back. Did you not take him to throw him out?\"",
+   "The father answered his son:",
+   "\"Grandfather said to me: 'Do not throw out the basket with me, it will be of use to you yourself when the time comes for your son to throw you out.' When he said this, I thought and decided that I was acting badly, and here I am carrying him back home.\"",
+   "Then the little son said to his father:",
+   "\"After you went off with Grandfather, I was left in turmoil, thinking that some day I too would have to do to my father what my father did to his father. How good it is that you brought Grandfather home and set my soul at rest.\""
   ]
- }
+ },
+ "en_from_ru": true
 }

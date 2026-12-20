@@ -4,6 +4,7 @@
  "parent": "c190",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "МАЛО",
   "ru": "Лень",
@@ -25,7 +26,12 @@
    "5. Ленящийся что-либо делать и лицо моет без спешки."
   ],
   "en": [
-   "Proverbs warn against laziness and idleness."
+   "1. When he was asked, \"Why are you going to pasture so late?\" he answered, \"I may be going late, but I will come home early.\"",
+   "2. In winter the dog makes a vow: as soon as spring comes, I will build myself a kennel; and in spring it lies under the cart until winter again.",
+   "3. No honey ever came from laziness.",
+   "4. He who was afraid of hardship never reached anything good.",
+   "5. He who is too lazy to do anything washes his face without hurry as well."
   ]
- }
+ },
+ "en_from_ru": true
 }

@@ -4,6 +4,7 @@
  "parent": "c141",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "БЕРАША, БИРДОЛГ ГИЧА, ОЛУШ ДОЛУ ДЕШНАШ",
   "ru": "Слова, произносимые детьми при виде летучей мыши",
@@ -26,7 +27,12 @@
    "*ЙИСТБАЬРГ - корчить гримасу (диал.)"
   ],
   "en": [
-   "A children’s chant recited at the sight of a bat."
+   "Bat, bat,",
+   "They say your father and mother have died,",
+   "They say a sister and brother are left,",
+   "They say you carry a sack of eggs on your back.",
+   "*YISTBARG: to make a face (dialect)"
   ]
- }
+ },
+ "en_from_ru": true
 }

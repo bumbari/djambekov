@@ -4,6 +4,7 @@
  "parent": "c141",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "БЕРАША, ДОДА ЛАЬЦЧА, ОЛУШ ДОЛУ ДЕШНАШ",
   "ru": "Слова, произносимые детьми, когда поймают божью коровку",
@@ -21,7 +22,10 @@
    "и обувь."
   ],
   "en": [
-   "Short rhyming words associated with catching a ladybug."
+   "Ladybird, ladybird, when you come back,",
+   "Bring me jeans and a shirt,",
+   "and shoes."
   ]
- }
+ },
+ "en_from_ru": true
 }

@@ -4,6 +4,7 @@
  "parent": "c190",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ХЬАЛ",
   "ru": "Богатство, положение",
@@ -31,7 +32,15 @@
    "8. Перекормленный осел бесится, конь идет на колья, человек — лопается."
   ],
   "en": [
-   "Sayings about wealth, status, and a person’s true worth."
+   "1. Money has found the road to heaven.",
+   "2. In winter, money found a melon on Mount Kazbek.",
+   "3. He who has love speaks of love; he whose soul is poor speaks of wealth.",
+   "4. He who is deceived by love becomes soft-hearted; he who is deceived by wealth becomes hard-hearted.",
+   "5. The donkey that grew too fat fell off the cliff.",
+   "6. Wealth grows by looking after what you already have.",
+   "7. He who is drunk on vodka sobers up; he who is drunk on wealth does not.",
+   "8. An overfed donkey goes wild, a horse runs onto the stakes, and a man bursts."
   ]
- }
+ },
+ "en_from_ru": true
 }

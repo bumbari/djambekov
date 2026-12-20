@@ -4,6 +4,7 @@
  "parent": "c141",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "БЕРАША, ЛИЙЧИНА ДЕВЛЧА, ШАЙН ТӀАДИЙНА ХӀУМАНАШ ЯКЪОШ\nОЛУШ ДОЛУ ДЕШНАШ",
   "ru": "Слова, произносимые детьми после купания, когда они сушат намоченную одежду",
@@ -23,7 +24,11 @@
    "Мои вещи заставь высохнуть."
   ],
   "en": [
-   "Words children say while drying their wet clothes after bathing."
+   "Sun, sun, look,",
+   "Make the crow's eye pop out,",
+   "Make the bird's beard burn,",
+   "Make my things dry."
   ]
- }
+ },
+ "en_from_ru": true
 }

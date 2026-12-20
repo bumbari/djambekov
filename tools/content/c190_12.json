@@ -4,6 +4,7 @@
  "parent": "c190",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ДОВ, ТӀОМ",
   "ru": "Ссора, война",
@@ -23,7 +24,11 @@
    "4. Война человека не родила, война человека убила."
   ],
   "en": [
-   "Folk wisdom about quarrels, hostility, and war."
+   "1. He is no man who does not quarrel when there is a quarrel and does not make peace after it.",
+   "2. A quarrel is not milk soup.",
+   "3. He who seeks evil does not escape misfortune.",
+   "4. War did not give birth to man; war killed man."
   ]
- }
+ },
+ "en_from_ru": true
 }

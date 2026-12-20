@@ -4,6 +4,7 @@
  "parent": "c162",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "КЪИНОЙХ ЦӀАНВАЛАР",
   "ru": "Очищение от грехов",
@@ -38,7 +39,18 @@
    "— Всадник, которого ты убил, спешил внести раздор между любящими друг друга девушкой и юношей, чтобы она не вышла за него. Ты убил его справедливо. Вносить раздор между любящими — большой грех. С тебя снялись все твои грехи."
   ],
   "en": [
-   "A sinner asks an elder how to atone. Caring for a peach tree, he learns that an act he thought sinful protected two lovers."
+   "There was a man on whom many sins lay, and he was in a hard position. They say he went to an old man.",
+   "The old man said:",
+   "\"Here is a peach stone for you. Go out into an open field, try to build yourself a house there and plant this peach stone. Until you die, do not let a single person pass without feeding him. When your sins fall away, this peach tree will blossom.\"",
+   "The man went as the old man told him, planted the peach stone and lived, sparing food for no passer-by.",
+   "One day a horseman galloped by. Stopping him, the man invited him to come into the house and eat. But the horseman, pushing him away, said that he was in a hurry, and galloped on.",
+   "The angered man fired after him and killed the horseman. Having killed him, he stood in confusion, thinking that another sin had been laid on him, when suddenly he saw that a big peach tree had grown up.",
+   "He was very surprised:",
+   "\"Why did a tree that had not appeared for so many years grow when another sin had been committed?\"",
+   "And he went again to that former old man. He told him what had happened to him.",
+   "Then the old man said:",
+   "\"The horseman you killed was hurrying to sow discord between a girl and a young man who loved each other, so that she would not marry him. You killed him justly. To sow discord between those who love each other is a great sin. All your sins have fallen away from you.\""
   ]
- }
+ },
+ "en_from_ru": true
 }

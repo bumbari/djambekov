@@ -4,6 +4,7 @@
  "parent": "c162",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ХЬЕКЪАЛ ДОЛУ ВОККХА СТАГ А, КЪИЗА ЭЛА А",
   "ru": "Мудрый старик и жестокий князь",
@@ -60,7 +61,30 @@
    "Признав, что данные им ответы правильны, князь с тех пор перестал убивать стариков."
   ],
   "en": [
-   "An old man answers the cruel prince’s difficult questions and saves the elders from execution."
+   "In former times among the Chechens there lived a prince, and there were people living on his land. That prince had a law: when a man living on his land reached sixty years of age and grew old, the prince would put difficult questions to him, and if he did not give the right answer, he killed him, saying that it was better to save the food he ate.",
+   "A young man had a father over sixty. That young man, fearing that his father would be killed, declared him dead and fed him in hiding. Learning of this, the prince summoned him and said:",
+   "\"I will ask you a couple of questions. If you give the right answer to them, you will escape death, and if you do not, you will be killed.\"",
+   "The elderly man, answering that prince, said:",
+   "\"Well, very good, if I have the strength to answer these questions, you must give your word that from now on you will no longer kill old men.\"",
+   "The prince agreed to his condition, brought out two identical cocks of one colour and with the same plumage and asked:",
+   "\"Which of these two is older?\"",
+   "Looking at them, the elderly man brought these two cocks out into the wind and threw maize grains before them. Having looked at them, the man said to the prince:",
+   "\"This one is older, and this one is younger.\"",
+   "The prince asked him:",
+   "\"How did you know which is older and which is younger?\"",
+   "The elderly man answered:",
+   "\"The elder of these two cocks, since he has strength in him, turned against the wind and began to peck the grain, and the younger, because he has little strength, turned his back to the wind and began to peck the grain. By this sign I knew which is the elder and which the younger.\"",
+   "The prince said to him:",
+   "\"One you have guessed. Now, if you guess the second, you will escape death.\"",
+   "Setting up a tree trunk, hewn clean so that the thick and thin ends could not be told apart, he asked him:",
+   "\"Which end of this log was the thick one?\"",
+   "Looking at it, the elderly man rolled this log down a high steep slope. Looking at it below, he said:",
+   "\"This end was the thick one, and this end the thin one.\"",
+   "The prince asked him:",
+   "\"How did you know this?\"",
+   "\"This is the law of wood: however evenly you hew both ends, when you send it downward, the thick end always ends up in front and the thin one behind.\"",
+   "Acknowledging that the answers given were correct, from then on the prince stopped killing old men."
   ]
- }
+ },
+ "en_from_ru": true
 }

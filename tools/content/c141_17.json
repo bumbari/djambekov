@@ -4,6 +4,7 @@
  "parent": "c141",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ЛИЙЧИНА А ДЕВЛЛА, ХИ ЧУЬРА ХЬАЛАДЕВЛЧА, ЦХЬАНА КОГА\nТӀЕХЬ КХИССА А ЛУШ, ОЛУШ ДОЛУ ДЕШНАШ",
   "ru": "Слова, произносимые после купания, когда выходят из воды, прыгая на одной ноге",
@@ -19,7 +20,9 @@
    "Пусть с ящерицы кожа сойдет."
   ],
   "en": [
-   "Rhyming words for hopping out of the water on one leg."
+   "May the water run off me,",
+   "May the skin come off the lizard."
   ]
- }
+ },
+ "en_from_ru": true
 }

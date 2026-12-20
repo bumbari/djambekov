@@ -4,6 +4,7 @@
  "parent": "c141",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ПОЛЛА ГИЧА, ОЛУШ ДОЛУ ДЕШНАШ",
   "ru": "Слова, произносимые при виде бабочки",
@@ -27,7 +28,13 @@
    "Шелковое платье принеси."
   ],
   "en": [
-   "Short words recited when a butterfly is seen."
+   "Butterfly, butterfly.",
+   "Bring me a silk dress",
+   "Just like yours;",
+   "Butterfly, butterfly.",
+   "Bring me a silk dress",
+   "Just like yours."
   ]
- }
+ },
+ "en_from_ru": true
 }

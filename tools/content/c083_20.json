@@ -4,6 +4,7 @@
  "parent": "c083",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ШАЙТӀАНАН РИЦКЪА А, ХӀУСАМ А",
   "ru": "Пропитание и жилище шайтана",
@@ -20,7 +21,11 @@
    "— Твоим домом будет любое жилище, которое люди запирают, позабыв произнести «Бисмиллах», а твоей едой будет любое угощение, к которому люди прикасаются без \"Бисмиллах»."
   ],
   "en": [
-   "Shaytan asks God for food and a dwelling. God says his food will be anything touched without saying “Bismillah,” and his home will be any house locked without those words."
+   "They say Shaytan came to God and began to complain:",
+   "\"To all people and wild beasts You have granted food and a roof over their heads, and only to me You have allotted neither a house nor food!\"",
+   "Then the Almighty answered him:",
+   "\"Your house will be any dwelling that people lock having forgotten to say 'Bismillah,' and your food will be any meal that people touch without 'Bismillah.'\""
   ]
- }
+ },
+ "en_from_ru": true
 }

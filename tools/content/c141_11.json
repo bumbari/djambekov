@@ -4,6 +4,7 @@
  "parent": "c141",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "БЕРАША, КЕМА ДОЬДУШ ГИЧА, ОЛУШ ДОЛУ ДЕШНАШ",
   "ru": "Слова, произносимые детьми при виде летящего самолета",
@@ -23,7 +24,11 @@
    "Передай Всевышнему привет."
   ],
   "en": [
-   "A saying that accompanies the sight of an airplane overhead."
+   "1. Aeroplane, aeroplane, where are you flying?",
+   "When you come back, bring a silk dress.",
+   "2. Aeroplane, aeroplane,",
+   "Give the Almighty my greetings."
   ]
- }
+ },
+ "en_from_ru": true
 }

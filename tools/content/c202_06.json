@@ -4,6 +4,7 @@
  "parent": "c202",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ВАЙНАХА ЛОРУШ ДОЛЧУ ГӀИЛЛАКХЕХ ЛАЬЦНА ДЕРШ",
   "ru": "О почитаемых вайнахских обычаях",
@@ -21,7 +22,10 @@
    "40. Отгадай загадку: вещь, которая нужна везде?\n(доверие)"
   ],
   "en": [
-   "Riddles about respected Vainakh customs and moral qualities."
+   "38. Guess the riddle: the thing that is not sold in a shop, that you never give away even if asked, but that is much needed among people?\n(courtesy, nobility)",
+   "39. Guess the riddle: what is stronger than steel?\n(desire)",
+   "40. Guess the riddle: the thing that is needed everywhere?\n(trust)"
   ]
- }
+ },
+ "en_from_ru": true
 }

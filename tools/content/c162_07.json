@@ -4,6 +4,7 @@
  "parent": "c162",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "МУХА ХӀОЬТТИНА ГАЛАНЧӀОЖАРА ӀАМ?",
   "ru": "Как образовалось озеро в галанчоже?",
@@ -31,7 +32,15 @@
    "В Ялхорое, в том хуторе Амкие, до сих пор есть большая яма, где раньше стояло это озеро."
   ],
   "en": [
-   "The legend explains how a bull’s tracks turned a field in Amkie into a lake."
+   "In a hamlet called Amkie there was this lake. Because the lake stood there, it was called Amkie (Lakeside).",
+   "The water in that lake was considered very pure, healing and holy. An ill-mannered woman among the inhabitants of that Amkie washed dirty children's things on the shore of that water.",
+   "After that the lake turned into a bull and, knocking out one tooth from the mountain standing between Galanchozh and Yalkhoroy, came down to Galanchozh. This place is called Ambedecha. Ambedecha means \"by the fled lake.\"",
+   "The bull reached the edge of a meadow. On that meadow people were ploughing their plots. He climbed up onto the meadow, and the first to see him was one family. The father and mother said that they should yoke this bull, that their own ox was tired. Although the two children said that it was a stranger's, the father seized the bull and yoked it.",
+   "Where the bull set his foot, water seeped up. When he was making the third circuit, the ploughed land melted and turned into a lake.",
+   "The father and mother who had yoked the bull went under the ground together with the plough, having thrown the two children aside.",
+   "That is when this lake was formed, and they say that it exists even now. People called it the Galanchozh lake.",
+   "In Yalkhoroy, in that hamlet of Amkie, there is still a big hollow where this lake used to stand."
   ]
- }
+ },
+ "en_from_ru": true
 }

@@ -4,6 +4,7 @@
  "parent": "c162",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "АКХТАРГАН ГӀАШ",
   "ru": "Листья тополя",
@@ -21,7 +22,10 @@
    "Говорят, с тех пор и дрожат листья тополя. Есть ветер или нет, листья тополя дрожат всегда."
   ],
   "en": [
-   "The tale explains the trembling leaves of a poplar as the distress of a woman who sees matchmakers coming for her husband."
+   "People were riding to arrange a marriage for a man who already had a wife. The wife learned where they were going. Climbing a tall poplar, she sat and watched them ride.",
+   "Seeing them from afar, the woman burned up inside and was thrown into confusion. The fire that gripped her made the leaves of this poplar tremble.",
+   "They say that is why the leaves of the poplar tremble ever since. Whether there is wind or not, the leaves of the poplar always tremble."
   ]
- }
+ },
+ "en_from_ru": true
 }

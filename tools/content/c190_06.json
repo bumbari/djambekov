@@ -4,6 +4,7 @@
  "parent": "c190",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "НАНА",
   "ru": "Мать",
@@ -24,7 +25,11 @@
    "4. Кто оказал честь матери, того и страна уважает."
   ],
   "en": [
-   "Sayings about a mother’s love, care, and role in raising children."
+   "1. A good mother has a good daughter; a beautiful mother has a spoiled daughter.",
+   "2. A wound dealt by a mother does not hurt.",
+   "3. A mother's anger is like snow: it falls heavily, but melts quickly.",
+   "4. He who has honoured his mother is respected by the whole country."
   ]
- }
+ },
+ "en_from_ru": true
 }

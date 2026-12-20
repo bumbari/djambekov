@@ -4,6 +4,7 @@
  "parent": "c190",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ДИН",
   "ru": "Религия",
@@ -43,7 +44,21 @@
    "14. Мулла, погнавшийся за двумя подаяниями, остался ни с чем."
   ],
   "en": [
-   "Sayings about faith, religious customs, and piety."
+   "1. May God preserve us from a well-fed mutaalim (a madrasa student).",
+   "2. The mullah does not always have a mawlid.",
+   "3. Not even God can please all people.",
+   "4. A hungry mullah does not hear the \"bismillah.\"",
+   "5. When the mullah gives alms, Satan strikes up the zurna.",
+   "6. The mullah said, \"Do not do what I do, but do what I say.\"",
+   "7. The murid loves the sheikh, and the sheikh loves milk.",
+   "8. The smell of garlic did not go away even when it was taken to Mecca.",
+   "9. Against what is destined to be, the mullah can do nothing.",
+   "10. There is no man who has seen an ant's eyes, a snake's feet, or alms from a mullah.",
+   "11. \"Let us try it for taste,\" said the mullah whose belly had burst.",
+   "12. When he was given gifts, the mullah even allowed the watchdog to be buried in the cemetery.",
+   "13. When he was given a present, the mullah wrote an amulet even for the dog.",
+   "14. The mullah who chased two alms was left with nothing."
   ]
- }
+ },
+ "en_from_ru": true
 }

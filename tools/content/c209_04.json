@@ -4,6 +4,7 @@
  "parent": "c209",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "НЕКЪ",
   "ru": "Дорога",
@@ -32,7 +33,15 @@
    "8. Если спросить «куда идешь?» — говорят, дорога не удастся."
   ],
   "en": [
-   "Signs associated with setting out and whether a journey will go well."
+   "1. If a black cat runs across the road, they say the journey will not go well.",
+   "2. If you meet empty buckets, they say the journey will not go well, and if full buckets, it will go well.",
+   "3. If a speckled cat runs across the road, they say the journey will go well.",
+   "4. If, when setting out, the younger one is let go first, they say the road will be shorter, and if the elder goes first, the journey will go well.",
+   "5. If, when setting out, you sew something on a garment while wearing it, they say the journey will not go well.",
+   "6. If you call out after someone who has set out on a journey, they say the journey will not go well.",
+   "7. If someone who has set out on a journey turns back, they say the journey will not go well.",
+   "8. If you ask, \"Where are you going?\" they say the journey will not go well."
   ]
- }
+ },
+ "en_from_ru": true
 }

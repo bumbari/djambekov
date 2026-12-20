@@ -4,6 +4,7 @@
  "parent": "c083",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "НЕНАН ДОГ",
   "ru": "Материнское сердце",
@@ -23,7 +24,14 @@
    "— Сыночек мой, как же больно ты упал! Скажи, ты не ушибся?"
   ],
   "en": [
-   "A young man takes his mother's heart to satisfy the whim of the woman he loves. Even after it falls from his hands, the heart continues to care for him and asks whether he is hurt."
+   "A young man was madly in love with a girl. Every evening he waited for her at the spring when she came for water. But the girl did not love the young man. To get rid of him and torment him, she said with a laugh: \"I will marry you if you cut your mother's heart out of her breast and bring it to me.\" Coming home, the young man grew blacker than a storm cloud and sank into deep sorrow. His mother, seeing her son's suffering, asked him gently: \"What has happened to you, my son, what grief is gnawing at your heart? Share it with me.\"",
+   "And the young man told his mother everything.",
+   "The mother smiled and said:",
+   "\"I have little time left to live anyway, my life is coming to its end. If it will bring happiness to my son, I begrudge nothing.\"",
+   "And the mother herself took her heart out of her breast and gave it to her son.",
+   "The young man, clutching his mother's heart in his hands, raced headlong to his beloved's house. As he ran he stumbled over a stone and fell to the ground with all his might, and the heart leapt out of his hands and rolled along the dust of the road. And then from the rolling heart, wrapped in a mother's warmth, came a quiet, caring whisper:",
+   "\"My little son, how hard you fell! Tell me, are you hurt?\""
   ]
- }
+ },
+ "en_from_ru": true
 }

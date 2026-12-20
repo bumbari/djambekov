@@ -4,6 +4,7 @@
  "parent": "c162",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ОЬЗДАНГАЛЛА",
   "ru": "Благородство",
@@ -23,7 +24,11 @@
    "— Мы пришли к твоему столу не для того, чтобы дегустировать твои блюда. За чужим столом добрый молодец не разжиреет, и на чужом корму конь не раздобреет."
   ],
   "en": [
-   "Shovkhal’s guests calmly endure poor food and explain that they came for honor and fellowship, not a feast."
+   "Shovkhal Tarkovsky invited good lads from Chechnya to be his guests. In the morning he ordered the saltiest food to be served to the guests. The guests, having eaten exactly as much as needed, finished the meal. At midday they were served the most tasteless food, and the guests, as before, ate only a little and finished. In the evening the guests were served the most delicious treat. And having eaten very little, as in the morning and at midday, they finished the meal, and then Shovkhal asked:",
+   "\"What a strange thing I see. Whether salty, tasteless or tasty, you ate it in exactly the same way...\"",
+   "Akhmad of Avtury answered:",
+   "\"We did not come to your table to taste your dishes. At another's table a good lad does not grow fat, and on another's feed a horse does not grow plump.\""
   ]
- }
+ },
+ "en_from_ru": true
 }

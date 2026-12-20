@@ -4,6 +4,7 @@
  "parent": "c162",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "НЕӀ",
   "ru": "Дверь",
@@ -21,7 +22,9 @@
    "Поэтому и сейчас дверь называют «неӀ» (кожа/шкура)."
   ],
   "en": [
-   "Long ago, people used animal hide instead of a door to keep their homes warm. The tale connects the Chechen word for door with the word for skin."
+   "In former times people lived poorly: without windows and without a door frame in the house. On the door, to keep the house from being cold, they nailed an animal's skin.",
+   "That is why even now the door is called \"neӀ\" (skin/hide)."
   ]
- }
+ },
+ "en_from_ru": true
 }

@@ -4,6 +4,7 @@
  "parent": "c141",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ЛУЬЙЧУЧУ ХЕНАХЬ МАЛХ МАРХАШНА ЮККЪЕХЬ КЪАЙЛАБАЬЛЧА, ОЛУШ ДОЛУ ДЕШНАШ",
   "ru": "Слова, произносимые во время купания, когда солнце скрывается за облаками",
@@ -23,7 +24,11 @@
    "Дай Богу мирно выйти."
   ],
   "en": [
-   "A chant associated with bathing as the sun disappears behind clouds."
+   "Sun, sun, look out,",
+   "Make the bird's brain boil,",
+   "Make the crow's eye pop out,",
+   "Let God come out in peace."
   ]
- }
+ },
+ "en_from_ru": true
 }

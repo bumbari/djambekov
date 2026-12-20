@@ -4,6 +4,7 @@
  "parent": "c083",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ИРС",
   "ru": "Счастье",
@@ -25,7 +26,16 @@
    "Старик вышел со двора, догнал Счастье и пересказал ему все. Тогда Счастье вернулось в их дом."
   ],
   "en": [
-   "Happiness is about to leave a household after a wedding. While the older women ask for wealth and fine clothes, the young bride wishes prosperity and harmony for the whole family, and Happiness returns."
+   "In one family a wedding was being celebrated: a young daughter-in-law was being brought into the house. In the evening, when the guests had dispersed, everyone went to sleep. At the very break of dawn the father-in-law went out into the yard and noticed strange tracks leading away from the gate. He followed these tracks and soon saw the figure of a person walking ahead. The old man called out loudly and asked him to stop. Seeing the old man's insistence, the traveller halted. The old man came closer and asked:",
+   "\"Who are you?\"",
+   "\"I am the Happiness of your house, and now I am leaving your hearth,\" the traveller answered.",
+   "The old man began fervently to beg him to return.",
+   "\"No,\" Happiness cut him short, \"in your house I am no longer needed by anyone. Leave me. But for your venerable age I will grant one cherished wish of yours.\"",
+   "The old man asked him to wait until he went back to the house and consulted his family.",
+   "Coming home, the old man asked his wife what she would like. The old woman answered: \"I want us to live in a beautiful, rich house.\" He asked his daughter, and she answered: \"I want always to have the most beautiful clothes and jewellery.\"",
+   "Last of all the old man turned to the young daughter-in-law, who had come into their house only the day before. And the daughter-in-law answered: \"More than anything I want Happiness, harmony and blessed abundance always to reign in our house!\"",
+   "The old man went out of the yard, caught up with Happiness and told him everything. Then Happiness returned to their house."
   ]
- }
+ },
+ "en_from_ru": true
 }

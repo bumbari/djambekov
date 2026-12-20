@@ -4,6 +4,7 @@
  "parent": "c202",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "АДАМАХ ЛАЬЦНА ДЕРШ",
   "ru": "О человеке",
@@ -23,7 +24,11 @@
    "22. Отгадай загадку: в пять лет — козленок, в пятнадцать — волк, в сорок — лев, в сто — курица?\n(Сердце человека. В пять лет сердце прыгает, как козленок; в пятнадцать сердце становится храбрым, как у волка; в сорок — как у льва; а в сто лет — вспыльчивым, как у курицы)"
   ],
   "en": [
-   "Riddles about people, the stages of life, and the human heart."
+   "19. Guess the riddle: in the morning on four legs, at midday on two legs, in the evening on three legs?\n(A child, a grown man, an old man; morning, noon and evening are the stages of human life. In childhood a person crawls on all fours, then stands on two legs, and, bending toward old age, takes a staff in hand.)",
+   "20. Guess the riddle: wood all around, flesh inside?\n(A child in a cradle. \"Flesh\" here means \"a person.\")",
+   "21. Guess the riddle: flesh below, flesh above, and wood in the middle?\n(A rider on a horse. \"Wood\" here means \"the saddle.\")",
+   "22. Guess the riddle: at five a kid goat, at fifteen a wolf, at forty a lion, at a hundred a hen?\n(The human heart. At five the heart leaps like a kid; at fifteen it becomes brave like a wolf's; at forty like a lion's; and at a hundred it is hot-tempered like a hen's.)"
   ]
- }
+ },
+ "en_from_ru": true
 }

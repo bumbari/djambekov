@@ -4,6 +4,7 @@
  "parent": "c209",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "АМАЛ",
   "ru": "Характер",
@@ -18,7 +19,8 @@
    "1. Если при шитье иголкой на нитке образуются узелки — говорят, хозяин этой одежды бесчестен."
   ],
   "en": [
-   "A sign linking a person’s habit to their character."
+   "1. If knots form in the thread when sewing with a needle, they say the owner of that garment is dishonourable."
   ]
- }
+ },
+ "en_from_ru": true
 }

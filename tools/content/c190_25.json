@@ -4,6 +4,7 @@
  "parent": "c190",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ТЕШНАБЕХК, ХЬАРАМЛО, АЬШПАШ",
   "ru": "Предательство, обман, ложь",
@@ -31,7 +32,15 @@
    "8. С тем, кто притворяется, случается то, чего он не ждал."
   ],
   "en": [
-   "Proverbs warn against betrayal, deceit, and lies."
+   "1. The smoke of a lie does not sting the eyes.",
+   "2. Even after seven years a lie is found sitting in the place of honour.",
+   "3. The teeth bared at people sank into oneself.",
+   "4. If you have pulled the hat off someone's head, tuck your own hat inside your coat.",
+   "5. If you lie today, tomorrow you will not be believed.",
+   "6. Treachery overtakes the one who committed it.",
+   "7. He who ate what was unjust spat it out bitter.",
+   "8. To the one who pretends, something he did not expect happens."
   ]
- }
+ },
+ "en_from_ru": true
 }

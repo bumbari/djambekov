@@ -4,6 +4,7 @@
  "parent": "c141",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ЛАЬХЬА ГИЧА, ОЛУШ ДОЛУ ДЕШНАШ",
   "ru": "Слова, произносимые при виде змеи",
@@ -19,7 +20,9 @@
    "Твой цвет и мой цвет не один!"
   ],
   "en": [
-   "A children’s chant for seeing a snake."
+   "Your colour and mine are not the same!",
+   "Your colour and mine are not the same!"
   ]
- }
+ },
+ "en_from_ru": true
 }

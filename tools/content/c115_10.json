@@ -4,6 +4,7 @@
  "parent": "c115",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "БОРЗЗИЙ, ДӀАММИЙ",
   "ru": "Волки и барсуки",
@@ -30,7 +31,21 @@
    "Покрутился он с досады у входа в мышиную норку, повернулся и ушел обратно в лес, так и не сумев перехитрить умного барсука."
   ],
   "en": [
-   "A hungry wolf tries to lure a badger from its securely closed burrow, but the badger proves cleverer. The wolf leaves empty-handed."
+   "A hungry, emaciated wolf was walking in search of prey. He wandered and wandered and came upon a badger's burrow. The wolf stopped and began to examine the dwelling closely. The door of the burrow was firmly shut. He began to listen intently to find out whether the badger was at home. The badger was at home. Then the wolf, in a gentle, honeyed voice, trying to make it as soft as possible, called:",
+   "\"Badger, my beauty, let me in.\"",
+   "\"Heh-heh,\" the badger replied, \"I know you, you have come to strip my fat sides and gnaw my white-browed head.\"",
+   "The wolf began sweetly to lament and swear:",
+   "\"May I never come upon a straggling flock of sheep if I have come to strip your fat little ribs! May a bullet from a gun without a bolt crush me if I lay a hand on your white-browed little head!..\"",
+   "The badger believed the wolf's oaths and was taken in by the deceit. Slowly he opened the little door a crack. The wolf instantly, snap!, pounced and seized him. Delighted with his luck, the wolf said to the badger:",
+   "\"Well, now I will surely strip your fat little ribs, now I will surely gnaw your white-browed little head!\"",
+   "Then the badger, clamped in the wolf's jaws, said:",
+   "\"Wolf, you will eat me anyway, I know that myself. But first say 'Bismillah,' and right after that shout 'khaara!', and only then begin to eat me.\"",
+   "No sooner had the wolf opened his jaws to shout \"khaara!\" than the badger slipped out of his fangs and darted straight into his burrow. Swiftly slamming the door and locking himself in, the badger shouted to the wolf:",
+   "\"Well, you did not manage to strip my fat little ribs, you did not manage to gnaw my white-browed little head! Take that!\"",
+   "\"Oh, may I fall through the ground!\" said the wolf. \"Why on earth did I say 'khaara'? I should have said 'shinara'!\"",
+   "And so the wolf was left with nothing.",
+   "In vexation he circled the entrance of a mouse hole, turned around and went back into the forest, having failed to outwit the clever badger."
   ]
- }
+ },
+ "en_from_ru": true
 }

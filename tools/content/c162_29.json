@@ -4,6 +4,7 @@
  "parent": "c162",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "КИПЧИН ТӀАЬХЬЕ",
   "ru": "Потомки кипчи",
@@ -17,7 +18,8 @@
    "Во времена принятия ислама в Чечне один варандоевец по имени Кипчи, не желая принимать его, бежал со своей семьей к Тереку. Одно время он жил там, где сейчас находится хутор Саади-котар. До сих пор в хуторе Саади-котар его именем называют озеро Кипчи-Ам. После этого он поселился на берегу Терека, в станице Червленная. Произошедшие от них казаки до сих пор живут там, считая себя варандоевцами по роду. В прежние времена они оказывали великое гостеприимство приходившим к ним варандоевцам, давая им даром арбузы, дыни и другие подарки."
   ],
   "en": [
-   "Kipchi flees with his family toward the Terek rather than accept the new religion. His descendants retain ties to the Varandoi and settle near Chervlennaya."
+   "At the time Islam was being accepted in Chechnya, a man of Varanda named Kipchi, not wishing to accept it, fled with his family to the Terek. For a time he lived where the hamlet of Saadi-Kotar now stands. To this day in the hamlet of Saadi-Kotar a lake is called by his name, Kipchi-Am. After that he settled on the bank of the Terek, in the Cossack village of Chervlennaya. The Cossacks descended from them still live there, considering themselves Varanda people by clan. In former times they showed great hospitality to Varanda people who came to them, giving them watermelons, melons and other gifts free of charge."
   ]
- }
+ },
+ "en_from_ru": true
 }

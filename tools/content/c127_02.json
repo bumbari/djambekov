@@ -4,6 +4,7 @@
  "parent": "c127",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ЯЙ КХАЛХАР",
   "ru": "Смерть котла",
@@ -34,7 +35,17 @@
    "Соседу нечего было возразить, и он вернулся домой, оставив свой котел Насреддину."
   ],
   "en": [
-   "Mullah Nasreddin returns a borrowed cauldron with a frying pan inside, claiming it gave birth to it. Later he says the cauldron has died and cleverly keeps it."
+   "Once Mullah Nasreddin needed a cauldron, and he borrowed one from his neighbour. When the time came to return the cauldron, Nasreddin put a frying pan inside it and carried it to the neighbour. The neighbour was surprised and asked:",
+   "\"What is this frying pan?\"",
+   "\"Your cauldron has given birth,\" answered Nasreddin.",
+   "Without saying another word, the neighbour took both the cauldron and the frying pan.",
+   "Some time later Nasreddin came to borrow the cauldron again. The neighbour handed it over without delay.",
+   "A long time passed, and Nasreddin still did not return the item. At last the neighbour came himself to take back his cauldron. Nasreddin said to him:",
+   "\"Listen, I was embarrassed to tell you this myself, but your cauldron, may we remain in good health, has passed away.\"",
+   "\"Vay! Have you gone out of your mind? Who has ever heard of cauldrons dying?\" the neighbour exclaimed in amazement.",
+   "\"Why should it not die, if it is so good at giving birth,\" answered Nasreddin.",
+   "The neighbour had nothing to say in reply, and he went home, leaving his cauldron with Nasreddin."
   ]
- }
+ },
+ "en_from_ru": true
 }

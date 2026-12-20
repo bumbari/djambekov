@@ -4,6 +4,7 @@
  "parent": "c190",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ДОТТАГӀАЛЛА",
   "ru": "Дружба",
@@ -35,7 +36,17 @@
    "10. Имеющий тысячу друзей спасся, имеющий тысячу волов и коров погиб."
   ],
   "en": [
-   "Folk sayings about faithful friendship and mutual help."
+   "1. A brother is not a brother if he is not your friend.",
+   "2. A friend far away is like a tower that has been raised.",
+   "3. Though he is far away, a reliable friend stands firm as a tower.",
+   "4. With a good friend, even the end of the world is not hard to reach.",
+   "5. A fine young man never lacked friends.",
+   "6. A friend looks you in the face; an enemy looks at your feet.",
+   "7. A friend is better old, and a fence is better new.",
+   "8. A friend's envy is heavier than an enemy's betrayal.",
+   "9. If you look for a friend without a flaw, you will be left without a friend.",
+   "10. He who has a thousand friends was saved; he who had a thousand oxen and cows perished."
   ]
- }
+ },
+ "en_from_ru": true
 }

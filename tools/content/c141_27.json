@@ -4,6 +4,7 @@
  "parent": "c141",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ЦХЬАНА ДАША ТӀЕХЬ ЛАЬЦЧА, ОЛУШ ДОЛУ ДЕШНАШ",
   "ru": "Слова, произносимые, когда находят монету",
@@ -17,7 +18,8 @@
    "Спрашивают детей: чья монета пропала? Если кто-то скажет \"моя пропала\", ему говорят: иди домой и ложись спать."
   ],
   "en": [
-   "A short rhyme associated with finding a coin."
+   "The children are asked whose coin is lost. If someone says \"Mine is lost,\" he is told: go home and go to bed."
   ]
- }
+ },
+ "en_from_ru": true
 }

@@ -4,6 +4,7 @@
  "parent": "c202",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "АДАМАША ЛЕЛОШ ЙОЛЧУ ХӀУМАНЕХ ЛАЬЦНА ДЕРШ",
   "ru": "О вещах, которыми пользуются люди",
@@ -19,7 +20,9 @@
    "37. Отгадай загадку: две ноги на ушах, а сама живет на носу?\n(очки)"
   ],
   "en": [
-   "Riddles about objects people use."
+   "36. Guess the riddle: an old man's horse?\n(a walking stick)",
+   "37. Guess the riddle: two legs on the ears, but she herself lives on the nose?\n(spectacles)"
   ]
- }
+ },
+ "en_from_ru": true
 }

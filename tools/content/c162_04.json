@@ -4,6 +4,7 @@
  "parent": "c162",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ТАЙМИН БИБОЛАТТИЙ, ТАРКХОЙН ШОВХАЛЛИЙ",
   "ru": "Биболат таймиев и шовхал тарковский",
@@ -41,7 +42,20 @@
    "Биболата Таймиева охватил недуг, и он слег перед смертью. Умирая, он сказал, что умирает оттого, что не смог перенести гостеприимства, оказанного им Шовхалом Тарковским, и того, как он сам поступил с ним."
   ],
   "en": [
-   "Shovkhal Tarkovsky tests Bibolat Taimiev’s hospitality. The test ends in regret and serves as a lesson in mutual respect."
+   "They said that Bibolat Taimiev was famous for receiving guests well. Learning of this, Shovkhal Tarkovsky set out to Bibolat to test him.",
+   "Arriving at the place, he said:",
+   "\"Assalamu alaykum, Bibolat Taimiev. If you do not let me in tonight, I have nowhere to spend the night.\" Shovkhal had put on ragged clothes so that he would not be recognised.",
+   "\"Very well, tonight many guests are to arrive, but I will give you these two rooms,\" said Bibolat and left Shovkhal under the awning.",
+   "Soon the guests arrived. Shovkhal overheard their conversation.",
+   "The guests were saying that their horses had gone missing, that they had not been able to find them for about a year and now could not go home without them.",
+   "After that Shovkhal quietly got up, went to the bank of the Terek, raised his village and before dawn came to Bibolat Taimiev in Mayrtup, bringing the guests' horses.",
+   "Shovkhal put on his finery and equipped himself. The guests who came out to leave saw the horses and Shovkhal standing in his finery.",
+   "\"How and where did you find them?\" they marvelled, and Shovkhal said:",
+   "\"Seeing what a difficult position you were in, I raised the village to search for the horses.\"",
+   "After that Shovkhal invited these guests together with Bibolat Taimiev to his house. For three days and three nights he showed them hospitality.",
+   "Returning home, Bibolat Taimiev recalled that the other had called him by name and wondered how he knew him. To his question Shovkhal answered: \"Do you not remember, I came to you to spend the night.\"",
+   "Bibolat Taimiev was seized by sickness and took to his bed before his death. Dying, he said that he was dying because he could not bear the hospitality shown by Shovkhal Tarkovsky and how he himself had treated him."
   ]
- }
+ },
+ "en_from_ru": true
 }

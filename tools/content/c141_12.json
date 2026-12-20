@@ -4,6 +4,7 @@
  "parent": "c141",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ГЕЗАГ ӀУЬРГА ЙОДУШ ГИЧА, БЕРАША ОЛУШ ДОЛУ ДЕШНАШ",
   "ru": "Слова, произносимые детьми при виде паука, ползущего в нору",
@@ -23,7 +24,11 @@
    "К ним прийти."
   ],
   "en": [
-   "A children’s chant for seeing a spider crawl into its hole."
+   "Spider, spider, come out,",
+   "They say your father and mother have died,",
+   "They ask you to come to them,",
+   "Bringing chepalgash."
   ]
- }
+ },
+ "en_from_ru": true
 }

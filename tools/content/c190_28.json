@@ -4,6 +4,7 @@
  "parent": "c190",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "СТОГАЛЛА",
   "ru": "Мужество, достоинство",
@@ -21,7 +22,10 @@
    "3. Чем искать деньги на выпивку, ищи достоинство не пить."
   ],
   "en": [
-   "Sayings about courage, dignity, and steadfastness."
+   "1. He who loved the pleasures of the heart too much lost his human dignity.",
+   "2. Do not look at poverty; look at human dignity.",
+   "3. Rather than look for money for drink, look for the dignity not to drink."
   ]
- }
+ },
+ "en_from_ru": true
 }

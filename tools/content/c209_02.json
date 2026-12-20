@@ -4,6 +4,7 @@
  "parent": "c209",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ГӀАН",
   "ru": "Сон",
@@ -70,7 +71,34 @@
    "27. Если положить куриную вилочковую кость (дужку) под изголовье и лечь спать — говорят, увидишь во сне любимую девушку."
   ],
   "en": [
-   "Dream interpretations and the omens associated with them."
+   "1. If you see fire in a dream, they say the weather will be fair.",
+   "2. If in a dream you wade through clear water, they say you will be cleansed of your sins.",
+   "3. If a black dog bites you in a dream, they say you must keep serving God until a white dog bites you. And if a white dog bites you, you must keep worshipping God until a black dog bites you.",
+   "4. If a tooth falls out in a dream, they say a member of the household (a relative) will die, and if a molar falls out, a distant (unrelated) person will die.",
+   "5. If you see a snake in a dream, they say it means envy.",
+   "6. If a wolf seizes you in a dream, they say death will come.",
+   "7. If you see a madman in a dream, they say it means a fall into sin (impiety).",
+   "8. If you see a dun horse in a dream, they say there will be joyful news.",
+   "9. If you die in a dream, they say you will live long in waking life.",
+   "10. If you kill a snake in a dream, they say envy will go away.",
+   "11. If you give alms in a dream, they say your sins will be forgiven.",
+   "12. If you see overflowing (raging) water in a dream, they say it means trouble (misfortune), and if you see clear water, it means joyful news.",
+   "13. If you see a red object in a dream, they say sustenance (wealth) will come.",
+   "14. If you see a wedding (merrymaking) in a dream, they say you will see a funeral feast (a funeral) in waking life, and if you see a funeral feast, you will see a wedding in waking life.",
+   "15. If you see a white object in a dream, they say it is a good sign.",
+   "16. If you see war in a dream, they say the weather will be fair.",
+   "17. If it rains in a dream, they say it is God's mercy.",
+   "18. To pull a fish out of water in a dream, they say, means that in waking life you will take your beloved by the hand.",
+   "19. If you eat honey and watermelon in a dream, they say you will fall ill.",
+   "20. To see a ship in a dream is to see a funeral feast in waking life.",
+   "21. To see fire arising from water in a dream, they say, means separation from one another.",
+   "22. Where in a dream you find a thing lost in waking life, there you will find it in waking life too.",
+   "23. If you see overflowing water in a dream, they say bad weather is coming.",
+   "24. If you put a four-leaf plant (clover) under your pillow and go to sleep, they say you will see your future wife.",
+   "25. If you put your removed trousers under your pillow, they say you will have bad dreams.",
+   "26. If on the first night in a new house you put the clothes you have taken off under your pillow and go to sleep, they say you will see the girl who will become your bride.",
+   "27. If you put a chicken wishbone under your pillow and go to sleep, they say you will see the girl you love in your dream."
   ]
- }
+ },
+ "en_from_ru": true
 }

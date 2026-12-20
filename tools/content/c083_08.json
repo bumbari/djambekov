@@ -4,6 +4,7 @@
  "parent": "c083",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ДИНБЕРГ",
   "ru": "Подорожник (Динберг)",
@@ -20,7 +21,11 @@
    "Чтобы спастись, юноша и девушка вскочили на коня и помчались прочь. А в следах от конских копыт выросла трава, которая спрятала их. Эту траву в народе с тех пор называют «динберг» (буквально: конское копыто / подорожник)."
   ],
   "en": [
-   "Two lovers flee the imam's men, who intend to take the young woman away. Grass grows in the horse's tracks and conceals them; it is called dinberg."
+   "In ancient times a lonely old man had a beautiful daughter. She had no sister to support her and no brother to protect her. A noble young man from the same village fell in love with this girl. Their love grew stronger every day. The old man and his wife rejoiced for their daughter, seeing her love and the honest young man who had become her support. But... after happiness, the storm clouds of misfortune gathered.",
+   "Hearing of the girl's beauty, the imam sent his men to take her. The old man lost heart: \"Whom can I ask for help?.. My daughter's beloved is not at home either, the imam has sent him to holy war. What is to be done?\" and he sank into deep grief.",
+   "But there are many kind people in the world. The beloved young man received word from his betrothed. The young man hurried to the rescue, they met secretly at the spring and agreed to flee. No sooner had they decided than a pursuit sent by the imam appeared on the path leading to the spring.",
+   "To save themselves, the young man and the girl leapt onto a horse and raced away. And in the prints of the horse's hooves grass grew up, which hid them. Since then the people have called this grass \"dinberg\" (literally: horse's hoof / plantain)."
   ]
- }
+ },
+ "en_from_ru": true
 }

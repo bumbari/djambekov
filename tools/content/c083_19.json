@@ -4,6 +4,7 @@
  "parent": "c083",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "БЕЗАМАХ ДИЙЦАР",
   "ru": "Сказание о любви",
@@ -24,7 +25,15 @@
    "Кто не верит в это — пусть сам пойдет и послушает голос Аргуна."
   ],
   "en": [
-   "A poor young man and the daughter of a blind elder love one another, but an evil spirit abducts the girl. The lovers die, yet a miraculous spring restores the father's strength and sight; legend says their voices can still be heard in the Argun."
+   "Whether it is true or invented, who knows. In the mountains of Sharoy lived a very old man whom old age had completely deprived of sight. He had a beautiful daughter who looked after him devotedly. Many young men sought her love, but the girl's heart belonged to one poor young man alone, and he loved her with all his heart. Rich parents from all around tried to arrange a match between the beauty and their sons, but she refused every time.",
+   "Then one of the rejected rich men, wishing to take revenge on the stubborn girl, went up into the mountains and told an evil forest spirit/witch (gam) of her wondrous beauty.",
+   "The forest spirit came to the house where the beauty lived. The moment he saw her, he fell madly in love. Day and night the forest spirit watched the girl, dreaming of taking her for himself. At last he had a chance to carry out his treachery: lying in wait for the girl by the river where she had come for water, the forest spirit abducted her and carried her off into the mountains.",
+   "As soon as the abduction became known, the young man who loved her rushed in pursuit. The forest spirit raced up the steep crags, and the young man chased him on a spirited horse. Realising that the young man was about to overtake him, the spirit gathered his last strength and flew up to the very summit of the Sharoy mountain. The young man was on his heels. Then the forest spirit stood on the edge of a sheer cliff and, when the young man drew near, threw the girl into the abyss. With a cry the young man hurled himself after his beloved straight off the precipice. Although they were wounded, they had the strength to crawl to each other. They embraced tightly, and at that moment their souls left their bodies at once.",
+   "At that same moment lightning struck the mountains, the sky shuddered, and torrential rain began to fall. Two rocks shifted, hiding the lovers, and from under the stones a turbulent stream of water burst out with a roar. The forest spirit understood that love had proved stronger than his sorcery and that nature itself had taken the lovers' side. From great spite and impotence his heart burst, and he died.",
+   "The blind old man felt that misfortune had befallen his daughter. He set off in search, wandering at random through the mountains and calling his daughter by name, until he heard the noise of water gushing from under the stones. \"Oh, woe is me, my daughter, where have you gone?\" the old man said in tears and sank down exhausted by the stream. In the noise of the water he seemed to hear his daughter's gentle moan, as if she were tenderly asking him to drink. The old man scooped up water in his cupped hands and drank it. And at that moment strength returned to his aged body as in the days of his youth. Then it seemed to him that someone was calling the girl by name. \"Who could that be?\" thought the old man. Wanting to look toward the sound, he forgot that he was blind, washed his eyes with the lake water and rubbed them with his hands. And his sight returned to him, as sharp as before.",
+   "Where the torrent raged, the old man found the bodies of his daughter and the young man, lying in a tight embrace. Not far away lay the corpse of the forest spirit too. The old man understood all that had happened and buried the lovers in one grave. They say that ever since then, in the noise of the Sharoy Argun, two voices can be heard: a gentle girlish whisper and the stern, rolling voice of the young man.",
+   "Whoever does not believe this, let him go and listen to the voice of the Argun himself."
   ]
- }
+ },
+ "en_from_ru": true
 }

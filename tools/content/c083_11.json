@@ -4,6 +4,7 @@
  "parent": "c083",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "БЕЗАМАН ЗЕЗАГ",
   "ru": "Мак",
@@ -22,7 +23,13 @@
    "А на месте, где зарыли злую ведьму, вырос колючий чертополох."
   ],
   "en": [
-   "A witch pursues two lovers, and they die trying to escape. A poppy blooms on their shared grave, while a thorny thistle grows where the witch is buried."
+   "In a certain village lived a young man and a girl. They loved each other endlessly. In the same village lived an evil witch. She had destroyed many another's unions, set many loving couples and harmonious families at odds, spreading dirty gossip and slander everywhere.",
+   "And one day the lovers were standing by a spring. Seeing the witch approaching and not wanting her to notice them, they ran off. But the hag set off in pursuit.",
+   "She chased them at their heels, leaving them not a single chance of escape. At last, not knowing where to go, the lovers ran in behind the cemetery fence. Realising that they had come to a dead end and that the witch was about to seize them, the young man embraced the girl tightly. Unable to bear the shame and the horror of the evil sorceress overtaking them, the young people's hearts gave out, and they died right there in each other's arms.",
+   "Seeing them lifeless but still clasped tightly together, the witch grew so angry that her own heart burst with spite, and she too gave up the ghost.",
+   "The people buried the young man and the girl in one grave. And in early spring a beautiful flower, glowing scarlet, born of their great love, grew on their grave. The people named this flower petamat (the poppy). That is how, they say, the poppy came into the world.",
+   "And in the place where the evil witch was buried a prickly thistle grew."
   ]
- }
+ },
+ "en_from_ru": true
 }

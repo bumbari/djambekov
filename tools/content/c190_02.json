@@ -4,6 +4,7 @@
  "parent": "c190",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ДАЙМОХК",
   "ru": "Родина",
@@ -31,7 +32,15 @@
    "8. Свой дом — прекрасный дом."
   ],
   "en": [
-   "Sayings about homeland, native land, and love of one’s country."
+   "1. One's native land is sweeter than honey.",
+   "2. A good frog praises its own swamp.",
+   "3. Another man's greyhound never caught the hare.",
+   "4. Better to be a slave in your own village than a prince in a foreign land.",
+   "5. The animal that ran away from home ended up in the wolf's jaws.",
+   "6. The animal that ran away from home was lost right outside the door.",
+   "7. He who guards his mother's honour will guard the honour of his homeland.",
+   "8. Your own home is a beautiful home."
   ]
- }
+ },
+ "en_from_ru": true
 }

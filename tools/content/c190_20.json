@@ -4,6 +4,7 @@
  "parent": "c190",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "БАРТ",
   "ru": "Согласие, единство",
@@ -25,7 +26,12 @@
    "5. Семья без согласия — бессильная война."
   ],
   "en": [
-   "Sayings about agreement, unity, and reaching understanding."
+   "1. Two people in agreement are better than a village without agreement.",
+   "2. Where there is agreement, there is blessing; where there is none, there is trouble.",
+   "3. Cats in agreement overcame wolves in discord.",
+   "4. In a family where there is no agreement, there will be no blessing.",
+   "5. A family without agreement is a powerless war."
   ]
- }
+ },
+ "en_from_ru": true
 }

@@ -4,6 +4,7 @@
  "parent": "c190",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ЯХЬ",
   "ru": "Честь (благородное соперничество)",
@@ -19,7 +20,9 @@
    "2. В сердце, где есть благородное соперничество, не будет зависти."
   ],
   "en": [
-   "Sayings about honor, dignity, and noble rivalry."
+   "1. A twenty-kopeck piece that began to compete turned into a gold coin.",
+   "2. In a heart where there is noble rivalry, there will be no envy."
   ]
- }
+ },
+ "en_from_ru": true
 }

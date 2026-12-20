@@ -4,6 +4,7 @@
  "parent": "c162",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ВАХАС СТАГ ВИЙНА ИРЗО",
   "ru": "Поляна, где ваха убил человека",
@@ -23,7 +24,11 @@
    "С тех пор за той поляной и осталось название «Поляна, где Ваха убил человека»."
   ],
   "en": [
-   "This tale explains the name of the meadow where Vaha supposedly killed a man and how the place-name arose."
+   "To the north of Alaroy, which stands on the bank of the Yassi river, lies a small village, the hamlet of Devlotbi. A little above it there is another small village, Beshal-irze. Between these two villages is a meadow called \"The meadow where Vaha killed a man.\"",
+   "In former times a well-known abrek named Vaha roamed these parts. One day abreks led by Vaha came to a boy who was grazing his livestock on the meadow. Among the herd were two growing twin billy goats. Very attached to each other, as they grazed and parted, they bleated and came together again.",
+   "The abreks who had come to rest set their eyes on one goat that was grazing apart. The abreks came up, seized that goat, turned it to the south and laid it down. Vaha prepared to raise his dagger, and one of his companions began to hold the goat. At that moment the other goat, who had run up from nowhere, struck Vaha with its horns on the head as he bent toward the ground. Vaha, springing back, accidentally swung his dagger and struck the neck of the companion sitting beside him, killing him.",
+   "Since then the meadow has kept the name \"The meadow where Vaha killed a man.\""
   ]
- }
+ },
+ "en_from_ru": true
 }

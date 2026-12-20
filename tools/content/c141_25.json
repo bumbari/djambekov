@@ -4,6 +4,7 @@
  "parent": "c141",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "БӀАЬСТЕНАН ЮЬХХЬЕХЬ ПОЛЛА БАЙЧА, ОЛУШ ДОЛУ ДЕШНАШ",
   "ru": "Слова, произносимые при виде бабочки в начале весны",
@@ -19,7 +20,9 @@
    "Бабочка белая — мое тело легкое."
   ],
   "en": [
-   "A springtime saying for when the first butterflies appear."
+   "White butterfly, my body will be light,",
+   "White butterfly, my body will be light."
   ]
- }
+ },
+ "en_from_ru": true
 }

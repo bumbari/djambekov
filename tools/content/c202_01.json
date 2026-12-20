@@ -4,6 +4,7 @@
  "parent": "c202",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ӀАЛАМАН ХИЛАМЕХ, СЕДАРЧЕХ, БАТТАХ, МАЛХАХ, ЛАЬТТАХ, ХИХ ЛАЬЦНА ДЕРШ",
   "ru": "О явлениях природы, звёздах, луне, солнце, земле и воде",
@@ -53,7 +54,25 @@
    "18. Отгадай загадку: желтая птичка, севшая на край дымохода?\n(лунный свет)"
   ],
   "en": [
-   "Riddles about natural phenomena, celestial bodies, earth, water, and the seasons."
+   "1. Guess the riddle: small pebbles in a curved bowl?\n(the stars in the sky)",
+   "2. Guess the riddle: a sieve full of dry pellets (pebbles) on our porch roof?\n(the stars in the sky)",
+   "3. Guess the riddle: it can neither be gathered up nor shaken out?\n(the stars in the sky)",
+   "4. Guess the riddle: the thing that water cannot carry away, however much it swells?\n(a shadow)",
+   "5. Guess the riddle: strike it, and not even a sword will cut it?\n(a shadow)",
+   "6. Guess the riddle: throw it in water, it does not sink; throw it in fire, it does not burn?\n(a shadow)",
+   "7. Guess the riddle: Petimat, who goes at an amble and circles the whole world?\n(fog)",
+   "8. Guess the riddle: Zhora-Baba, who gathers kindling behind our house?\n(a steep bank)",
+   "9. Guess the riddle: it does not burn in fire and does not sink to the bottom of the water?\n(ice)",
+   "10. Guess the riddle: half a churek on our roof?\n(the crescent moon)",
+   "11. Guess the riddle: in the morning a red kite flies in, in the evening a white falcon flies in?\n(the sun, the moonlight)",
+   "12. Guess the riddle: the cow that all people milk?\n(the earth)",
+   "13. Guess the riddle: while it grows it is a khingal, and when it has grown it is a flatbread?\n(the moon)",
+   "14. Guess the riddle: a canopy raised without posts?\n(the sky)",
+   "15. Guess the riddle: the guest who brings abundance to everything?\n(spring)",
+   "16. Guess the riddle: the guest who lays a table for the whole world?\n(autumn)",
+   "17. Guess the riddle: the barren guest who comes once a year?\n(winter)",
+   "18. Guess the riddle: a yellow bird perched on the edge of the chimney?\n(the moonlight)"
   ]
- }
+ },
+ "en_from_ru": true
 }

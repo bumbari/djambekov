@@ -4,6 +4,7 @@
  "parent": "c141",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "БЕРАША, ЛИЙЧА ДАХА САТЕСЧА, ЛОКХУШ ЙОЛУ ЙИШ",
   "ru": "Песня, которую поют дети, когда они ждут возможности пойти купаться",
@@ -23,7 +24,11 @@
    "Меня гулять отпусти."
   ],
   "en": [
-   "A song about children waiting for a chance to go swimming."
+   "Sun, sun, shine,",
+   "Warm the world,",
+   "Let Mother out,",
+   "Let me go out to play."
   ]
- }
+ },
+ "en_from_ru": true
 }

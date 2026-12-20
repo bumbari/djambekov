@@ -4,6 +4,7 @@
  "parent": "c141",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ЛИЙЧИНА ДОВЛУШ, ОЛУШ ДОЛУ ДЕШНАШ",
   "ru": "Слова, произносимые в конце купания",
@@ -29,7 +30,14 @@
    "Поднимаюсь я."
   ],
   "en": [
-   "A short saying that marks the end of bathing."
+   "May father and mother not die,",
+   "May sister and brother not die,",
+   "May cousins, near and far, not die,",
+   "May the cow and her calf not die,",
+   "Three times fallen on my back,",
+   "Three times fallen on my face,",
+   "I get up."
   ]
- }
+ },
+ "en_from_ru": true
 }

@@ -4,6 +4,7 @@
  "parent": "c162",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "МЕХКАН КХЕЛАН САЦАМ",
   "ru": "Решение суда страны",
@@ -52,7 +53,26 @@
    "— Оттого что среди нас растут такие благородные, чистые душой молодцы, мы считаем, что наш обычай предков, веками укреплявший порядок среди воинов, больше не нужно соблюдать. Отныне нам не нужно бояться ни врага, ни мора, ни беды..."
   ],
   "en": [
-   "An old custom calls for executing whoever arrives last at the warriors’ annual gathering. A young man’s actions and explanation persuade the elders to abolish it."
+   "...In ancient times on the highest mountains, in Malkhista, once a year all the Chechen warrior lads gathered. However far anyone lived, he had to arrive at the appointed place before sunrise. And the one who came last after sunrise had his head cut off.",
+   "Knowing this, a young man raced on his horse. But when he was at the foot of the mountain, the first rays of the sun lit the mountaintop and the meadow where the people were gathering.",
+   "\"I am late! Now, if I do not slow my horse's pace, people will say that I took fright,\" thought the young man, wiped the sweat from his face with a white handkerchief, straightened his clothes and, as if he were not going for the sake of his own life, slowly climbed to the top of the mountain and came up to the people.",
+   "\"You are late, young man! Following the custom of our ancestors, we must cut off your head. Prepare for death!\" the elders said to him.",
+   "The young man did not say a word. Hearing these terrifying words, he was not at a loss. Looking at the world with a clear gaze, without letting the people see anything, he drew a full chest of pure air and prepared to meet death.",
+   "The elders asked him:",
+   "\"Young man, tell us why you were delayed?\"",
+   "The young man was ashamed before the elders and lowered his head.",
+   "\"Speak!\" the elders ordered him.",
+   "At last the young man told the reason:",
+   "\"Yesterday evening I was married, so I could not set out in time and was delayed...\"",
+   "\"There is nothing to be done, we cannot fail to carry out the custom of our ancestors,\" said the elders.",
+   "But they had not had time to carry out the sentence when news came: \"Another horseman is galloping at full speed.\"",
+   "The people waited until that man arrived. As soon as he rode up onto the meadow, the horseman cried:",
+   "\"Release that young man, I am the last...\"",
+   "The elders also asked the newly arrived man the reason for his lateness before carrying out the sentence.",
+   "\"The girl I was courting yesterday has married,\" said that young man. \"Fearing that the young man she had married might arrive late here, I came even before dawn and hid in the bushes at the foot of the mountain. What I feared happened: that young man, as you know, arrived with a slight delay. And I am ready to die. Carry out the custom of our ancestors...\"",
+   "This news astonished the elders. They sat down to discuss the matter. The elders who sat down in the morning sat until noon, and then until evening, unable to reach a decision. At last they announced their verdict:",
+   "\"Because such noble lads, pure of soul, are growing up among us, we consider that our ancestors' custom, which for centuries strengthened order among the warriors, no longer needs to be observed. From now on we need fear neither enemy, nor plague, nor misfortune...\""
   ]
- }
+ },
+ "en_from_ru": true
 }

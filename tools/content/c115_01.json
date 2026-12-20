@@ -4,6 +4,7 @@
  "parent": "c115",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ЛУЛАХОЙ",
   "ru": "Соседи",
@@ -59,10 +60,54 @@
    "Вот и сказке конец, слушателю — меда ложку, а неслушателю — отрубей ложку!"
   ],
   "en": [
-   "A group of animals live as neighbors, but schemes and deception disrupt their peace. The tale shows how trickery can turn against those who abuse their neighbors’ trust."
+   "A bear, a wolf and a fox lived together, and next door to them lived a calf, a tomcat and a rooster. One day, plotting to eat the rooster, the fox said to the bear:",
+   "\"We should invite our neighbours over. You and the wolf can eat the calf between you, and the rooster will be enough for me. Besides, we can see what kind of animal this cat is.\" (They had never seen a cat.)",
+   "The fox set off to invite the neighbours.",
+   "\"Calf, oh calf!\" she called.",
+   "\"Who is calling? You do not let us eat our food hot, you do not give us time to warm up the cold. Who is calling there!?\" With these words the calf came out onto the porch with a seven-shot revolver at his side.",
+   "\"It is I,\" said the fox. \"I have come to invite you over as guests.\"",
+   "\"Is that you, fox? Do not stand out in the street, come into the house. We have just slaughtered a nice fat fox that the cat brought back from hunting today. We can treat you to some too,\" said the calf.",
+   "\"Oh, do you eat foxes?\" the fox said in surprise.",
+   "\"We not only eat them, we can hardly even find enough of them to eat,\" the calf replied. Frightened, the fox ran away.",
+   "\"Did you invite them?\" asked the bear.",
+   "\"Yes, I invited them, but when they said they eat foxes, I got frightened and ran home.\"",
+   "\"What kind of talk is that?\" said the bear. \"You go, wolf, and invite them to us. They surely do not eat wolves.\"",
+   "The wolf went to the neighbours.",
+   "\"Calf, oh calf!\" he called. Nobody answered. He called again. Again nobody answered. When he called the third time, the calf came out onto the porch with a seven-shot revolver at his side.",
+   "\"Who is calling? Who is calling us? You do not let us eat our food hot, you do not give us time to warm up the cold food. Who is calling there!?\" the calf said irritably.",
+   "\"It is I,\" answered the wolf. \"The bear sent me to invite you over as guests.\"",
+   "\"Is that you, wolf? Come into the house, do not stand out in the street. We were just about to have dinner. Today the cat went hunting and shot a very plump wolf. We are dining now. Join us,\" said the calf.",
+   "\"What, do you eat wolves?\" the wolf said in surprise.",
+   "\"We not only eat them, we cannot even find enough of them to eat,\" the calf replied.",
+   "\"They might eat me too,\" the wolf thought in fear. Running home, he told the bear everything.",
+   "\"Now I will go to them,\" the bear decided at last. \"They surely do not eat bears.\"",
+   "The bear came to the neighbours' gate.",
+   "\"Calf, oh calf!\" he called. Nobody answered. He called a second time, and again silence. He called a third time.",
+   "\"Who is calling? Who is calling there? You do not let us eat our food hot, you do not give us time to warm up the cold food. Who is calling there!?\" the calf grumbled, coming out onto the porch. At his side hung a seven-shot pistol.",
+   "\"It is I, come to invite you over as guests,\" said the bear.",
+   "\"Ah, is that you, bear? Welcome. Come into the house, do not stand in the yard,\" said the calf.",
+   "\"No, no, I have no time to come in and sit. I came to find out whether you will come to us as guests or not,\" the bear replied.",
+   "\"Wait a little. I will go in now and ask the cat's permission. If he allows it, we will come to you. Today he is in a bad mood, because during the hunt he let a tasty bear get away,\" said the calf.",
+   "\"What? Do you eat bears?!\" said the clumsy-footed one in surprise.",
+   "\"We not only eat them, we hardly manage to find them to enjoy,\" the calf replied. \"If I take fright now and run away from them without waiting for an answer, the wolf and the fox will laugh at me,\" the bear thought, and stayed to wait, although he was very frightened.",
+   "Going into the house, the calf said:",
+   "\"Our neighbours have come for the third time to invite us as guests. I suspect they are plotting something. If they find out that we are afraid of them, they will grow even more insolent. He did not go away even when I said that we eat bears. He stands and waits for an answer. If we refuse to go to them, the bear will understand that we were deceiving them, and will also guess that we are afraid of them. So come what may, we must go to them as guests.\"",
+   "\"You are right. We agree with what you say,\" the cat and the rooster answered.",
+   "The calf went out and announced that they would come as guests in the evening. The frightened bear went home.",
+   "He told his friends:",
+   "\"Our neighbours have agreed to come to us as guests this evening. But it seems to me that this cat is a very dangerous beast. If he is hungry, he might eat us too. So we must give them plenty of food and hide. Who knows, perhaps once he has eaten his fill he will take pity and not touch us.\"",
+   "\"Good, we will do as you say,\" the wolf and the fox agreed.",
+   "By evening they laid out a bundle of maize stalks for the calf, poured plenty of maize grain for the rooster, and boiled a ram for the cat. After these preparations they hid themselves. The wolf hid in a stack of maize, the fox seized a nail sticking out of the veranda wall with her teeth and hung from it, pretending to be a fox pelt, and the bear climbed the pear tree growing in front of their dwelling.",
+   "Soon they heard a noise: the \"guests\" were approaching. At the head of them all, his head held high and hung about with weapons that had once belonged to his grandfather and great-grandfathers, walked the calf. The cat, arching his back, first leapt onto the calf's back and mewed loudly, then, curling his tail, jumped down and cried out: \"Who dares to fight me?\" Crowing piercingly, the rooster strutted in front of the calf.",
+   "Arriving at the neighbours' dwelling, they knocked, but nobody answered. Seeing that no one responded, the calf began to chew the maize stalks, the rooster began to peck the grain, and the cat, noticing the meat, sprang with a run toward the ram's carcass and began to eat greedily, tearing it with his claws and purring loudly. Hearing this noise, the wolf decided to look at what was happening in their yard. Parting the maize stalks, he quietly stuck out his nose.",
+   "Hearing a rustle, the cat crouched and listened. Then, with a desperate mew, he darted toward the stack, thinking a mouse was hiding there. \"He does not have enough meat, now he has decided to start on me,\" the wolf thought, and, leaping out of the stack, rushed aside. Frightened of the wolf, the cat darted toward the veranda. Deciding that a fox pelt was hanging on the veranda, he jumped on it, seized it with his claws and began to climb up. \"He could not catch the wolf, and now he has decided to swallow me,\" the fox thought, jumped down and ran off after the wolf. Seeing the \"come-to-life\" pelt, the cat grew even more frightened and decided to save himself by climbing the pear tree. \"He could not catch the wolf and the fox, and now he has decided to seize me,\" the bear thought, fell out of the tree and died of heart failure.",
+   "Ever since then, having drawn away from people and gone wild, the wolf and the fox have lived in the forest.",
+   "And here the tale ends: for the listener a spoonful of honey, for the non-listener a spoonful of bran!"
   ]
  },
  "sign": {
-  "ru": "(Тамара Чагаева)"
- }
+  "ru": "(Тамара Чагаева)",
+  "en": "(Russian translation by Tamara Chagaeva)"
+ },
+ "en_from_ru": true
 }

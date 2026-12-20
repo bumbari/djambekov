@@ -4,6 +4,7 @@
  "parent": "c190",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ОСАЛАЛЛА",
   "ru": "Низость, недостойное поведение",
@@ -31,7 +32,15 @@
    "8. Не завязывай голову, которая не болит."
   ],
   "en": [
-   "Folk judgments on base acts and unworthy conduct."
+   "1. Only the grave will straighten a hunchback.",
+   "2. When he is warm he laughs; when he is cold he sighs.",
+   "3. He who deceived his father will sell his mother too.",
+   "4. A hard-hearted man turns troublemaker, and one who does not understand turns gossip.",
+   "5. He who took to vodka lost his household.",
+   "6. A snake does not know what its venom does, but women know what their tongues do.",
+   "7. He who did not respond to another's grief is left alone in his own.",
+   "8. Do not bandage a head that does not ache."
   ]
- }
+ },
+ "en_from_ru": true
 }

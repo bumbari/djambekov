@@ -4,6 +4,7 @@
  "parent": "c190",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ДИН (ГОВР)",
   "ru": "Конь",
@@ -29,7 +30,14 @@
    "7. Сердце опечаленного джигита утешил конь."
   ],
   "en": [
-   "Proverbs about the horse, its value, and its role in people’s lives."
+   "1. Praise the gelding, but ride the stallion.",
+   "2. A horse's worth is known by its gait, a man's worth by his patience.",
+   "3. Even a good horse stumbles once.",
+   "4. A good horse is a man's wing.",
+   "5. For a good horse, one stroke of the whip lasts a year.",
+   "6. A horse is known on the road, a horseman in the field.",
+   "7. The horse comforted the heart of the grieving horseman."
   ]
- }
+ },
+ "en_from_ru": true
 }

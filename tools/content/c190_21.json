@@ -4,6 +4,7 @@
  "parent": "c190",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ХЬОШАЛЛА",
   "ru": "Гостеприимство",
@@ -51,7 +52,25 @@
    "18. Сам останься голодным, а гостя накорми."
   ],
   "en": [
-   "Folk wisdom about hospitality and how a host treats a guest."
+   "1. A bad housewife meets a guest with her brows knitted together and sees him off with laughter.",
+   "2. A sin committed — the sin remains; a guest gone — the shame remains.",
+   "3. Do not ask who he is; feed him and put him to bed.",
+   "4. If an ill-mannered man has come as a guest, feed him well; for a noble man, what there is will do.",
+   "5. When it is merry, the guest is in no hurry; when it is gloomy, the guest hurries.",
+   "6. The guest who comes late is the one you respect; the one who comes on time is the one who respects you.",
+   "7. When a guest has come, do not look around; look at the table.",
+   "8. With the guest's arrival, the host's supper grew bigger.",
+   "9. In the house of a housewife who does not like guests, the children cry.",
+   "10. He who does not love a guest, God does not love him either.",
+   "11. He who does not love a guest, people do not love him either.",
+   "12. A house to which no guest comes is like a grave.",
+   "13. A house to which no guest comes gets no blessing.",
+   "14. He who does not respect a guest is not respected when he is a guest himself.",
+   "15. To sweep with a broom toward the guest is a sign that the guest is not wanted.",
+   "16. A guest must know how to value the place offered to him.",
+   "17. On the road where guests walk, no grass grows.",
+   "18. Stay hungry yourself, but feed the guest."
   ]
- }
+ },
+ "en_from_ru": true
 }

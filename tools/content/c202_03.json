@@ -4,6 +4,7 @@
  "parent": "c202",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "АДАМИЙН ДЕГӀАН МЕЖЕНЕХ ЛАЬЦНА ДЕРШ",
   "ru": "О частях тела человека",
@@ -37,7 +38,18 @@
    "33. Отгадай загадку: вещь, которую невозможно увидеть, сколько бы ни жил на этом свете?\n(затылочная ямка)"
   ],
   "en": [
-   "Riddles about body parts and their characteristics."
+   "23. Guess the riddle: two brothers living on either side of the road?\n(the eyes)",
+   "24. Guess the riddle: a broom that hides the whole world from you?\n(the eyebrows)",
+   "25. Guess the riddle: white hens sitting on red perches?\n(the teeth)",
+   "26. Guess the riddle: two banks that often come together?\n(the lips)",
+   "27. Guess the riddle: five brothers asleep on one pillow?\n(the fingers of a hand)",
+   "28. Guess the riddle: the back in front, the belly behind?\n(the calf muscle)",
+   "29. Guess the riddle: a sack of flour on our roof?\n(the brain)",
+   "30. Guess the riddle: say something fine and it becomes fine; say something bitter and it becomes bitter?\n(the tongue)",
+   "31. Guess the riddle: the illness for which a father and mother have no medicine?\n(disobedient children)",
+   "32. Guess the riddle: five going against one?\n(the hand going to the nose)",
+   "33. Guess the riddle: the thing that you cannot see, however long you live in this world?\n(the hollow at the back of the head)"
   ]
- }
+ },
+ "en_from_ru": true
 }

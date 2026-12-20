@@ -4,6 +4,7 @@
  "parent": "c190",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ДИКАЛЛА, ВОЛЛА",
   "ru": "Доброта, зло",
@@ -39,7 +40,19 @@
    "12. Не поручай людям то, что можешь сделать сам."
   ],
   "en": [
-   "Sayings about good and evil, the consequences of actions, and justice."
+   "1. They gossiped even about the deer that ran by.",
+   "2. The blind man saw the cataract in another's eye.",
+   "3. A good life is knowing people well.",
+   "4. A good rooster crows on the side of the cart; a bad rooster crows anywhere.",
+   "5. There is nothing better than a good neighbour and nothing worse than a bad one.",
+   "6. With a good neighbour, even a lame daughter got married.",
+   "7. Wanting to break off the friendship, he asked for an egg from the saddle.",
+   "8. A thief recognises a thief like himself.",
+   "9. Only a thief will praise a thief.",
+   "10. Do not look a gift horse in the mouth.",
+   "11. Even the most handsome man was told that his neck was long.",
+   "12. Do not entrust to others what you can do yourself."
   ]
- }
+ },
+ "en_from_ru": true
 }

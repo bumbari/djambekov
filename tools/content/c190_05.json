@@ -4,6 +4,7 @@
  "parent": "c190",
  "summary_only": true,
  "ru_full": true,
+ "en_full": true,
  "title": {
   "ce": "ДОЬЗАЛ, ГЕРГАРЧУ НЕХАН ЮКЪАМЕТТИГАШ",
   "ru": "Семья, родственные отношения",
@@ -40,7 +41,19 @@
    "12. Какого уважения нет дома, того не будет и на улице."
   ],
   "en": [
-   "Proverbs about family, kinship, and mutual support among relatives."
+   "1. A brother is the brother who steps forward at the moment of need.",
+   "2. A sister without a brother is like a shadow.",
+   "3. Brothers' love is stronger than stone.",
+   "4. Children who do not obey their father and mother are an enemy close at hand.",
+   "5. He who has raised good children will walk with his head held high among people.",
+   "6. Good children are a great blessing.",
+   "7. The unskilled daughter-in-law came back like a cauldron carried out of the yard.",
+   "8. The daughter-in-law who quarrelled with her husband's kin was left without a home.",
+   "9. The teeth that were bared at the daughter-in-law went to the son.",
+   "10. The death of a son-in-law is a trouble from outside; the death of a daughter-in-law is a trouble from within.",
+   "11. He who does not respect his wife's relatives and his mother's relatives is regarded as a slave.",
+   "12. The respect that is lacking at home will not be found in the street either."
   ]
- }
+ },
+ "en_from_ru": true
 }
