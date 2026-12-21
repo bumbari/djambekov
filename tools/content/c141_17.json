@@ -1,28 +1,28 @@
 {
- "id": "c141_17",
- "kind": "prose",
- "parent": "c141",
- "summary_only": true,
- "ru_full": true,
- "en_full": true,
- "title": {
-  "ce": "ЛИЙЧИНА А ДЕВЛЛА, ХИ ЧУЬРА ХЬАЛАДЕВЛЧА, ЦХЬАНА КОГА\nТӀЕХЬ КХИССА А ЛУШ, ОЛУШ ДОЛУ ДЕШНАШ",
-  "ru": "Слова, произносимые после купания, когда выходят из воды, прыгая на одной ноге",
-  "en": "Words Said After Bathing When Hopping Out of the Water"
- },
- "paras": {
-  "ce": [
-   "Суна тӀера хи далийта,",
-   "Моьлкъана тӀера чӀор далийта."
-  ],
-  "ru": [
-   "Пусть с меня вода стечет,",
-   "Пусть с ящерицы кожа сойдет."
-  ],
-  "en": [
-   "May the water run off me,",
-   "May the skin come off the lizard."
-  ]
- },
- "en_from_ru": true
+  "id": "c141_17",
+  "kind": "prose",
+  "parent": "c141",
+  "summary_only": true,
+  "ru_full": true,
+  "en_full": true,
+  "title": {
+    "ce": "ЛИЙЧИНА А ДЕВЛЛА, ХИ ЧУЬРА ХЬАЛАДЕВЛЧА, ЦХЬАНА КОГА\nТӀЕХЬ КХИССА А ЛУШ, ОЛУШ ДОЛУ ДЕШНАШ",
+    "ru": "Слова, произносимые после купания, когда выходят из воды, прыгая на одной ноге",
+    "en": "Words Said After Bathing When Hopping Out of the Water"
+  },
+  "paras": {
+    "ce": [
+      "Суна тӀера хи далийта,",
+      "Моьлкъана тӀера чӀор далийта."
+    ],
+    "ru": [
+      "Пусть вода с меня стечет,",
+      "пусть с ящерицы сойдет кожа."
+    ],
+    "en": [
+      "May the water run off me,",
+      "May the skin come off the lizard."
+    ]
+  },
+  "en_from_ru": true
 }

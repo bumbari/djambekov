@@ -1,25 +1,25 @@
 {
- "id": "c141_27",
- "kind": "prose",
- "parent": "c141",
- "summary_only": true,
- "ru_full": true,
- "en_full": true,
- "title": {
-  "ce": "ЦХЬАНА ДАША ТӀЕХЬ ЛАЬЦЧА, ОЛУШ ДОЛУ ДЕШНАШ",
-  "ru": "Слова, произносимые, когда находят монету",
-  "en": "Words Said When Finding a Coin"
- },
- "paras": {
-  "ce": [
-   "Берашка хотту: сом хьенан дайна олий. Цхьамма сан дайна алахь, цӀа а гӀой, дӀавижа олу."
-  ],
-  "ru": [
-   "Спрашивают детей: чья монета пропала? Если кто-то скажет \"моя пропала\", ему говорят: иди домой и ложись спать."
-  ],
-  "en": [
-   "The children are asked whose coin is lost. If someone says \"Mine is lost,\" he is told: go home and go to bed."
-  ]
- },
- "en_from_ru": true
+  "id": "c141_27",
+  "kind": "prose",
+  "parent": "c141",
+  "summary_only": true,
+  "ru_full": true,
+  "en_full": true,
+  "title": {
+    "ce": "ЦХЬАНА ДАША ТӀЕХЬ ЛАЬЦЧА, ОЛУШ ДОЛУ ДЕШНАШ",
+    "ru": "Слова, произносимые, когда находят монету",
+    "en": "Words Said When Finding a Coin"
+  },
+  "paras": {
+    "ce": [
+      "Берашка хотту: сом хьенан дайна олий. Цхьамма сан дайна алахь, цӀа а гӀой, дӀавижа олу."
+    ],
+    "ru": [
+      "У детей спрашивают: «Чья монета потерялась?» Если кто-нибудь отвечает: «Моя», ему говорят: «Иди домой и ложись спать»."
+    ],
+    "en": [
+      "The children are asked whose coin is lost. If someone says \"Mine is lost,\" he is told: go home and go to bed."
+    ]
+  },
+  "en_from_ru": true
 }

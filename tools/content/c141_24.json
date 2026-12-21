@@ -1,40 +1,40 @@
 {
- "id": "c141_24",
- "kind": "prose",
- "parent": "c141",
- "summary_only": true,
- "ru_full": true,
- "en_full": true,
- "title": {
-  "ce": "ПОЛЛА ГИЧА, ОЛУШ ДОЛУ ДЕШНАШ",
-  "ru": "Слова, произносимые при виде бабочки",
-  "en": "Words Said at the Sight of a Butterfly"
- },
- "paras": {
-  "ce": [
-   "Полла, полла.",
-   "Хьайниг санна",
-   "Дарин коч ялахь;",
-   "Полла, полла.",
-   "Хьайниг санна",
-   "Дарин коч ялахь."
-  ],
-  "ru": [
-   "Бабочка, бабочка.",
-   "Такое же как у тебя",
-   "Шелковое платье принеси;",
-   "Бабочка, бабочка.",
-   "Такое же как у тебя",
-   "Шелковое платье принеси."
-  ],
-  "en": [
-   "Butterfly, butterfly.",
-   "Bring me a silk dress",
-   "Just like yours;",
-   "Butterfly, butterfly.",
-   "Bring me a silk dress",
-   "Just like yours."
-  ]
- },
- "en_from_ru": true
+  "id": "c141_24",
+  "kind": "prose",
+  "parent": "c141",
+  "summary_only": true,
+  "ru_full": true,
+  "en_full": true,
+  "title": {
+    "ce": "ПОЛЛА ГИЧА, ОЛУШ ДОЛУ ДЕШНАШ",
+    "ru": "Слова, произносимые при виде бабочки",
+    "en": "Words Said at the Sight of a Butterfly"
+  },
+  "paras": {
+    "ce": [
+      "Полла, полла.",
+      "Хьайниг санна",
+      "Дарин коч ялахь;",
+      "Полла, полла.",
+      "Хьайниг санна",
+      "Дарин коч ялахь."
+    ],
+    "ru": [
+      "Бабочка, бабочка.",
+      "Если у тебя есть",
+      "Шелковое платье,",
+      "Бабочка, бабочка.",
+      "Если у тебя есть",
+      "Шелковое платье."
+    ],
+    "en": [
+      "Butterfly, butterfly.",
+      "Bring me a silk dress",
+      "Just like yours;",
+      "Butterfly, butterfly.",
+      "Bring me a silk dress",
+      "Just like yours."
+    ]
+  },
+  "en_from_ru": true
 }

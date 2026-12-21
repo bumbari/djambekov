@@ -1,34 +1,34 @@
 {
- "id": "c141_13",
- "kind": "prose",
- "parent": "c141",
- "summary_only": true,
- "ru_full": true,
- "en_full": true,
- "title": {
-  "ce": "ПХЬИД ГИЧА, ОЛУШ ДОЛУ ДЕШНАШ",
-  "ru": "Слова, произносимые при виде лягушки",
-  "en": "Words Said at the Sight of a Frog"
- },
- "paras": {
-  "ce": [
-   "Ватта-пхьид, ватта-пхьид,",
-   "Сан ков-керта йогӀара хьо,",
-   "Муси мача юьйхина,",
-   "Моллин гӀаж такхийна."
-  ],
-  "ru": [
-   "Жаба-лягушка, жаба-лягушка,",
-   "Ты приходила в мой двор,",
-   "Обуви Мусы обув,",
-   "Посох муллы волоча."
-  ],
-  "en": [
-   "Toad-frog, toad-frog,",
-   "You came to my yard,",
-   "Wearing Musa's shoes,",
-   "Dragging the mullah's staff."
-  ]
- },
- "en_from_ru": true
+  "id": "c141_13",
+  "kind": "prose",
+  "parent": "c141",
+  "summary_only": true,
+  "ru_full": true,
+  "en_full": true,
+  "title": {
+    "ce": "ПХЬИД ГИЧА, ОЛУШ ДОЛУ ДЕШНАШ",
+    "ru": "Слова, произносимые при виде лягушки",
+    "en": "Words Said at the Sight of a Frog"
+  },
+  "paras": {
+    "ce": [
+      "Ватта-пхьид, ватта-пхьид,",
+      "Сан ков-керта йогӀара хьо,",
+      "Муси мача юьйхина,",
+      "Моллин гӀаж такхийна."
+    ],
+    "ru": [
+      "Жаба-лягушка, жаба-лягушка,",
+      "Ты приходила в мой двор,",
+      "Обув обувь Мусы,",
+      "Волочи посох муллы."
+    ],
+    "en": [
+      "Toad-frog, toad-frog,",
+      "You came to my yard,",
+      "Wearing Musa's shoes,",
+      "Dragging the mullah's staff."
+    ]
+  },
+  "en_from_ru": true
 }

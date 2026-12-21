@@ -1,31 +1,31 @@
 {
- "id": "c141_09",
- "kind": "prose",
- "parent": "c141",
- "summary_only": true,
- "ru_full": true,
- "en_full": true,
- "title": {
-  "ce": "БЕРАША, ДОДА ЛАЬЦЧА, ОЛУШ ДОЛУ ДЕШНАШ",
-  "ru": "Слова, произносимые детьми, когда поймают божью коровку",
-  "en": "Words Said When Children Catch a Ladybug"
- },
- "paras": {
-  "ce": [
-   "Дода, дода, хьо юха йогӀуш,",
-   "Суна жинсови хечий-коччий,",
-   "мачашший яхьа."
-  ],
-  "ru": [
-   "Божья коровка, божья коровка, когда будешь возвращаться,",
-   "Принеси мне джинсовые брюки и рубашку,",
-   "и обувь."
-  ],
-  "en": [
-   "Ladybird, ladybird, when you come back,",
-   "Bring me jeans and a shirt,",
-   "and shoes."
-  ]
- },
- "en_from_ru": true
+  "id": "c141_09",
+  "kind": "prose",
+  "parent": "c141",
+  "summary_only": true,
+  "ru_full": true,
+  "en_full": true,
+  "title": {
+    "ce": "БЕРАША, ДОДА ЛАЬЦЧА, ОЛУШ ДОЛУ ДЕШНАШ",
+    "ru": "Слова, произносимые детьми, когда поймают божью коровку",
+    "en": "Words Said When Children Catch a Ladybug"
+  },
+  "paras": {
+    "ce": [
+      "Дода, дода, хьо юха йогӀуш,",
+      "Суна жинсови хечий-коччий,",
+      "мачашший яхьа."
+    ],
+    "ru": [
+      "Божья коровка, божья коровка, когда будешь возвращаться,",
+      "Принеси мне джинсовые брюки, рубашку",
+      "и обувь."
+    ],
+    "en": [
+      "Ladybird, ladybird, when you come back,",
+      "Bring me jeans and a shirt,",
+      "and shoes."
+    ]
+  },
+  "en_from_ru": true
 }

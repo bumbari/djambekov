@@ -1,31 +1,31 @@
 {
- "id": "c141_19",
- "kind": "prose",
- "parent": "c141",
- "summary_only": true,
- "ru_full": true,
- "en_full": true,
- "title": {
-  "ce": "ЛИЙЧИНА ДЕВЛЧА, ОЛУШ ДОЛУ ДЕШНАШ",
-  "ru": "Слова, произносимые после купания",
-  "en": "Words Said After Bathing"
- },
- "paras": {
-  "ce": [
-   "Ва хьогалай, хьогалай,",
-   "Хьан беркат ма оьшийла",
-   "Тхо дехачу юьртана."
-  ],
-  "ru": [
-   "О Хьогалай, Хьогалай,",
-   "Пусть твоя благодать не убывает",
-   "Для села, где мы живем."
-  ],
-  "en": [
-   "O Hogalay, Hogalay,",
-   "May your blessing not diminish",
-   "For the village where we live."
-  ]
- },
- "en_from_ru": true
+  "id": "c141_19",
+  "kind": "prose",
+  "parent": "c141",
+  "summary_only": true,
+  "ru_full": true,
+  "en_full": true,
+  "title": {
+    "ce": "ЛИЙЧИНА ДЕВЛЧА, ОЛУШ ДОЛУ ДЕШНАШ",
+    "ru": "Слова, произносимые после купания",
+    "en": "Words Said After Bathing"
+  },
+  "paras": {
+    "ce": [
+      "Ва хьогалай, хьогалай,",
+      "Хьан беркат ма оьшийла",
+      "Тхо дехачу юьртана."
+    ],
+    "ru": [
+      "О Хьогалай, Хьогалай,",
+      "Пусть твоя благодать не покидает",
+      "Село, в котором мы живем."
+    ],
+    "en": [
+      "O Hogalay, Hogalay,",
+      "May your blessing not diminish",
+      "For the village where we live."
+    ]
+  },
+  "en_from_ru": true
 }

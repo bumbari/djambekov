@@ -1,37 +1,37 @@
 {
- "id": "c141_18",
- "kind": "prose",
- "parent": "c141",
- "summary_only": true,
- "ru_full": true,
- "en_full": true,
- "title": {
-  "ce": "ЛИЙЧИНА А ДЕВЛЛА, ХИ ЧУЬРА ХЬАЛАДОВЛУШ ОЛУШ ДОЛУ\nДЕШНАШ",
-  "ru": "Слова, произносимые после купания, выходя из воды",
-  "en": "Words Said While Coming Out of the Water After Bathing"
- },
- "paras": {
-  "ce": [
-   "Цхьа ког, ши ког -",
-   "ШайтӀанан ког.",
-   "ШайтӀанан хӀуьттаренна.",
-   "Кхузза чу а кхетта,",
-   "Хьала ер ма ю со."
-  ],
-  "ru": [
-   "Одна нога, две ноги —",
-   "Нога шайтана.",
-   "Шайтану назло.",
-   "Трижды погрузившись,",
-   "Я выберусь."
-  ],
-  "en": [
-   "One foot, two feet,",
-   "The foot of Shaytan.",
-   "In spite of Shaytan.",
-   "Having dived three times,",
-   "I will get out."
-  ]
- },
- "en_from_ru": true
+  "id": "c141_18",
+  "kind": "prose",
+  "parent": "c141",
+  "summary_only": true,
+  "ru_full": true,
+  "en_full": true,
+  "title": {
+    "ce": "ЛИЙЧИНА А ДЕВЛЛА, ХИ ЧУЬРА ХЬАЛАДОВЛУШ ОЛУШ ДОЛУ\nДЕШНАШ",
+    "ru": "Слова, произносимые после купания, выходя из воды",
+    "en": "Words Said While Coming Out of the Water After Bathing"
+  },
+  "paras": {
+    "ce": [
+      "Цхьа ког, ши ког -",
+      "ШайтӀанан ког.",
+      "ШайтӀанан хӀуьттаренна.",
+      "Кхузза чу а кхетта,",
+      "Хьала ер ма ю со."
+    ],
+    "ru": [
+      "Одна нога, две ноги —",
+      "нога шайтана.",
+      "Назло шайтану,",
+      "трижды окунувшись,",
+      "Я выйду из воды."
+    ],
+    "en": [
+      "One foot, two feet,",
+      "The foot of Shaytan.",
+      "In spite of Shaytan.",
+      "Having dived three times,",
+      "I will get out."
+    ]
+  },
+  "en_from_ru": true
 }

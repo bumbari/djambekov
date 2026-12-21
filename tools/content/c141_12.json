@@ -1,34 +1,34 @@
 {
- "id": "c141_12",
- "kind": "prose",
- "parent": "c141",
- "summary_only": true,
- "ru_full": true,
- "en_full": true,
- "title": {
-  "ce": "ГЕЗАГ ӀУЬРГА ЙОДУШ ГИЧА, БЕРАША ОЛУШ ДОЛУ ДЕШНАШ",
-  "ru": "Слова, произносимые детьми при виде паука, ползущего в нору",
-  "en": "Words Said at the Sight of a Spider Crawling Into Its Hole"
- },
- "paras": {
-  "ce": [
-   "Гезг, гезг, хьаялахь,",
-   "Хьан дай-наний делла бах,",
-   "Хьоьга чӀепалгаш дахьаш",
-   "ТӀаьхьа йола бах."
-  ],
-  "ru": [
-   "Паук, паук, выходи,",
-   "Говорят, твои отец и мать умерли,",
-   "Просят тебя чепалгаш неся,",
-   "К ним прийти."
-  ],
-  "en": [
-   "Spider, spider, come out,",
-   "They say your father and mother have died,",
-   "They ask you to come to them,",
-   "Bringing chepalgash."
-  ]
- },
- "en_from_ru": true
+  "id": "c141_12",
+  "kind": "prose",
+  "parent": "c141",
+  "summary_only": true,
+  "ru_full": true,
+  "en_full": true,
+  "title": {
+    "ce": "ГЕЗАГ ӀУЬРГА ЙОДУШ ГИЧА, БЕРАША ОЛУШ ДОЛУ ДЕШНАШ",
+    "ru": "Слова, произносимые детьми при виде паука, ползущего в нору",
+    "en": "Words Said at the Sight of a Spider Crawling Into Its Hole"
+  },
+  "paras": {
+    "ce": [
+      "Гезг, гезг, хьаялахь,",
+      "Хьан дай-наний делла бах,",
+      "Хьоьга чӀепалгаш дахьаш",
+      "ТӀаьхьа йола бах."
+    ],
+    "ru": [
+      "Паук, паук, выходи,",
+      "Говорят, твои отец и мать умерли,",
+      "Просят тебя прийти к ним,",
+      "принеся чепалгаш."
+    ],
+    "en": [
+      "Spider, spider, come out,",
+      "They say your father and mother have died,",
+      "They ask you to come to them,",
+      "Bringing chepalgash."
+    ]
+  },
+  "en_from_ru": true
 }

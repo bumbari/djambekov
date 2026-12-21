@@ -1,34 +1,34 @@
 {
- "id": "c141_11",
- "kind": "prose",
- "parent": "c141",
- "summary_only": true,
- "ru_full": true,
- "en_full": true,
- "title": {
-  "ce": "БЕРАША, КЕМА ДОЬДУШ ГИЧА, ОЛУШ ДОЛУ ДЕШНАШ",
-  "ru": "Слова, произносимые детьми при виде летящего самолета",
-  "en": "Words Said at the Sight of an Airplane"
- },
- "paras": {
-  "ce": [
-   "1. Кема, кема, хьо стенга доьду?",
-   "Хьо юхадогӀуш, дари коч ялахь.",
-   "2. Кема, кема,",
-   "Делига маршулла лолахь."
-  ],
-  "ru": [
-   "1. Самолет, самолет, куда ты летишь?",
-   "Когда будешь возвращаться, принеси шелковое платье.",
-   "2. Самолет, самолет,",
-   "Передай Всевышнему привет."
-  ],
-  "en": [
-   "1. Aeroplane, aeroplane, where are you flying?",
-   "When you come back, bring a silk dress.",
-   "2. Aeroplane, aeroplane,",
-   "Give the Almighty my greetings."
-  ]
- },
- "en_from_ru": true
+  "id": "c141_11",
+  "kind": "prose",
+  "parent": "c141",
+  "summary_only": true,
+  "ru_full": true,
+  "en_full": true,
+  "title": {
+    "ce": "БЕРАША, КЕМА ДОЬДУШ ГИЧА, ОЛУШ ДОЛУ ДЕШНАШ",
+    "ru": "Слова, произносимые детьми при виде летящего самолета",
+    "en": "Words Said at the Sight of an Airplane"
+  },
+  "paras": {
+    "ce": [
+      "1. Кема, кема, хьо стенга доьду?",
+      "Хьо юхадогӀуш, дари коч ялахь.",
+      "2. Кема, кема,",
+      "Делига маршулла лолахь."
+    ],
+    "ru": [
+      "1. Самолет, самолет, куда ты летишь?",
+      "Когда будешь возвращаться, принеси мне шелковое платье.",
+      "2. Самолет, самолет,",
+      "Передай привет Всевышнему."
+    ],
+    "en": [
+      "1. Aeroplane, aeroplane, where are you flying?",
+      "When you come back, bring a silk dress.",
+      "2. Aeroplane, aeroplane,",
+      "Give the Almighty my greetings."
+    ]
+  },
+  "en_from_ru": true
 }

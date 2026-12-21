@@ -1,40 +1,40 @@
 {
- "id": "c141_08",
- "kind": "prose",
- "parent": "c141",
- "summary_only": true,
- "ru_full": true,
- "en_full": true,
- "title": {
-  "ce": "ЦХЬА ХӀУМА ЯЙЧА, ЛАЬТТАХ ЧӀЕШАЛГ А ЮЛЛИЙ, БЕРАША\nОЛУШ ДОЛУ ДЕШНАШ",
-  "ru": "Слова, произносимые детьми, когда что-то потерялось и они кладут на землю щепку",
-  "en": "Words Said When Something Is Lost and a Splinter Is Put Down"
- },
- "paras": {
-  "ce": [
-   "1. ШайтӀа, шайтӀа, хьайн цӀенаниг дӀаэций,",
-   "Сан тишаниг схьало.",
-   "2. ШайтӀа, шайтӀа, хьайн диканиг дӀаэций.",
-   "Сан вониг схьало.",
-   "3. ШайтӀа, шайтӀа, хьайн дашониг дӀаэций,",
-   "сан детиниг схьалохь."
-  ],
-  "ru": [
-   "1. Шайтан, шайтан, забери свое чистое,",
-   "Отдай мое старое.",
-   "2. Шайтан, шайтан, забери свое хорошее,",
-   "Отдай мое плохое.",
-   "3. Шайтан, шайтан, забери свое золотое,",
-   "Отдай мое серебряное."
-  ],
-  "en": [
-   "1. Shaytan, shaytan, take back your clean one,",
-   "Give me back my old one.",
-   "2. Shaytan, shaytan, take back your good one,",
-   "Give me back my bad one.",
-   "3. Shaytan, shaytan, take back your golden one,",
-   "Give me back my silver one."
-  ]
- },
- "en_from_ru": true
+  "id": "c141_08",
+  "kind": "prose",
+  "parent": "c141",
+  "summary_only": true,
+  "ru_full": true,
+  "en_full": true,
+  "title": {
+    "ce": "ЦХЬА ХӀУМА ЯЙЧА, ЛАЬТТАХ ЧӀЕШАЛГ А ЮЛЛИЙ, БЕРАША\nОЛУШ ДОЛУ ДЕШНАШ",
+    "ru": "Слова, произносимые детьми, когда что-то потерялось и они кладут на землю щепку",
+    "en": "Words Said When Something Is Lost and a Splinter Is Put Down"
+  },
+  "paras": {
+    "ce": [
+      "1. ШайтӀа, шайтӀа, хьайн цӀенаниг дӀаэций,",
+      "Сан тишаниг схьало.",
+      "2. ШайтӀа, шайтӀа, хьайн диканиг дӀаэций.",
+      "Сан вониг схьало.",
+      "3. ШайтӀа, шайтӀа, хьайн дашониг дӀаэций,",
+      "сан детиниг схьалохь."
+    ],
+    "ru": [
+      "1. Шайтан, шайтан, забери свое чистое,",
+      "А мне отдай мое старое.",
+      "2. Шайтан, шайтан, забери свое хорошее,",
+      "А мне отдай мое плохое.",
+      "3. Шайтан, шайтан, забери свое золотое,",
+      "А мне отдай мое серебряное."
+    ],
+    "en": [
+      "1. Shaytan, shaytan, take back your clean one,",
+      "Give me back my old one.",
+      "2. Shaytan, shaytan, take back your good one,",
+      "Give me back my bad one.",
+      "3. Shaytan, shaytan, take back your golden one,",
+      "Give me back my silver one."
+    ]
+  },
+  "en_from_ru": true
 }

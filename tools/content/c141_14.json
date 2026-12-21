@@ -1,44 +1,44 @@
 {
- "id": "c141_14",
- "kind": "prose",
- "parent": "c141",
- "summary_only": true,
- "ru_full": true,
- "en_full": true,
- "title": {
-  "ce": "БЕРАША ЛУЬЙЧУ ЧУХЕНАХЬ ОЛУШ ДОЛУ ДЕШНАШ",
-  "ru": "Слова, произносимые детьми во время купания",
-  "en": "Words Said While Bathing"
- },
- "paras": {
-  "ce": [
-   "Ва хьогалай*, хьогалай,",
-   "Хьогало малдина",
-   "Хьо хаза хи,",
-   "Тхо энех, унах",
-   "ЦӀана делахь",
-   "Хьайн беркатца.",
-   "___________________",
-   "*Хьогалай - вайнаха дукха делий лоручу заманахь сийдеш хилла дела."
-  ],
-  "ru": [
-   "О Хьогалай, Хьогалай,",
-   "От жажды истомила",
-   "Ты прекрасная вода,",
-   "Нас от сглаза, от болезней",
-   "Очисти",
-   "Своей благодатью.",
-   "*Хьогалай - одно из божеств вайнахов во время язычества."
-  ],
-  "en": [
-   "O Hogalay, Hogalay,",
-   "You have worn me out with thirst,",
-   "You beautiful water,",
-   "Cleanse us from the evil eye,",
-   "From sickness,",
-   "With your blessing.",
-   "*Hogalay: one of the deities of the Vainakhs in pagan times."
-  ]
- },
- "en_from_ru": true
+  "id": "c141_14",
+  "kind": "prose",
+  "parent": "c141",
+  "summary_only": true,
+  "ru_full": true,
+  "en_full": true,
+  "title": {
+    "ce": "БЕРАША ЛУЬЙЧУ ЧУХЕНАХЬ ОЛУШ ДОЛУ ДЕШНАШ",
+    "ru": "Слова, произносимые детьми во время купания",
+    "en": "Words Said While Bathing"
+  },
+  "paras": {
+    "ce": [
+      "Ва хьогалай*, хьогалай,",
+      "Хьогало малдина",
+      "Хьо хаза хи,",
+      "Тхо энех, унах",
+      "ЦӀана делахь",
+      "Хьайн беркатца.",
+      "___________________",
+      "*Хьогалай - вайнаха дукха делий лоручу заманахь сийдеш хилла дела."
+    ],
+    "ru": [
+      "О Хьогалай, Хьогалай,",
+      "Жажда смягчила,",
+      "Эту прекрасную воду,",
+      "Очисти нас", 
+      "От сглаза и болезней",
+      "Своей благодатью.",
+      "*Хьогалай - одно из божеств вайнахов во время язычества."
+    ],
+    "en": [
+      "O Hogalay, Hogalay,",
+      "You have worn me out with thirst,",
+      "You beautiful water,",
+      "Cleanse us from the evil eye,",
+      "From sickness,",
+      "With your blessing.",
+      "*Hogalay: one of the deities of the Vainakhs in pagan times."
+    ]
+  },
+  "en_from_ru": true
 }

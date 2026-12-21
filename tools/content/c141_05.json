@@ -1,28 +1,28 @@
 {
- "id": "c141_05",
- "kind": "prose",
- "parent": "c141",
- "summary_only": true,
- "ru_full": true,
- "en_full": true,
- "title": {
-  "ce": "БЕРАША, КОРТОШ ВОВШАХКХЕТЧА, ОЛУШ ДОЛУ ДЕШНАШ",
-  "ru": "Слова, произносимые детьми, когда они стукаются головами",
-  "en": "Words Said When Children Bump Heads"
- },
- "paras": {
-  "ce": [
-   "Сан санна ненан корта ма лозийла,",
-   "ШайтӀанан корта лозийла."
-  ],
-  "ru": [
-   "Пусть, как у меня, у мамы голова не болит,",
-   "Пусть у шайтана голова болит."
-  ],
-  "en": [
-   "May my mother's head not ache, as mine does not,",
-   "May the devil's head ache."
-  ]
- },
- "en_from_ru": true
+  "id": "c141_05",
+  "kind": "prose",
+  "parent": "c141",
+  "summary_only": true,
+  "ru_full": true,
+  "en_full": true,
+  "title": {
+    "ce": "БЕРАША, КОРТОШ ВОВШАХКХЕТЧА, ОЛУШ ДОЛУ ДЕШНАШ",
+    "ru": "Слова, произносимые детьми, когда они стукаются головами",
+    "en": "Words Said When Children Bump Heads"
+  },
+  "paras": {
+    "ce": [
+      "Сан санна ненан корта ма лозийла,",
+      "ШайтӀанан корта лозийла."
+    ],
+    "ru": [
+      "Пусть у мамы, как у меня, голова не болит,",
+      "Пусть у шайтана голова болит."
+    ],
+    "en": [
+      "May my mother's head not ache, as mine does not,",
+      "May the devil's head ache."
+    ]
+  },
+  "en_from_ru": true
 }

@@ -1,28 +1,28 @@
 {
- "id": "c141_21",
- "kind": "prose",
- "parent": "c141",
- "summary_only": true,
- "ru_full": true,
- "en_full": true,
- "title": {
-  "ce": "БЕРАША, ЛИЙЧИНА А ДЕВЛЛА, ХИ ЧУЬРА ХЬАЛАДЕВЛЧА, ОЛУШ\nДОЛУ ДЕШНАШ",
-  "ru": "Слова, произносимые детьми, когда они выходят из воды после купания",
-  "en": "Words Said When Getting Out of the Water After Bathing"
- },
- "paras": {
-  "ce": [
-   "Суна тӀера хи дожийта,",
-   "Лаьхьана тӀера чкъор дожийта."
-  ],
-  "ru": [
-   "Пусть с меня вода упадет,",
-   "Пусть со змеи шкура упадет."
-  ],
-  "en": [
-   "May the water fall off me,",
-   "May the skin fall off the snake."
-  ]
- },
- "en_from_ru": true
+  "id": "c141_21",
+  "kind": "prose",
+  "parent": "c141",
+  "summary_only": true,
+  "ru_full": true,
+  "en_full": true,
+  "title": {
+    "ce": "БЕРАША, ЛИЙЧИНА А ДЕВЛЛА, ХИ ЧУЬРА ХЬАЛАДЕВЛЧА, ОЛУШ\nДОЛУ ДЕШНАШ",
+    "ru": "Слова, произносимые детьми, когда они выходят из воды после купания",
+    "en": "Words Said When Getting Out of the Water After Bathing"
+  },
+  "paras": {
+    "ce": [
+      "Суна тӀера хи дожийта,",
+      "Лаьхьана тӀера чкъор дожийта."
+    ],
+    "ru": [
+      "Пусть с меня упадет вода,",
+      "Пусть со змеи сойдет кожа."
+    ],
+    "en": [
+      "May the water fall off me,",
+      "May the skin fall off the snake."
+    ]
+  },
+  "en_from_ru": true
 }

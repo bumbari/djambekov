@@ -1,43 +1,43 @@
 {
- "id": "c141_15",
- "kind": "prose",
- "parent": "c141",
- "summary_only": true,
- "ru_full": true,
- "en_full": true,
- "title": {
-  "ce": "ЛИЙЧИНА ДОВЛУШ, ОЛУШ ДОЛУ ДЕШНАШ",
-  "ru": "Слова, произносимые в конце купания",
-  "en": "Words Said at the End of Bathing"
- },
- "paras": {
-  "ce": [
-   "Дай-наний ма лайла,",
-   "Йиший-ваший ма лайла,",
-   "Шичий-маьхчий ма лайла,",
-   "Етт-эсий ма лайла -",
-   "Кхузза аркъал,",
-   "Кхузза бертал кхетта",
-   "Хьалаволу вай со."
-  ],
-  "ru": [
-   "Пусть отец и мать не умрут,",
-   "Пусть сестра и брат не умрут,",
-   "Пусть двоюродные и троюродные сестры и братья не умрут,",
-   "Пусть корова с теленком не умрут —",
-   "Трижды навзничь,",
-   "Трижды ничком упав,",
-   "Поднимаюсь я."
-  ],
-  "en": [
-   "May father and mother not die,",
-   "May sister and brother not die,",
-   "May cousins, near and far, not die,",
-   "May the cow and her calf not die,",
-   "Three times fallen on my back,",
-   "Three times fallen on my face,",
-   "I get up."
-  ]
- },
- "en_from_ru": true
+  "id": "c141_15",
+  "kind": "prose",
+  "parent": "c141",
+  "summary_only": true,
+  "ru_full": true,
+  "en_full": true,
+  "title": {
+    "ce": "ЛИЙЧИНА ДОВЛУШ, ОЛУШ ДОЛУ ДЕШНАШ",
+    "ru": "Слова, произносимые в конце купания",
+    "en": "Words Said at the End of Bathing"
+  },
+  "paras": {
+    "ce": [
+      "Дай-наний ма лайла,",
+      "Йиший-ваший ма лайла,",
+      "Шичий-маьхчий ма лайла,",
+      "Етт-эсий ма лайла -",
+      "Кхузза аркъал,",
+      "Кхузза бертал кхетта",
+      "Хьалаволу вай со."
+    ],
+    "ru": [
+      "Пусть отец и мать не умрут,",
+      "пусть сестра и брат не умрут,",
+      "пусть двоюродные и троюродные сестры и братья не умрут,",
+      "пусть корова с теленком не умрут —",
+      "Трижды упав навзничь,",
+      "трижды упав ничком,",
+      "Я поднимаюсь."
+    ],
+    "en": [
+      "May father and mother not die,",
+      "May sister and brother not die,",
+      "May cousins, near and far, not die,",
+      "May the cow and her calf not die,",
+      "Three times fallen on my back,",
+      "Three times fallen on my face,",
+      "I get up."
+    ]
+  },
+  "en_from_ru": true
 }
