@@ -1,64 +1,64 @@
 {
- "id": "c190_10",
- "kind": "prose",
- "parent": "c190",
- "summary_only": true,
- "ru_full": true,
- "en_full": true,
- "title": {
-  "ce": "СТЕШХАЛЛА, МАЙРАЛЛА",
-  "ru": "Трусость, храбрость",
-  "en": "Cowardice and Courage"
- },
- "paras": {
-  "ce": [
-   "1. Аьтто боцчохь юхавалар - стешхалла яц. (НХК-44)",
-   "2. Аьхка лаьхьа гинарг - Ӏай карсах кхийрина. (НХК-44)",
-   "3. БӀаьрг стешха - куьг майра. (НХК-44)",
-   "4. Вуьзначул тӀаьхьа Ӏийнарг стешха лерина. (НХК-27)",
-   "5. ГӀаз тӀаьхьа хьаьдча, Бекха а ца воьхна. (НХК-44)",
-   "6. Котам а хилла вехачул, нӀаьна а хилла, велча тоьла. (НХК-44)",
-   "7. Кхеравелча хиндерг, кхера ца велча а хир ду. (НХК-44)",
-   "8. Ла мел дийгӀи, татанаш сов хеза. (НХК-44)",
-   "9. Ойла а ца еш, дош ма ала, аьллачул тӀаьхьа, хьайн дашна тӀера а ма вала. (АДШ-94)",
-   "10. Стаг тоьлла ву алий, хьайн бакъо ма йита. (АДШ-1216)",
-   "11. Стешхачу жӀаьло тӀехьашха катуху. (НХК-45)",
-   "12. Чохь майралла - арахь стешхалла. (НХК-45)",
-   "13. Ша буьйш, дехко а юхку цергаш. (НХК-45)",
-   "14. Шен кетӀахь нӀаьна а хуьлу майра. (НХК-45)"
-  ],
-  "ru": [
-   "1. Отступить там, где нет удачи — не трусость.",
-   "2. Кто летом видел змею, зимой испугался веревки.",
-   "3. Глаз труслив, а рука храбра.",
-   "4. Кто остался после того, как насытился, посчитали трусом.",
-   "5. Когда за ним побежал гусь, даже Бекха не растерялся.",
-   "6. Чем жить курицей, лучше умереть петухом.",
-   "7. То, что случится, если испугаешься, случится и если не испугаешься.",
-   "8. Чем больше прислушиваешься, тем сильнее слышны шумы.",
-   "9. Не подумав, не молви слова, а молвив слово, не отступай от него.",
-   "10. Не отступай от своей правоты только оттого, что соперник сильнее.",
-   "11. Трусливая собака кусает сзади.",
-   "12. Дома храбрость, на улице трусость.",
-   "13. Когда ее убивают, и мышь кусается.",
-   "14. На своем дворе и петух храбр."
-  ],
-  "en": [
-   "1. To retreat where luck is lacking is not cowardice.",
-   "2. He who saw a snake in summer is frightened of a rope in winter.",
-   "3. The eye is cowardly, but the hand is brave.",
-   "4. Whoever stayed behind after he had eaten his fill was considered a coward.",
-   "5. Even Bekha lost his nerve when a goose ran after him.",
-   "6. Better to die a rooster than to live as a hen.",
-   "7. What will happen if you are afraid will happen if you are not afraid too.",
-   "8. The more you listen, the louder the noises seem.",
-   "9. Do not speak a word without thinking, and once you have spoken it, do not take it back.",
-   "10. Do not give up your right just because your opponent is stronger.",
-   "11. A cowardly dog bites from behind.",
-   "12. Brave at home, cowardly in the street.",
-   "13. Even a mouse bites when it is being killed.",
-   "14. Even a rooster is brave in its own yard."
-  ]
- },
- "en_from_ru": true
+  "id": "c190_10",
+  "kind": "prose",
+  "parent": "c190",
+  "summary_only": true,
+  "ru_full": true,
+  "en_full": true,
+  "title": {
+    "ce": "СТЕШХАЛЛА, МАЙРАЛЛА",
+    "ru": "Трусость, храбрость",
+    "en": "Cowardice and Courage"
+  },
+  "paras": {
+    "ce": [
+      "1. Аьтто боцчохь юхавалар - стешхалла яц. (НХК-44)",
+      "2. Аьхка лаьхьа гинарг - Ӏай карсах кхийрина. (НХК-44)",
+      "3. БӀаьрг стешха - куьг майра. (НХК-44)",
+      "4. Вуьзначул тӀаьхьа Ӏийнарг стешха лерина. (НХК-27)",
+      "5. ГӀаз тӀаьхьа хьаьдча, Бекха а ца воьхна. (НХК-44)",
+      "6. Котам а хилла вехачул, нӀаьна а хилла, велча тоьла. (НХК-44)",
+      "7. Кхеравелча хиндерг, кхера ца велча а хир ду. (НХК-44)",
+      "8. Ла мел дийгӀи, татанаш сов хеза. (НХК-44)",
+      "9. Ойла а ца еш, дош ма ала, аьллачул тӀаьхьа, хьайн дашна тӀера а ма вала. (АДШ-94)",
+      "10. Стаг тоьлла ву алий, хьайн бакъо ма йита. (АДШ-1216)",
+      "11. Стешхачу жӀаьло тӀехьашха катуху. (НХК-45)",
+      "12. Чохь майралла - арахь стешхалла. (НХК-45)",
+      "13. Ша буьйш, дехко а юхку цергаш. (НХК-45)",
+      "14. Шен кетӀахь нӀаьна а хуьлу майра. (НХК-45)"
+    ],
+    "ru": [
+      "Отступить там, где нет удачи, — не трусость.",
+      "Кто летом увидел змею, зимой испугался верёвки.",
+      "Глаз труслив, а рука храбра.",
+      "Того, кто остался после того, как насытился, сочли трусом.",
+      "Когда за ним побежал гусь, даже Бекха не растерялся.",
+      "Лучше умереть петухом, чем жить курицей.",
+      "То, что случится, если испугаешься, случится и если не испугаешься.",
+      "Чем больше прислушиваешься, тем больше слышишь шумов.",
+      "Не обдумав, не произноси слова; но, произнеся его, не отрекайся от сказанного.",
+      "Не отступай от своей правоты только потому, что соперник сильнее.",
+      "Трусливая собака кусает сзади.",
+      "Дома храбрость, на улице трусость.",
+      "Когда её убивают, и мышь кусается.",
+      "На своём дворе и петух храбр."
+    ],
+    "en": [
+      "1. To retreat where luck is lacking is not cowardice.",
+      "2. He who saw a snake in summer is frightened of a rope in winter.",
+      "3. The eye is cowardly, but the hand is brave.",
+      "4. Whoever stayed behind after he had eaten his fill was considered a coward.",
+      "5. Even Bekha lost his nerve when a goose ran after him.",
+      "6. Better to die a rooster than to live as a hen.",
+      "7. What will happen if you are afraid will happen if you are not afraid too.",
+      "8. The more you listen, the louder the noises seem.",
+      "9. Do not speak a word without thinking, and once you have spoken it, do not take it back.",
+      "10. Do not give up your right just because your opponent is stronger.",
+      "11. A cowardly dog bites from behind.",
+      "12. Brave at home, cowardly in the street.",
+      "13. Even a mouse bites when it is being killed.",
+      "14. Even a rooster is brave in its own yard."
+    ]
+  },
+  "en_from_ru": true
 }

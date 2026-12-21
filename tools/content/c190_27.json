@@ -1,40 +1,40 @@
 {
- "id": "c190_27",
- "kind": "prose",
- "parent": "c190",
- "summary_only": true,
- "ru_full": true,
- "en_full": true,
- "title": {
-  "ce": "СУТАРАЛЛА",
-  "ru": "Жадность, ачность",
-  "en": "Greed and Avarice"
- },
- "paras": {
-  "ce": [
-   "1. Бен сту белча, батта пах ца белла. (НХК-51)",
-   "2. Дукха дезаро кӀезиг дезийтина. (ЧФ-11, 188)",
-   "3. Латта кхача а дина, баларна кхийрина нӀаьна. (НХК 51)",
-   "4. Хи дехахь - меца вац, ца дехахь - марха ду аьлла сутарчу хӀусамнанас. (НХК-51)",
-   "5. Хиларо велийнарг - дацаро велхийна. (НХК-22)",
-   "6. Шина сагӀе хьаьдда молла цхьа а доцуш висна. (НХК-51)"
-  ],
-  "ru": [
-   "1. Когда подарили вола на мясо, в ответ даже легкие не получили.",
-   "2. Желание получить слишком много заставило довольствоваться малым.",
-   "3. Червяк боялся, что земля закончится.",
-   "4. «Если просит воды — не голоден, если не просит — держит пост», — сказала жадная хозяйка.",
-   "5. Кого смешило наличие, того заставило плакать отсутствие.",
-   "6. Мулла, погнавшийся за двумя милостынями, остался ни с чем."
-  ],
-  "en": [
-   "1. When he was given an ox for meat, he did not get even the lungs in return.",
-   "2. The desire to get too much made him content with little.",
-   "3. The worm was afraid that the earth would run out.",
-   "4. \"If he asks for water, he is not hungry; if he does not ask, he is fasting,\" said the greedy housewife.",
-   "5. He who laughed at having plenty was made to weep by having nothing.",
-   "6. The mullah who chased two alms was left with nothing."
-  ]
- },
- "en_from_ru": true
+  "id": "c190_27",
+  "kind": "prose",
+  "parent": "c190",
+  "summary_only": true,
+  "ru_full": true,
+  "en_full": true,
+  "title": {
+    "ce": "СУТАРАЛЛА",
+    "ru": "Жадность, ачность",
+    "en": "Greed and Avarice"
+  },
+  "paras": {
+    "ce": [
+      "1. Бен сту белча, батта пах ца белла. (НХК-51)",
+      "2. Дукха дезаро кӀезиг дезийтина. (ЧФ-11, 188)",
+      "3. Латта кхача а дина, баларна кхийрина нӀаьна. (НХК 51)",
+      "4. Хи дехахь - меца вац, ца дехахь - марха ду аьлла сутарчу хӀусамнанас. (НХК-51)",
+      "5. Хиларо велийнарг - дацаро велхийна. (НХК-22)",
+      "6. Шина сагӀе хьаьдда молла цхьа а доцуш висна. (НХК-51)"
+    ],
+    "ru": [
+      "Когда отдал быка на мясо, в ответ не получил даже лёгких.",
+      "Желание получить слишком много заставило довольствоваться малым.",
+      "Червяк боялся, что земля закончится.",
+      "«Если просит воды — значит, не голоден; если не просит — значит, постится», — сказала жадная хозяйка.",
+      "Того, кого смешило изобилие, заставило плакать отсутствие.",
+      "Мулла, погнавшийся за двумя подаяниями, остался ни с чем."
+    ],
+    "en": [
+      "1. When he was given an ox for meat, he did not get even the lungs in return.",
+      "2. The desire to get too much made him content with little.",
+      "3. The worm was afraid that the earth would run out.",
+      "4. \"If he asks for water, he is not hungry; if he does not ask, he is fasting,\" said the greedy housewife.",
+      "5. He who laughed at having plenty was made to weep by having nothing.",
+      "6. The mullah who chased two alms was left with nothing."
+    ]
+  },
+  "en_from_ru": true
 }

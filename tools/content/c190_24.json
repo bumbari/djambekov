@@ -1,46 +1,46 @@
 {
- "id": "c190_24",
- "kind": "prose",
- "parent": "c190",
- "summary_only": true,
- "ru_full": true,
- "en_full": true,
- "title": {
-  "ce": "СОБАР",
-  "ru": "Терпение",
-  "en": "Patience"
- },
- "paras": {
-  "ce": [
-   "1. Дин хецна битинарг - лома кхаьчна, лаьллина ваханарг - Ӏинчу кхаьчна. (АДШ-1730)",
-   "2 Кхихкича, тӀех ей а богӀу. (АДШ 1730)",
-   "3. Сатоьхначу салтичух эпсар хилла. (НХК-39)",
-   "4. Сихалла а йохкий, собар эца. (АДШ-1216)",
-   "5. Сихалла - сонтала, собар - кхетам (НХК-39)",
-   "6. Сихалло - са даьккхина, собаро - лам баьккхина. (НХК-39)",
-   "7. Собар - толаман меттимотт. (НХК-38)",
-   "8. Стеган дикалла собарх хиъна, говран дикалла боларх хиъна. (НХК-39)"
-  ],
-  "ru": [
-   "1. Тот, кто пустил коня шагом, добрался до горы; тот, кто погнал во весь опор, попал в ущелье.",
-   "2. Когда закипит, и котел переливается через край.",
-   "3. Терпеливый солдат стал офицером.",
-   "4. Продай поспешность и купи терпение.",
-   "5. Поспешность — глупость, терпение — разум.",
-   "6. Поспешность душу вынула, а терпение гору покорило.",
-   "7. Терпение — основа победы.",
-   "8. Достоинство человека узнают по терпению, достоинство коня — по ходу."
-  ],
-  "en": [
-   "1. He who let his horse go at a walk reached the mountain; he who drove it at full gallop landed in the gorge.",
-   "2. When it boils, even the cauldron overflows.",
-   "3. The patient soldier became an officer.",
-   "4. Sell haste and buy patience.",
-   "5. Haste is foolishness, patience is wisdom.",
-   "6. Haste took out the soul, and patience conquered the mountain.",
-   "7. Patience is the foundation of victory.",
-   "8. A man's worth is known by his patience, a horse's worth by its gait."
-  ]
- },
- "en_from_ru": true
+  "id": "c190_24",
+  "kind": "prose",
+  "parent": "c190",
+  "summary_only": true,
+  "ru_full": true,
+  "en_full": true,
+  "title": {
+    "ce": "СОБАР",
+    "ru": "Терпение",
+    "en": "Patience"
+  },
+  "paras": {
+    "ce": [
+      "1. Дин хецна битинарг - лома кхаьчна, лаьллина ваханарг - Ӏинчу кхаьчна. (АДШ-1730)",
+      "2 Кхихкича, тӀех ей а богӀу. (АДШ 1730)",
+      "3. Сатоьхначу салтичух эпсар хилла. (НХК-39)",
+      "4. Сихалла а йохкий, собар эца. (АДШ-1216)",
+      "5. Сихалла - сонтала, собар - кхетам (НХК-39)",
+      "6. Сихалло - са даьккхина, собаро - лам баьккхина. (НХК-39)",
+      "7. Собар - толаман меттимотт. (НХК-38)",
+      "8. Стеган дикалла собарх хиъна, говран дикалла боларх хиъна. (НХК-39)"
+    ],
+    "ru": [
+      "Тот, кто пустил коня шагом, добрался до горы; тот, кто погнал его во весь опор, попал в ущелье.",
+      "Когда закипит, и котёл переливается через край.",
+      "Терпеливый солдат стал офицером.",
+      "Продай поспешность и купи терпение.",
+      "Поспешность — глупость, терпение — разум.",
+      "Поспешность душу вынула, а терпение гору покорило.",
+      "Терпение — основа победы.",
+      "Достоинство человека узнают по его терпению, достоинство коня — по его работе."
+    ],
+    "en": [
+      "1. He who let his horse go at a walk reached the mountain; he who drove it at full gallop landed in the gorge.",
+      "2. When it boils, even the cauldron overflows.",
+      "3. The patient soldier became an officer.",
+      "4. Sell haste and buy patience.",
+      "5. Haste is foolishness, patience is wisdom.",
+      "6. Haste took out the soul, and patience conquered the mountain.",
+      "7. Patience is the foundation of victory.",
+      "8. A man's worth is known by his patience, a horse's worth by its gait."
+    ]
+  },
+  "en_from_ru": true
 }

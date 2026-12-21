@@ -1,61 +1,61 @@
 {
- "id": "c190_03",
- "kind": "prose",
- "parent": "c190",
- "summary_only": true,
- "ru_full": true,
- "en_full": true,
- "title": {
-  "ce": "ГӀИЛЛАКХ, ОЬЗДАНГАЛЛА",
-  "ru": "Этикет, благородство",
-  "en": "Etiquette and Nobility"
- },
- "paras": {
-  "ce": [
-   "1. Болх бечу кхаьчча, - болх бе, юучу кхаьчча - яа. (НХК-14)",
-   "2. Воккхах волчунна хьо жимах вацахь, жимохчунна воккхах а хир вац хьо. (ХД-12)",
-   "3. Воккхачо аьлларг дайна дац. (АДШ-33)",
-   "4. Воккхачо аьлларг динарг дохко ца ваьлла. (ХД-12)",
-   "5. Воккхачо аьлларг цадинарг бердах вахна. (НХК-36)",
-   "6. ГӀиллакх дезаш волчунна и генахь дац аьлла. (АДШ-1232)",
-   "7. Деца къамел ма де, нана юккъе лелае. (АДШ-39)",
-   "8. Дикачу гӀиллакхо лех эла вина, вочу амало элах лай вина (ХД-20)",
-   "9. Къиг тӀееъча, къиг а гӀотту хьала. (НХК-28)",
-   "10. Оьздачу стага шен цӀахь а, хьошалгӀахь волуш санна юу хӀума. (АДШ-30)",
-   "11. Стеган мах ша хадийнарг бу. (ЧФ-II, 183)",
-   "12. Шена во диначунна дика динарг, шен мостагӀчуьнан чӀир эцнарг ву. (АДШ-1229)",
-   "13. Юххерчуьнга мала а ца олуш хи мелларг а, мала аьлча, и мелларг а - ший а жӀаьла ду. (АДШ-34)"
-  ],
-  "ru": [
-   "1. Пришел к работающим — работай, пришел к едокам — ешь.",
-   "2. Если ты не младший для старшего, то и для младшего старшим не будешь.",
-   "3. Сказанное старшим не пропало.",
-   "4. Исполнивший сказанное старшим не пожалел.",
-   "5. Не исполнивший сказанное старшим сорвался с кручи.",
-   "6. Для того, кто любит этикет, он неподалек.",
-   "7. Не пререкайся с отцом, веди разговор через мать.",
-   "8. Хороший этикет из раба сделал князя, а дурной нрав из князя сделал раба.",
-   "9. И ворона встает, когда приближается другая ворона.",
-   "10. Благородный человек и у себя дома ест так, будто находится в гостях.",
-   "11. Цена человеку — та, которую он сам себе установил.",
-   "12. Сделавший добро причинившему ему зло — все равно что отомстил своему врагу.",
-   "13. И тот, кто выпил воду, не предложив рядом стоящему, и тот, кто выпил ее после предложения — оба собаки."
-  ],
-  "en": [
-   "1. If you come to people working, work; if you come to people eating, eat.",
-   "2. If you are not a younger man to an elder, you will not be an elder to a younger man.",
-   "3. What an elder has said is never lost.",
-   "4. He who carried out what an elder said never regretted it.",
-   "5. He who did not carry out what an elder said fell off the cliff.",
-   "6. For him who loves etiquette, it is never far away.",
-   "7. Do not argue with your father; speak through your mother.",
-   "8. Good manners made a prince out of a slave, and bad character made a slave out of a prince.",
-   "9. Even a crow stands up when another crow approaches.",
-   "10. A noble man eats in his own home as if he were a guest.",
-   "11. A man is worth what he has set his own price at.",
-   "12. To do good to one who has done you harm is as good as taking revenge on your enemy.",
-   "13. The one who drank the water without offering it to the man standing next to him, and the one who drank it only after being offered it, are both dogs."
-  ]
- },
- "en_from_ru": true
+  "id": "c190_03",
+  "kind": "prose",
+  "parent": "c190",
+  "summary_only": true,
+  "ru_full": true,
+  "en_full": true,
+  "title": {
+    "ce": "ГӀИЛЛАКХ, ОЬЗДАНГАЛЛА",
+    "ru": "Этикет, благородство",
+    "en": "Etiquette and Nobility"
+  },
+  "paras": {
+    "ce": [
+      "1. Болх бечу кхаьчча, - болх бе, юучу кхаьчча - яа. (НХК-14)",
+      "2. Воккхах волчунна хьо жимах вацахь, жимохчунна воккхах а хир вац хьо. (ХД-12)",
+      "3. Воккхачо аьлларг дайна дац. (АДШ-33)",
+      "4. Воккхачо аьлларг динарг дохко ца ваьлла. (ХД-12)",
+      "5. Воккхачо аьлларг цадинарг бердах вахна. (НХК-36)",
+      "6. ГӀиллакх дезаш волчунна и генахь дац аьлла. (АДШ-1232)",
+      "7. Деца къамел ма де, нана юккъе лелае. (АДШ-39)",
+      "8. Дикачу гӀиллакхо лех эла вина, вочу амало элах лай вина (ХД-20)",
+      "9. Къиг тӀееъча, къиг а гӀотту хьала. (НХК-28)",
+      "10. Оьздачу стага шен цӀахь а, хьошалгӀахь волуш санна юу хӀума. (АДШ-30)",
+      "11. Стеган мах ша хадийнарг бу. (ЧФ-II, 183)",
+      "12. Шена во диначунна дика динарг, шен мостагӀчуьнан чӀир эцнарг ву. (АДШ-1229)",
+      "13. Юххерчуьнга мала а ца олуш хи мелларг а, мала аьлча, и мелларг а - ший а жӀаьла ду. (АДШ-34)"
+    ],
+    "ru": [
+      "Пришёл к работающим — работай, пришёл к едящим — ешь.",
+      "Если ты не младший для старшего, то и для младшего старшим не станешь.",
+      "Слова старшего не пропали даром.",
+      "Тот, кто исполнил сказанное старшим, не пожалел об этом.",
+      "Тот, кто не исполнил сказанное старшим, сорвался с кручи.",
+      "Тому, кто любит благопристойность, она не кажется чем-то далёким.",
+      "Не спорь с отцом — веди разговор через мать.",
+      "Хорошие манеры из раба сделали князя, а дурной нрав из князя сделал раба.",
+      "Когда приближается одна ворона, другая тоже поднимается.",
+      "Благородный человек и дома ест так, словно находится в гостях.",
+      "Человек сам определяет себе цену.",
+      "Сделавший добро тому, кто причинил ему зло, словно отомстил своему врагу.",
+      "И тот, кто выпил воду, не предложив её стоящему рядом, и тот, кто выпил её после предложения, — оба собаки."
+    ],
+    "en": [
+      "1. If you come to people working, work; if you come to people eating, eat.",
+      "2. If you are not a younger man to an elder, you will not be an elder to a younger man.",
+      "3. What an elder has said is never lost.",
+      "4. He who carried out what an elder said never regretted it.",
+      "5. He who did not carry out what an elder said fell off the cliff.",
+      "6. For him who loves etiquette, it is never far away.",
+      "7. Do not argue with your father; speak through your mother.",
+      "8. Good manners made a prince out of a slave, and bad character made a slave out of a prince.",
+      "9. Even a crow stands up when another crow approaches.",
+      "10. A noble man eats in his own home as if he were a guest.",
+      "11. A man is worth what he has set his own price at.",
+      "12. To do good to one who has done you harm is as good as taking revenge on your enemy.",
+      "13. The one who drank the water without offering it to the man standing next to him, and the one who drank it only after being offered it, are both dogs."
+    ]
+  },
+  "en_from_ru": true
 }

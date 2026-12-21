@@ -1,31 +1,31 @@
 {
- "id": "c190_28",
- "kind": "prose",
- "parent": "c190",
- "summary_only": true,
- "ru_full": true,
- "en_full": true,
- "title": {
-  "ce": "СТОГАЛЛА",
-  "ru": "Мужество, достоинство",
-  "en": "Courage and Dignity"
- },
- "paras": {
-  "ce": [
-   "1. Дагна там тӀех безнарг стогаллах воьхна. (АДШ-1216)",
-   "2. Къелле ма хьажа, стеган стогалле хьажа. (АДШ-1216)",
-   "3. Малар мала ахча лоьхучул - ца мала стогалла лаха. (АДШ-1730)"
-  ],
-  "ru": [
-   "1. Чрезмерно полюбивший усладу сердца лишился человеческого достоинства.",
-   "2. Не смотри на бедность, смотри на человеческое достоинство.",
-   "3. Чем искать деньги на выпивку, ищи достоинство не пить."
-  ],
-  "en": [
-   "1. He who loved the pleasures of the heart too much lost his human dignity.",
-   "2. Do not look at poverty; look at human dignity.",
-   "3. Rather than look for money for drink, look for the dignity not to drink."
-  ]
- },
- "en_from_ru": true
+  "id": "c190_28",
+  "kind": "prose",
+  "parent": "c190",
+  "summary_only": true,
+  "ru_full": true,
+  "en_full": true,
+  "title": {
+    "ce": "СТОГАЛЛА",
+    "ru": "Мужество, достоинство",
+    "en": "Courage and Dignity"
+  },
+  "paras": {
+    "ce": [
+      "1. Дагна там тӀех безнарг стогаллах воьхна. (АДШ-1216)",
+      "2. Къелле ма хьажа, стеган стогалле хьажа. (АДШ-1216)",
+      "3. Малар мала ахча лоьхучул - ца мала стогалла лаха. (АДШ-1730)"
+    ],
+    "ru": [
+      "Тот, кто ставит сердечное удовольствие превыше всего, теряет человеческое достоинство.",
+      "Не смотри на бедность, смотри на человеческое достоинство.",
+      "Чем искать деньги на выпивку, лучше искать в себе достоинство отказаться от питья."
+    ],
+    "en": [
+      "1. He who loved the pleasures of the heart too much lost his human dignity.",
+      "2. Do not look at poverty; look at human dignity.",
+      "3. Rather than look for money for drink, look for the dignity not to drink."
+    ]
+  },
+  "en_from_ru": true
 }

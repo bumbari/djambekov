@@ -1,37 +1,37 @@
 {
- "id": "c190_20",
- "kind": "prose",
- "parent": "c190",
- "summary_only": true,
- "ru_full": true,
- "en_full": true,
- "title": {
-  "ce": "БАРТ",
-  "ru": "Согласие, единство",
-  "en": "Agreement and Unity"
- },
- "paras": {
-  "ce": [
-   "1. Барт болу ши стаг барт боцучу юьртал а тоьла. (АДШ-89)",
-   "2. Барт болчохь - беркат, барт боцчохь - зулам. (НХК-26)",
-   "3. Барт болчу цицигаша барт боцу берзалой эшийна. (НХК-26)",
-   "4. Барт боцучу доьзалехь беркат хир дац. (НХК-26)",
-   "5. Барт ийгӀина доьзал - ка йоцу тӀом. (НХК-26)"
-  ],
-  "ru": [
-   "1. Двое согласных людей лучше села, в котором нет согласия.",
-   "2. Где согласие — там благодать, где нет согласия — там беда.",
-   "3. Дружные кошки одолели недружных волков.",
-   "4. В семье, где нет согласия, не будет благодати.",
-   "5. Семья без согласия — бессильная война."
-  ],
-  "en": [
-   "1. Two people in agreement are better than a village without agreement.",
-   "2. Where there is agreement, there is blessing; where there is none, there is trouble.",
-   "3. Cats in agreement overcame wolves in discord.",
-   "4. In a family where there is no agreement, there will be no blessing.",
-   "5. A family without agreement is a powerless war."
-  ]
- },
- "en_from_ru": true
+  "id": "c190_20",
+  "kind": "prose",
+  "parent": "c190",
+  "summary_only": true,
+  "ru_full": true,
+  "en_full": true,
+  "title": {
+    "ce": "БАРТ",
+    "ru": "Согласие, единство",
+    "en": "Agreement and Unity"
+  },
+  "paras": {
+    "ce": [
+      "1. Барт болу ши стаг барт боцучу юьртал а тоьла. (АДШ-89)",
+      "2. Барт болчохь - беркат, барт боцчохь - зулам. (НХК-26)",
+      "3. Барт болчу цицигаша барт боцу берзалой эшийна. (НХК-26)",
+      "4. Барт боцучу доьзалехь беркат хир дац. (НХК-26)",
+      "5. Барт ийгӀина доьзал - ка йоцу тӀом. (НХК-26)"
+    ],
+    "ru": [
+      "Двое людей, живущих в согласии, лучше целого села, где согласия нет.",
+      "Где согласие — там благодать, где нет согласия — там беда.",
+      "Дружные кошки одолели недружных волков.",
+      "В семье, где нет согласия, не будет благодати.",
+      "Семья, в которой нет согласия, — словно война без оружия."
+    ],
+    "en": [
+      "1. Two people in agreement are better than a village without agreement.",
+      "2. Where there is agreement, there is blessing; where there is none, there is trouble.",
+      "3. Cats in agreement overcame wolves in discord.",
+      "4. In a family where there is no agreement, there will be no blessing.",
+      "5. A family without agreement is a powerless war."
+    ]
+  },
+  "en_from_ru": true
 }
