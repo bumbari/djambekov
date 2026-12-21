@@ -1,25 +1,25 @@
 {
- "id": "c039_15",
- "kind": "prose",
- "parent": "c039",
- "summary_only": true,
- "ru_full": true,
- "en_full": true,
- "title": {
-  "ce": "ЯХЬ ЙОЛУ ЗУДА",
-  "ru": "Женщина, обладавшая чувством чести",
-  "en": "The Woman of Honor"
- },
- "paras": {
-  "ce": [
-   "Гунойн махка тӀехь баьхна бац наьрт-аьрстхой. Гуьна-юрт йиллина, Гундал охьахиъчахьана, луларчу нахаца ца мага боьлла Гундалан тӀаьхьенах берш. Энакхаллой бахана хилла Веданара зуда яло. Зуда ялош богӀучу энакхаллошна кӀел а хевшина, гуноша цаьргара зуда а яьккхина, цӀет а даьккхина. И шайна гуноша дина эхь шайга декха цадаларх дог а диллина болчу энакхаллоша, дукха даьхни а дехкина, гуношца тӀом бан наьрт-аьрстхой балийна, оцу баьхкинчу наьрт-аьрстхоша дукха гуной байина. Оцу хенахь энакхаллошкахь марехь хилла гунойн зуда. Оцу зудчо, шайн гуной бойуш ла а ца делла, и наьрт-аьрстхой шайн кӀошта кхаба а балийна, дӀовш малийна, байина олуш ду."
-  ],
-  "ru": [
-   "На землях тейпа Гуной никогда не жили нарты-эрстхойцы. С тех пор как было основано селение Гуни и там обосновался Гундал, у его потомков (гунойцев) разладились отношения с соседями. Однажды представители тейпа Энакхалой отправились в Ведено, чтобы привезти оттуда невесту. Гунойцы устроили засаду на возвращавшихся с невестой энакхалойцев, отбили у них девушку и взяли у них трофеи. Потеряв надежду самостоятельно отомстить за это бесчестие, нанесенное им гунойцами, энакхалойцы заплатили большое богатство и призвали нартов-эрстхоев, чтобы те пошли войной на Гуной. Эти пришедшие нарты-эрстхойцы истребили множество гунойцев. В то самое время одна гунойская женщина была замужем за энакхалойцем. Не в силах выносить то, как убивают её родной народ (гунойцев), эта женщина заманила нартов-эрстхойцев к себе в округ под предлогом гостеприимства и угощения, напоила их ядом и погубила. Так рассказывают в народе."
-  ],
-  "en": [
-   "The Nart-Erstkhoys never lived on the lands of the Gunoy clan. Since the village of Guni was founded and Gundal settled there, relations between his descendants (the Gunoy people) and their neighbours went wrong. Once representatives of the Enakhaloy clan set off to Vedeno to bring a bride from there. The Gunoy people set an ambush for the Enakhaloy people returning with the bride, took the girl from them and seized their trophies. Having lost hope of avenging by themselves the dishonour done to them by the Gunoy people, the Enakhaloy people paid a great fortune and summoned the Nart-Erstkhoys to go to war against Gunoy. These Nart-Erstkhoys who came destroyed many Gunoy people. At that very time one Gunoy woman was married to an Enakhaloy man. Unable to bear the killing of her own people (the Gunoy), this woman lured the Nart-Erstkhoys to her district on the pretext of hospitality and treating them, gave them poison to drink and destroyed them. That is how the people tell it."
-  ]
- },
- "en_from_ru": true
+  "id": "c039_15",
+  "kind": "prose",
+  "parent": "c039",
+  "summary_only": true,
+  "ru_full": true,
+  "en_full": true,
+  "title": {
+    "ce": "ЯХЬ ЙОЛУ ЗУДА",
+    "ru": "Женщина, обладавшая чувством чести",
+    "en": "The Woman of Honor"
+  },
+  "paras": {
+    "ce": [
+      "Гунойн махка тӀехь баьхна бац наьрт-аьрстхой. Гуьна-юрт йиллина, Гундал охьахиъчахьана, луларчу нахаца ца мага боьлла Гундалан тӀаьхьенах берш. Энакхаллой бахана хилла Веданара зуда яло. Зуда ялош богӀучу энакхаллошна кӀел а хевшина, гуноша цаьргара зуда а яьккхина, цӀет а даьккхина. И шайна гуноша дина эхь шайга декха цадаларх дог а диллина болчу энакхаллоша, дукха даьхни а дехкина, гуношца тӀом бан наьрт-аьрстхой балийна, оцу баьхкинчу наьрт-аьрстхоша дукха гуной байина. Оцу хенахь энакхаллошкахь марехь хилла гунойн зуда. Оцу зудчо, шайн гуной бойуш ла а ца делла, и наьрт-аьрстхой шайн кӀошта кхаба а балийна, дӀовш малийна, байина олуш ду."
+    ],
+    "ru": [
+      "На землях тейпа Гуной никогда не жили нарты-эрстхойцы. С тех пор как было основано селение Гуни и там обосновался Гундал, у его потомков (гунойцев) разладились отношения с соседями. Однажды представители тейпа Энакхалой отправились в Ведено, чтобы привезти оттуда невесту. Гунойцы устроили засаду на возвращавшихся с невестой энакхалойцев, отбили у них девушку и взяли у них трофеи. Не надеясь самостоятельно отомстить гунойцам за нанесённое бесчестье, энакхалойцы заплатили большое вознаграждение и призвали нартов-эрстхоев, чтобы те пошли войной на Гуной. Эти пришедшие нарты-эрстхойцы истребили множество гунойцев. В то самое время одна гунойская женщина была замужем за энакхалойцем. Не в силах выносить то, как убивают её родной народ (гунойцев), эта женщина заманила нартов-эрстхойцев к себе в округ под предлогом гостеприимства и угощения, напоила их ядом и погубила. Так рассказывают в народе."
+    ],
+    "en": [
+      "The Nart-Erstkhoys never lived on the lands of the Gunoy clan. Since the village of Guni was founded and Gundal settled there, relations between his descendants (the Gunoy people) and their neighbours went wrong. Once representatives of the Enakhaloy clan set off to Vedeno to bring a bride from there. The Gunoy people set an ambush for the Enakhaloy people returning with the bride, took the girl from them and seized their trophies. Having lost hope of avenging by themselves the dishonour done to them by the Gunoy people, the Enakhaloy people paid a great fortune and summoned the Nart-Erstkhoys to go to war against Gunoy. These Nart-Erstkhoys who came destroyed many Gunoy people. At that very time one Gunoy woman was married to an Enakhaloy man. Unable to bear the killing of her own people (the Gunoy), this woman lured the Nart-Erstkhoys to her district on the pretext of hospitality and treating them, gave them poison to drink and destroyed them. That is how the people tell it."
+    ]
+  },
+  "en_from_ru": true
 }
