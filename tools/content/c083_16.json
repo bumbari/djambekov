@@ -1,29 +1,29 @@
 {
- "id": "c083_16",
- "kind": "prose",
- "parent": "c083",
- "summary_only": true,
- "ru_full": true,
- "en_full": true,
- "title": {
-  "ce": "ЙОЬХЬӀАЬРЖА ХӀОЬТТИНЧУ ЙОӀАХ ХИЛЛА ТӀУЛГ",
-  "ru": "Девушка, превратившаяся в камень от стыда",
-  "en": "The Girl Turned to Stone from Shame"
- },
- "paras": {
-  "ce": [
-   "Цхьа воккха стаг хилла ламчуьра охьавогӀуш. ХитӀа еаначу йоӀе, говр дӀалацахь шен ламазана корта тоьхна валлалц, аьлла бах цо. Стаг ламазана дӀахӀоьттича, дӀатохаелла говр, карах а иккхина, едда. Говр лар ца яларна йоьхьӀаьржа хӀоьттинчу йоӀа, деле дехна бах, шийла тӀулг хилийтахь шех аьлла. Дала жоп делла боху, оцу йоьӀан дехарна.\n\nЦиггахь охьаоьхуш хи хилла Датас хьоста олуш. Иза кхечахула дӀадирзина боху, хӀетахь дуьйна. Тусойн аьхк хилла боху оцу Датас хьостанах.\n\nИштта хилла бу олуш ду, Нихлахь цхьана кха юккхехь лаьтта тӀулг."
-  ],
-  "ru": [
-   "Один почтенный старик спускался с гор. У источника он встретил девушку, набиравшую воду, и вежливо попросил её придержать его коня, пока он совершит земной поклон и помолится. Когда старик встал на намаз, конь внезапно дернулся, вырвался из рук девушки и убежал.",
-   "Охваченная великим стыдом из-за того, что не смогла исполнить просьбу старца и упустила коня, девушка горячо взмолилась Всевышнему, прося превратить её в холодный камень. И говорят, Бог внял её искренней молитве.",
-   "Там же неподалеку протекал источник, который в народе называли Датас хьоста (источник Дата). С тех самых пор его русло изменилось и повернуло в другую сторону. Ныне этот источник называют Тусойн аьхк (Тусойское ущелье). А тот самый камень, в который превратилась устыдившаяся девушка, по сей день стоит посреди пашни в селении Нихлой."
-  ],
-  "en": [
-   "A venerable old man was coming down from the mountains. At a spring he met a girl drawing water, and politely asked her to hold his horse while he made a prostration and prayed. When the old man stood for namaz, the horse suddenly jerked, tore free of the girl's hands and ran away.",
-   "Overcome with great shame that she had not been able to fulfil the old man's request and had let the horse go, the girl fervently begged the Almighty to turn her into cold stone. And they say God heeded her sincere prayer.",
-   "Not far from there flowed a spring which the people called Datas khosta (Data's spring). Since then its channel has changed and turned in a different direction. Now this spring is called Tusoyn akhk (the Tusoy gorge). And the very stone into which the ashamed girl was turned stands to this day in the middle of a ploughed field in the village of Nikhloy."
-  ]
- },
- "en_from_ru": true
+  "id": "c083_16",
+  "kind": "prose",
+  "parent": "c083",
+  "summary_only": true,
+  "ru_full": true,
+  "en_full": true,
+  "title": {
+    "ce": "ЙОЬХЬӀАЬРЖА ХӀОЬТТИНЧУ ЙОӀАХ ХИЛЛА ТӀУЛГ",
+    "ru": "Девушка, превратившаяся в камень от стыда",
+    "en": "The Girl Turned to Stone from Shame"
+  },
+  "paras": {
+    "ce": [
+      "Цхьа воккха стаг хилла ламчуьра охьавогӀуш. ХитӀа еаначу йоӀе, говр дӀалацахь шен ламазана корта тоьхна валлалц, аьлла бах цо. Стаг ламазана дӀахӀоьттича, дӀатохаелла говр, карах а иккхина, едда. Говр лар ца яларна йоьхьӀаьржа хӀоьттинчу йоӀа, деле дехна бах, шийла тӀулг хилийтахь шех аьлла. Дала жоп делла боху, оцу йоьӀан дехарна.\n\nЦиггахь охьаоьхуш хи хилла Датас хьоста олуш. Иза кхечахула дӀадирзина боху, хӀетахь дуьйна. Тусойн аьхк хилла боху оцу Датас хьостанах.\n\nИштта хилла бу олуш ду, Нихлахь цхьана кха юккхехь лаьтта тӀулг."
+    ],
+    "ru": [
+      "Один почтенный старик спускался с гор. У источника он встретил девушку, набиравшую воду, и вежливо попросил её придержать его коня, пока он совершит земной поклон и помолится. Когда старик встал на намаз, конь внезапно дернулся, вырвался из рук девушки и убежал.",
+      "Охваченная стыдом из-за того, что не смогла удержать коня старца, девушка горячо взмолилась Всевышнему, прося превратить её в холодный камень. И говорят, Бог внял её искренней молитве.",
+      "Там же неподалеку протекал источник, который в народе называли Датас хьоста (источник Дата). С тех самых пор его русло изменилось и повернуло в другую сторону. Ныне этот источник называют Тусойн аьхк (Тусойское ущелье). А тот самый камень, в который превратилась устыдившаяся девушка, по сей день стоит посреди пашни в селении Нихлой."
+    ],
+    "en": [
+      "A venerable old man was coming down from the mountains. At a spring he met a girl drawing water, and politely asked her to hold his horse while he made a prostration and prayed. When the old man stood for namaz, the horse suddenly jerked, tore free of the girl's hands and ran away.",
+      "Overcome with great shame that she had not been able to fulfil the old man's request and had let the horse go, the girl fervently begged the Almighty to turn her into cold stone. And they say God heeded her sincere prayer.",
+      "Not far from there flowed a spring which the people called Datas khosta (Data's spring). Since then its channel has changed and turned in a different direction. Now this spring is called Tusoyn akhk (the Tusoy gorge). And the very stone into which the ashamed girl was turned stands to this day in the middle of a ploughed field in the village of Nikhloy."
+    ]
+  },
+  "en_from_ru": true
 }

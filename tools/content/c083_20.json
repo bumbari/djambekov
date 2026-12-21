@@ -1,31 +1,31 @@
 {
- "id": "c083_20",
- "kind": "prose",
- "parent": "c083",
- "summary_only": true,
- "ru_full": true,
- "en_full": true,
- "title": {
-  "ce": "ШАЙТӀАНАН РИЦКЪА А, ХӀУСАМ А",
-  "ru": "Пропитание и жилище шайтана",
-  "en": "The Shaytan's Food and Dwelling"
- },
- "paras": {
-  "ce": [
-   "Далла тӀе дахана хилла боху, цхьа шайтӀа. Цо аьлла боху, деле:-\n\nМассо а адамана, акхарошна яа хӀума а, чохь Ӏан хӀусам а елла ахь, шена я цӀа, я яа хӀума а ма ца елла ахь.\n\nТӀаккха дала аьлла боху:-\n\nНаха бисмилла а даккхаза зайл дӀабоьллина хӀусам а хьан ю хьуна, наха бисмилла а ца доккхуш, еана яа хӀума а хьан ю хьуна."
-  ],
-  "ru": [
-   "Говорят, явился шайтан к Богу и стал жаловаться:",
-   "— Всем людям и диким зверям Ты даровал пропитание и крышу над головой, и только мне не выделил ни дома, ни еды!",
-   "Тогда Всевышний ответил ему:",
-   "— Твоим домом будет любое жилище, которое люди запирают, позабыв произнести «Бисмиллах», а твоей едой будет любое угощение, к которому люди прикасаются без \"Бисмиллах»."
-  ],
-  "en": [
-   "They say Shaytan came to God and began to complain:",
-   "\"To all people and wild beasts You have granted food and a roof over their heads, and only to me You have allotted neither a house nor food!\"",
-   "Then the Almighty answered him:",
-   "\"Your house will be any dwelling that people lock having forgotten to say 'Bismillah,' and your food will be any meal that people touch without 'Bismillah.'\""
-  ]
- },
- "en_from_ru": true
+  "id": "c083_20",
+  "kind": "prose",
+  "parent": "c083",
+  "summary_only": true,
+  "ru_full": true,
+  "en_full": true,
+  "title": {
+    "ce": "ШАЙТӀАНАН РИЦКЪА А, ХӀУСАМ А",
+    "ru": "Пропитание и жилище шайтана",
+    "en": "The Shaytan's Food and Dwelling"
+  },
+  "paras": {
+    "ce": [
+      "Далла тӀе дахана хилла боху, цхьа шайтӀа. Цо аьлла боху, деле:-\n\nМассо а адамана, акхарошна яа хӀума а, чохь Ӏан хӀусам а елла ахь, шена я цӀа, я яа хӀума а ма ца елла ахь.\n\nТӀаккха дала аьлла боху:-\n\nНаха бисмилла а даккхаза зайл дӀабоьллина хӀусам а хьан ю хьуна, наха бисмилла а ца доккхуш, еана яа хӀума а хьан ю хьуна."
+    ],
+    "ru": [
+      "Говорят, явился шайтан к Богу и стал жаловаться:",
+      "— Всем людям и диким зверям Ты даровал пропитание и крышу над головой, и только мне не выделил ни дома, ни еды!",
+      "Тогда Всевышний ответил ему:",
+      "— Твоим домом будет любое жилище, которое люди запирают, позабыв произнести «Бисмиллах», а твоей едой будет любое угощение, к которому люди прикасаются без «Бисмиллах»."
+    ],
+    "en": [
+      "They say Shaytan came to God and began to complain:",
+      "\"To all people and wild beasts You have granted food and a roof over their heads, and only to me You have allotted neither a house nor food!\"",
+      "Then the Almighty answered him:",
+      "\"Your house will be any dwelling that people lock having forgotten to say 'Bismillah,' and your food will be any meal that people touch without 'Bismillah.'\""
+    ]
+  },
+  "en_from_ru": true
 }

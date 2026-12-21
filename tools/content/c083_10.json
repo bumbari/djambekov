@@ -1,31 +1,31 @@
 {
- "id": "c083_10",
- "kind": "prose",
- "parent": "c083",
- "summary_only": true,
- "ru_full": true,
- "en_full": true,
- "title": {
-  "ce": "ОТТЙОКХ",
-  "ru": "Кукушка",
-  "en": "The Cuckoo"
- },
- "paras": {
-  "ce": [
-   "Цхьа йоӀ хилла, нана а елла, гӀийла дуьне дууш. Дас зуда ялийча, кхин а телхина цуьнан гӀуллакх, десте вон хиларна. Даима говр яжо йохуьйтуш хилла иза дестечо.\n\nЦхьана дийнахь цӀечу уьйригах шена пасаташ а еш, ойлане а яьалла, иза Ӏаш йолуш кхуьнан говр бӀаьрг хьалхара тӀапъаьлла, яйна. Шега леха ма-ллу лехна цо говр, иза шена карране а кара ца йича, тегна яьлла цхьа пазат кога а йоьхна, лаьтташ хилла иза, кхин дан амал доцуш, елха а йоьлхуш: дестечо ша хьийзор юйла хууш, цӀа яха ца йоьхьаш.-\n\nВезин дела, воккхун дела, олхазар хилийтахьара ахьа сох, - аьлла, дехна цо деле.\n\nХила а хилла, боху, цунах олхазар: цхьа ког цӀен болуш, массо а хенахь синтем байна: \"говр яц\", \"говр яц\" бохуш, хьуьнан хотеш а екош, шен цӀа доцуш, цуьнга гуттар са а туьйсуш, лелаш долу. Цунах халкъо оттйокх аьлла, цӀе тиллина боху."
-  ],
-  "ru": [
-   "Жила-были одна девушка. Мать её умерла, и жилось ей на этом свете очень сиротливо и горько. А когда отец взял в дом новую жену, дела её стали совсем плохи, ибо мачеха оказалась злой женщиной. Она постоянно заставляла падчерицу пасти коней.",
-   "В один из дней, когда девушка сидела в глубоком раздумье и шила себе носки из красного клубка ниток, её конь пропал. Она искала коня повсюду, сколько хватало сил, но так и не смогла найти. Так и осталась она стоять с одним носком на ноге, горько плача от безысходности: она знала, что мачеха жестоко накажет её, и не смела возвращаться домой.",
-   "— Великий Господь, Всевышний Боже, если бы Ты превратил меня в птицу! — взмолилась она.",
-   "И говорят, Всевышний внял её молитве и превратил её в птицу. Одна ножка у этой птицы красная (в цвет того клубка), и она вечно пребывает в тревоге, летая по лесной чаще и оглашая её жалобным криком: «говр яц», «говр яц» («коня нет», «коня нет»). Нет у нее своего гнезда, и она вечно тоскует по родному дому. В народе эту птицу назвали оттйокх (кукушка)."
-  ],
-  "en": [
-   "Once there was a girl. Her mother had died, and life in this world was very lonely and bitter for her. And when her father brought a new wife into the house, things became quite bad for her, for the stepmother turned out to be a wicked woman. She constantly made her stepdaughter tend the horses.",
-   "One day, when the girl was sitting deep in thought and knitting herself socks from a red ball of yarn, her horse was lost. She searched for the horse everywhere as far as her strength allowed, but could not find it. So she stayed standing with one sock on her foot, weeping bitterly in despair: she knew that her stepmother would punish her cruelly, and she did not dare return home.",
-   "\"Great Lord, Almighty God, if only You would turn me into a bird!\" she begged.",
-   "And they say the Almighty heard her prayer and turned her into a bird. One leg of this bird is red (the colour of that ball of yarn), and she is forever in distress, flying through the forest thicket and filling it with her plaintive cry: \"govr yats,\" \"govr yats\" (\"no horse,\" \"no horse\"). She has no nest of her own, and she forever longs for her native home. The people named this bird ottyokh (the cuckoo)."
-  ]
- },
- "en_from_ru": true
+  "id": "c083_10",
+  "kind": "prose",
+  "parent": "c083",
+  "summary_only": true,
+  "ru_full": true,
+  "en_full": true,
+  "title": {
+    "ce": "ОТТЙОКХ",
+    "ru": "Кукушка",
+    "en": "The Cuckoo"
+  },
+  "paras": {
+    "ce": [
+      "Цхьа йоӀ хилла, нана а елла, гӀийла дуьне дууш. Дас зуда ялийча, кхин а телхина цуьнан гӀуллакх, десте вон хиларна. Даима говр яжо йохуьйтуш хилла иза дестечо.\n\nЦхьана дийнахь цӀечу уьйригах шена пасаташ а еш, ойлане а яьалла, иза Ӏаш йолуш кхуьнан говр бӀаьрг хьалхара тӀапъаьлла, яйна. Шега леха ма-ллу лехна цо говр, иза шена карране а кара ца йича, тегна яьлла цхьа пазат кога а йоьхна, лаьтташ хилла иза, кхин дан амал доцуш, елха а йоьлхуш: дестечо ша хьийзор юйла хууш, цӀа яха ца йоьхьаш.-\n\nВезин дела, воккхун дела, олхазар хилийтахьара ахьа сох, - аьлла, дехна цо деле.\n\nХила а хилла, боху, цунах олхазар: цхьа ког цӀен болуш, массо а хенахь синтем байна: \"говр яц\", \"говр яц\" бохуш, хьуьнан хотеш а екош, шен цӀа доцуш, цуьнга гуттар са а туьйсуш, лелаш долу. Цунах халкъо оттйокх аьлла, цӀе тиллина боху."
+    ],
+    "ru": [
+      "Жила-были одна девушка. Мать её умерла, и жилось ей на этом свете очень сиротливо и горько. А когда отец взял в дом новую жену, дела её стали совсем плохи, ибо мачеха оказалась злой женщиной. Она постоянно отправляла падчерицу пасти коня.",
+      "В один из дней, когда девушка сидела в глубоком раздумье и шила себе носки из красного клубка ниток, её конь пропал. Она искала коня повсюду, сколько хватало сил, но так и не смогла найти. Так и осталась она стоять с одним носком на ноге, горько плача от безысходности: она знала, что мачеха жестоко накажет её, и не смела возвращаться домой.",
+      "— Великий Господь, Всевышний Боже, если бы Ты превратил меня в птицу! — взмолилась она.",
+      "И говорят, Всевышний внял её молитве и превратил её в птицу. Одна ножка у этой птицы красная (в цвет того клубка), и она вечно пребывает в тревоге, летая по лесной чаще и оглашая её жалобным криком: «говр яц», «говр яц» («коня нет», «коня нет»). Нет у нее своего гнезда, и она вечно тоскует по родному дому. В народе эту птицу назвали оттйокх (кукушка)."
+    ],
+    "en": [
+      "Once there was a girl. Her mother had died, and life in this world was very lonely and bitter for her. And when her father brought a new wife into the house, things became quite bad for her, for the stepmother turned out to be a wicked woman. She constantly made her stepdaughter tend the horses.",
+      "One day, when the girl was sitting deep in thought and knitting herself socks from a red ball of yarn, her horse was lost. She searched for the horse everywhere as far as her strength allowed, but could not find it. So she stayed standing with one sock on her foot, weeping bitterly in despair: she knew that her stepmother would punish her cruelly, and she did not dare return home.",
+      "\"Great Lord, Almighty God, if only You would turn me into a bird!\" she begged.",
+      "And they say the Almighty heard her prayer and turned her into a bird. One leg of this bird is red (the colour of that ball of yarn), and she is forever in distress, flying through the forest thicket and filling it with her plaintive cry: \"govr yats,\" \"govr yats\" (\"no horse,\" \"no horse\"). She has no nest of her own, and she forever longs for her native home. The people named this bird ottyokh (the cuckoo)."
+    ]
+  },
+  "en_from_ru": true
 }

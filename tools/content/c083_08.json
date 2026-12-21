@@ -1,31 +1,31 @@
 {
- "id": "c083_08",
- "kind": "prose",
- "parent": "c083",
- "summary_only": true,
- "ru_full": true,
- "en_full": true,
- "title": {
-  "ce": "ДИНБЕРГ",
-  "ru": "Подорожник (Динберг)",
-  "en": "Plantain (Dinberg)"
- },
- "paras": {
-  "ce": [
-   "Хьалха, хьалха заманчохь цхьа хаза йоӀ кхиъна къеначу дадин. УллохӀотта йиша йоцуш, дола дан ваша а воцуш хилла и йоӀ. И езаелла цу юьртарчу цхьана оьздачу кӀантана. Церан безам де-дийне мел дели алсамболуш хилла. Шайн йоӀах, цуьнан безамах, цунна улло хӀотта карийначу оьздачу кӀантах йоккхаеш хилла баба, воккхавеш хилла дада. Амма... Амма ирсана тӀаьххье схьагулъелира бохаман тевне мархаш.\n\nИ йоӀ юьйцу хезна имама нах бахкийтина йоӀ еха. Дог эшна дадин: \"Хьаьнга орца доьхур ду?.. ЙоӀана везаш верг а цӀахь вац, иза имама гӀазот даккха хьажийна. ХӀун дийр ду?\" - гӀайгӀане воьжна иза.\n\nАмма дика адамаш дукха ду дуьненчохь. КӀанте дӀакхиадо хьомечуьнгара кост. Орцах кхуьу кӀант, шовданехь вовшахкхетий, барт бо чу шиммо. Оцу сохьта и хабар дӀахезна, имаман орца догӀу шовдане богӀучу новкъахула.\n\nЙоӀӀий, кӀанттий кхуьу кӀелхьарадала, говра а хуий дода и шиъ. Кху шинна динан бергийн лар йойуш дин бергаш евлла, бах. Цигара схьадаьлла олу цу бецах динберг алар."
-  ],
-  "ru": [
-   "В стародавние времена у одного одинокого старика выросла красавица-дочь. Не было у нее сестры, чтобы поддержать, и не было брата, чтобы защитить. Эту девушку полюбил один благородный юноша из того же села. Любовь их крепла с каждым днем. Старик со старухой радовались за свою дочь, видя её любовь и честного парня, ставшего ей опорой. Но... вслед за счастьем сгустились грозовые тучи беды.",
-   "Услышав о красоте девушки, имам прислал своих людей, чтобы забрать её. Старик пал духом: «У кого просить помощи?.. Любимый парень дочки тоже не дома, имам отправил его на священную войну. Что делать?» — и он погрузился в глубокую скорбь.",
-   "Однако на свете много добрых людей. До любимого юноши дошла весть от его суженой. Юноша поспешил на выручку, они тайно встретились у родника и сговорились бежать. Едва они приняли решение, как на тропе, ведущей к роднику, показалась погоня, высланная имамом.",
-   "Чтобы спастись, юноша и девушка вскочили на коня и помчались прочь. А в следах от конских копыт выросла трава, которая спрятала их. Эту траву в народе с тех пор называют «динберг» (буквально: конское копыто / подорожник)."
-  ],
-  "en": [
-   "In ancient times a lonely old man had a beautiful daughter. She had no sister to support her and no brother to protect her. A noble young man from the same village fell in love with this girl. Their love grew stronger every day. The old man and his wife rejoiced for their daughter, seeing her love and the honest young man who had become her support. But... after happiness, the storm clouds of misfortune gathered.",
-   "Hearing of the girl's beauty, the imam sent his men to take her. The old man lost heart: \"Whom can I ask for help?.. My daughter's beloved is not at home either, the imam has sent him to holy war. What is to be done?\" and he sank into deep grief.",
-   "But there are many kind people in the world. The beloved young man received word from his betrothed. The young man hurried to the rescue, they met secretly at the spring and agreed to flee. No sooner had they decided than a pursuit sent by the imam appeared on the path leading to the spring.",
-   "To save themselves, the young man and the girl leapt onto a horse and raced away. And in the prints of the horse's hooves grass grew up, which hid them. Since then the people have called this grass \"dinberg\" (literally: horse's hoof / plantain)."
-  ]
- },
- "en_from_ru": true
+  "id": "c083_08",
+  "kind": "prose",
+  "parent": "c083",
+  "summary_only": true,
+  "ru_full": true,
+  "en_full": true,
+  "title": {
+    "ce": "ДИНБЕРГ",
+    "ru": "Подорожник (Динберг)",
+    "en": "Plantain (Dinberg)"
+  },
+  "paras": {
+    "ce": [
+      "Хьалха, хьалха заманчохь цхьа хаза йоӀ кхиъна къеначу дадин. УллохӀотта йиша йоцуш, дола дан ваша а воцуш хилла и йоӀ. И езаелла цу юьртарчу цхьана оьздачу кӀантана. Церан безам де-дийне мел дели алсамболуш хилла. Шайн йоӀах, цуьнан безамах, цунна улло хӀотта карийначу оьздачу кӀантах йоккхаеш хилла баба, воккхавеш хилла дада. Амма... Амма ирсана тӀаьххье схьагулъелира бохаман тевне мархаш.\n\nИ йоӀ юьйцу хезна имама нах бахкийтина йоӀ еха. Дог эшна дадин: \"Хьаьнга орца доьхур ду?.. ЙоӀана везаш верг а цӀахь вац, иза имама гӀазот даккха хьажийна. ХӀун дийр ду?\" - гӀайгӀане воьжна иза.\n\nАмма дика адамаш дукха ду дуьненчохь. КӀанте дӀакхиадо хьомечуьнгара кост. Орцах кхуьу кӀант, шовданехь вовшахкхетий, барт бо чу шиммо. Оцу сохьта и хабар дӀахезна, имаман орца догӀу шовдане богӀучу новкъахула.\n\nЙоӀӀий, кӀанттий кхуьу кӀелхьарадала, говра а хуий дода и шиъ. Кху шинна динан бергийн лар йойуш дин бергаш евлла, бах. Цигара схьадаьлла олу цу бецах динберг алар."
+    ],
+    "ru": [
+      "В стародавние времена у одного одинокого старика выросла красавица-дочь. Не было у нее сестры, чтобы поддержать, и не было брата, чтобы защитить. Эту девушку полюбил один благородный юноша из того же села. Любовь их крепла с каждым днем. Старик со старухой радовались за свою дочь, видя её любовь и честного парня, ставшего ей опорой. Но... вслед за счастьем сгустились грозовые тучи беды.",
+      "Услышав о красоте девушки, имам прислал своих людей, чтобы забрать её. Старик пал духом: «У кого просить помощи?.. Любимый парень дочки тоже не дома, имам отправил его на священную войну. Что делать?» — и он погрузился в глубокую скорбь.",
+      "Однако на свете много добрых людей. До любимого юноши дошла весть от его суженой. Юноша поспешил на выручку, они тайно встретились у родника и сговорились бежать. Едва они приняли решение, как на тропе, ведущей к роднику, показалась погоня, высланная имамом.",
+      "Чтобы спастись, юноша и девушка вскочили на коня и помчались прочь. А на месте следов от конских копыт выросла трава, скрывшая их. Эту траву в народе с тех пор называют «динберг» (буквально: конское копыто / подорожник)."
+    ],
+    "en": [
+      "In ancient times a lonely old man had a beautiful daughter. She had no sister to support her and no brother to protect her. A noble young man from the same village fell in love with this girl. Their love grew stronger every day. The old man and his wife rejoiced for their daughter, seeing her love and the honest young man who had become her support. But... after happiness, the storm clouds of misfortune gathered.",
+      "Hearing of the girl's beauty, the imam sent his men to take her. The old man lost heart: \"Whom can I ask for help?.. My daughter's beloved is not at home either, the imam has sent him to holy war. What is to be done?\" and he sank into deep grief.",
+      "But there are many kind people in the world. The beloved young man received word from his betrothed. The young man hurried to the rescue, they met secretly at the spring and agreed to flee. No sooner had they decided than a pursuit sent by the imam appeared on the path leading to the spring.",
+      "To save themselves, the young man and the girl leapt onto a horse and raced away. And in the prints of the horse's hooves grass grew up, which hid them. Since then the people have called this grass \"dinberg\" (literally: horse's hoof / plantain)."
+    ]
+  },
+  "en_from_ru": true
 }

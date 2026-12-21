@@ -1,35 +1,35 @@
 {
- "id": "c083_11",
- "kind": "prose",
- "parent": "c083",
- "summary_only": true,
- "ru_full": true,
- "en_full": true,
- "title": {
-  "ce": "БЕЗАМАН ЗЕЗАГ",
-  "ru": "Мак",
-  "en": "The Poppy"
- },
- "paras": {
-  "ce": [
-   "Цхьана юьртахь дехаш-Ӏаш хилла цхьа йоӀӀий, кӀанттий. ЧӀогӀа вовшийн дезаш хилла и шиъ. Цу юьртахь Ӏаш хилла цхьа гӀам-зуда. Хийла нехан барт бохийна хилла оцу зудчо, хийла вовшен дезаш долу йоӀӀий, кӀанттий, бертахь долу зудий-майрий вовшахдаьккхина хилла цо, эладитанаш а лелош.\n\nИштта, цхьана дийнахь шовдана йистехь лаьтташ хилла хӀара йоӀӀий, кӀанттий. И зуда йогӀуш гича, шаьшшиъ ца довзийта, дедда и шиъ. И зуда тӀаьхьаяьлла хилла боху, цу шинна.\n\nДала а, дола а меттиг юьтуш ца хилла цо цу шинна. Эххар а, кхин дан хӀума а ца хилла, кешнийн керта иккхина хӀара шиъ. Шаьшшиъ цуьнан кара гӀур дуй а хиъна, кӀанта и йоӀ къевллина марайоьллина. И гӀам-зуда шайна тӀаьхьакхиар лан ца лой, хала а хетий, кӀанттий, йоӀӀий вовшаххьаьрчиччохь, дог а иккхина, делла.\n\nИ шиъ вовшийн марахь гича, ла а ца делла, делла гӀам а.\n\nЙоӀӀий, кӀанттий цхьана каш чу дӀадоьллина наха. Юха бӀаьстенан юьххьехь каш тӀе боккачу безамах дуьзна исбаьхьа, цӀен лепаш зезаг даьлла. Цуьнан цӀе петӀамат тиллина боху. Иштта кхолладелла олу халкъалахь петӀамат зезаг.\n\nТкьа и гӀам-зуда дӀайоьллинчохь баӀ баьлла олу."
-  ],
-  "ru": [
-   "В одном селении жили юноша и девушка. Они бесконечно любили друг друга. В том же селе жила злая ведьма. Она разрушила немало чужих союзов, рассорила много любящих пар и дружных семей, повсюду разнося грязные сплетни и наводя напраслину.",
-   "И вот в один из дней влюбленные стояли у родника. Увидев приближающуюся ведьму и не желая, чтобы она их заметила, они бросились бежать. Но карга пустилась за ними в погоню.",
-   "Она преследовала их по пятам, не оставляя им ни единого шанса на спасение. Наконец, не зная, куда деваться, влюбленные вбежали за ограду кладбища. Поняв, что они оказались в тупике и ведьма вот-вот схватит их, юноша крепко обнял девушку. Не в силах вынести позора и ужаса от того, что злая колдунья настигает их, сердца молодых людей не выдержали, и они умерли прямо в объятиях друг друга.",
-   "Увидев их бездыханными, но всё еще крепко обнимающимися, ведьма разозлилась так, что её собственное сердце лопнуло от злобы, и она тоже испустила дух.",
-   "Люди похоронили юношу и девушку в одной могиле. А в начале весны на их могиле вырос прекрасный, сияющий алым цветом цветок, рожденный их великой любовью. В народе этот цветок назвали петӀамат (мак). Вот так, говорят, на свете появился мак.",
-   "А на месте, где зарыли злую ведьму, вырос колючий чертополох."
-  ],
-  "en": [
-   "In a certain village lived a young man and a girl. They loved each other endlessly. In the same village lived an evil witch. She had destroyed many another's unions, set many loving couples and harmonious families at odds, spreading dirty gossip and slander everywhere.",
-   "And one day the lovers were standing by a spring. Seeing the witch approaching and not wanting her to notice them, they ran off. But the hag set off in pursuit.",
-   "She chased them at their heels, leaving them not a single chance of escape. At last, not knowing where to go, the lovers ran in behind the cemetery fence. Realising that they had come to a dead end and that the witch was about to seize them, the young man embraced the girl tightly. Unable to bear the shame and the horror of the evil sorceress overtaking them, the young people's hearts gave out, and they died right there in each other's arms.",
-   "Seeing them lifeless but still clasped tightly together, the witch grew so angry that her own heart burst with spite, and she too gave up the ghost.",
-   "The people buried the young man and the girl in one grave. And in early spring a beautiful flower, glowing scarlet, born of their great love, grew on their grave. The people named this flower petamat (the poppy). That is how, they say, the poppy came into the world.",
-   "And in the place where the evil witch was buried a prickly thistle grew."
-  ]
- },
- "en_from_ru": true
+  "id": "c083_11",
+  "kind": "prose",
+  "parent": "c083",
+  "summary_only": true,
+  "ru_full": true,
+  "en_full": true,
+  "title": {
+    "ce": "БЕЗАМАН ЗЕЗАГ",
+    "ru": "Мак",
+    "en": "The Poppy"
+  },
+  "paras": {
+    "ce": [
+      "Цхьана юьртахь дехаш-Ӏаш хилла цхьа йоӀӀий, кӀанттий. ЧӀогӀа вовшийн дезаш хилла и шиъ. Цу юьртахь Ӏаш хилла цхьа гӀам-зуда. Хийла нехан барт бохийна хилла оцу зудчо, хийла вовшен дезаш долу йоӀӀий, кӀанттий, бертахь долу зудий-майрий вовшахдаьккхина хилла цо, эладитанаш а лелош.\n\nИштта, цхьана дийнахь шовдана йистехь лаьтташ хилла хӀара йоӀӀий, кӀанттий. И зуда йогӀуш гича, шаьшшиъ ца довзийта, дедда и шиъ. И зуда тӀаьхьаяьлла хилла боху, цу шинна.\n\nДала а, дола а меттиг юьтуш ца хилла цо цу шинна. Эххар а, кхин дан хӀума а ца хилла, кешнийн керта иккхина хӀара шиъ. Шаьшшиъ цуьнан кара гӀур дуй а хиъна, кӀанта и йоӀ къевллина марайоьллина. И гӀам-зуда шайна тӀаьхьакхиар лан ца лой, хала а хетий, кӀанттий, йоӀӀий вовшаххьаьрчиччохь, дог а иккхина, делла.\n\nИ шиъ вовшийн марахь гича, ла а ца делла, делла гӀам а.\n\nЙоӀӀий, кӀанттий цхьана каш чу дӀадоьллина наха. Юха бӀаьстенан юьххьехь каш тӀе боккачу безамах дуьзна исбаьхьа, цӀен лепаш зезаг даьлла. Цуьнан цӀе петӀамат тиллина боху. Иштта кхолладелла олу халкъалахь петӀамат зезаг.\n\nТкьа и гӀам-зуда дӀайоьллинчохь баӀ баьлла олу."
+    ],
+    "ru": [
+      "В одном селении жили юноша и девушка. Они бесконечно любили друг друга. В том же селе жила злая ведьма. Она разрушила немало чужих союзов, рассорила много любящих пар и дружных семей, повсюду разнося грязные сплетни и наводя напраслину.",
+      "И вот в один из дней влюбленные стояли у родника. Увидев приближающуюся ведьму и не желая, чтобы она их заметила, они бросились бежать. Но карга пустилась за ними в погоню.",
+      "Она преследовала их по пятам, не оставляя им ни единого шанса на спасение. Наконец, не зная, куда деваться, влюбленные вбежали на кладбище. Поняв, что они оказались в тупике и ведьма вот-вот схватит их, юноша крепко обнял девушку. Не в силах вынести позора и ужаса от того, что злая колдунья настигает их, сердца молодых людей не выдержали, и они умерли прямо в объятиях друг друга.",
+      "Увидев их бездыханными, но всё еще крепко обнимающимися, ведьма разозлилась так, что её собственное сердце лопнуло от злобы, и она тоже испустила дух.",
+      "Люди похоронили юношу и девушку в одной могиле. А в начале весны на их могиле вырос прекрасный, сияющий алым цветом цветок, рожденный их великой любовью. В народе этот цветок назвали петӀамат (мак). Вот так, говорят, на свете появился мак.",
+      "А на месте, где зарыли злую ведьму, вырос колючий чертополох."
+    ],
+    "en": [
+      "In a certain village lived a young man and a girl. They loved each other endlessly. In the same village lived an evil witch. She had destroyed many another's unions, set many loving couples and harmonious families at odds, spreading dirty gossip and slander everywhere.",
+      "And one day the lovers were standing by a spring. Seeing the witch approaching and not wanting her to notice them, they ran off. But the hag set off in pursuit.",
+      "She chased them at their heels, leaving them not a single chance of escape. At last, not knowing where to go, the lovers ran in behind the cemetery fence. Realising that they had come to a dead end and that the witch was about to seize them, the young man embraced the girl tightly. Unable to bear the shame and the horror of the evil sorceress overtaking them, the young people's hearts gave out, and they died right there in each other's arms.",
+      "Seeing them lifeless but still clasped tightly together, the witch grew so angry that her own heart burst with spite, and she too gave up the ghost.",
+      "The people buried the young man and the girl in one grave. And in early spring a beautiful flower, glowing scarlet, born of their great love, grew on their grave. The people named this flower petamat (the poppy). That is how, they say, the poppy came into the world.",
+      "And in the place where the evil witch was buried a prickly thistle grew."
+    ]
+  },
+  "en_from_ru": true
 }

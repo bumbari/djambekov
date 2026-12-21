@@ -1,39 +1,39 @@
 {
- "id": "c083_23",
- "kind": "prose",
- "parent": "c083",
- "summary_only": true,
- "ru_full": true,
- "en_full": true,
- "title": {
-  "ce": "ЛАЙКЪЕДАРАН БУЬЙСА",
-  "ru": "Ночь Лайлат аль-Кадр",
-  "en": "The Night of Laylat al-Qadr"
- },
- "paras": {
-  "ce": [
-   "Цхьана нехан цхьаъ бен йоцуш йоӀ хилла бах. ЧӀогӀа хаза хилла бах иза, оцу юьртахь а шел хазаниг йоцуш. Боьдуш мархан бутт хилла.\n\nЦхьаьна буьйсанна, бутт юккъе бахханчу хенахь, хьеший баьхкина кхаьрга. ТӀаккха яа хӀума ян хьаьвзинчу хӀусамнанна хи чекхдаьлла карийна. Цо аьлла шен йоӀе:-\n\nСиха шовдан тӀе а гӀой, хи дахьаш йола, - аьлла.\n\nЙоӀ хитӀа яхана. Ткъа шен хьешашна юург ян хи доцуш, са бӀарзделла лелачу нанас аьлла бах:-\n\nШа тӀулг хила-кх хьох, дукха схьайогӀий, - аьлла.\n\nТкъа и буьйса лайкъедаран буьйса хилла бах.\n\nШен хи схьайоцуш йоллучу йоӀах ша-тӀулг хилла бах.\n\nХӀинца а бу бах шовдан йистехь оцу хазчу йоӀах хилла тӀулг."
-  ],
-  "ru": [
-   "Рассказывают, что у одних родителей была единственная дочь. Она была писаной красавицей, и во всем селе не было девушки краше неё. Шел священный месяц Рамадан.",
-   "В одну из ночей, когда луна была в самом зените, в дом неожиданно пожаловали почетные гости. Мать бросилась готовить угощение, но обнаружила, что в доме закончилась питьевая вода. Она обратилась к дочери:",
-   "— Быстрее беги к источнику и принеси воды для гостей.",
-   "Девушка ушла к роднику. Время шло, а воды всё не было. Мать, не зная, чем занять гостей без чая и еды, разнервничалась и в сердцах воскликнула:",
-   "— Да чтоб ты в камень превратилась, сколько можно тебя ждать!",
-   "А та ночь, рассказывают, была священной Ночью Предопределения (Лайлат аль-Кадр), когда любые слова и проклятия сбываются мгновенно.",
-   "И девушка, стоявшая у ручья с кувшином воды, в тот же миг превратилась в холодную каменную глыбу.",
-   "Говорят, этот камень по сей день стоит у того родника."
-  ],
-  "en": [
-   "They say that a couple had an only daughter. She was a famous beauty, and in the whole village there was no girl lovelier than she. It was the holy month of Ramadan.",
-   "One night, when the moon was at its zenith, honoured guests unexpectedly came to the house. The mother rushed to prepare a meal, but found that there was no drinking water left in the house. She turned to her daughter:",
-   "\"Run quickly to the spring and bring water for the guests.\"",
-   "The girl went off to the spring. Time passed, but there was still no water. The mother, not knowing how to entertain the guests without tea and food, grew agitated and exclaimed in anger:",
-   "\"May you turn to stone, how long can we wait for you!\"",
-   "And that night, they say, was the holy Night of Power (Laylat al-Qadr), when any words and curses come true instantly.",
-   "And the girl, standing by the stream with a jug of water, was at that same instant turned into a cold block of stone.",
-   "They say this stone stands by that spring to this day."
-  ]
- },
- "en_from_ru": true
+  "id": "c083_23",
+  "kind": "prose",
+  "parent": "c083",
+  "summary_only": true,
+  "ru_full": true,
+  "en_full": true,
+  "title": {
+    "ce": "ЛАЙКЪЕДАРАН БУЬЙСА",
+    "ru": "Ночь Лайлат аль-Кадр",
+    "en": "The Night of Laylat al-Qadr"
+  },
+  "paras": {
+    "ce": [
+      "Цхьана нехан цхьаъ бен йоцуш йоӀ хилла бах. ЧӀогӀа хаза хилла бах иза, оцу юьртахь а шел хазаниг йоцуш. Боьдуш мархан бутт хилла.\n\nЦхьаьна буьйсанна, бутт юккъе бахханчу хенахь, хьеший баьхкина кхаьрга. ТӀаккха яа хӀума ян хьаьвзинчу хӀусамнанна хи чекхдаьлла карийна. Цо аьлла шен йоӀе:-\n\nСиха шовдан тӀе а гӀой, хи дахьаш йола, - аьлла.\n\nЙоӀ хитӀа яхана. Ткъа шен хьешашна юург ян хи доцуш, са бӀарзделла лелачу нанас аьлла бах:-\n\nШа тӀулг хила-кх хьох, дукха схьайогӀий, - аьлла.\n\nТкъа и буьйса лайкъедаран буьйса хилла бах.\n\nШен хи схьайоцуш йоллучу йоӀах ша-тӀулг хилла бах.\n\nХӀинца а бу бах шовдан йистехь оцу хазчу йоӀах хилла тӀулг."
+    ],
+    "ru": [
+      "Рассказывают, что у одних родителей была единственная дочь. Она была писаной красавицей, и во всем селе не было девушки краше неё. Шел священный месяц Рамадан.",
+      "В одну из ночей, когда луна была в самом зените, в дом неожиданно пожаловали почетные гости. Мать бросилась готовить угощение, но обнаружила, что в доме закончилась питьевая вода. Она обратилась к дочери:",
+      "— Быстрее беги к источнику и принеси воды для гостей.",
+      "Девушка ушла к роднику. Время шло, а воды всё не было. Мать, не зная, чем занять гостей без чая и еды, разнервничалась и в сердцах воскликнула:",
+      "— Да чтоб ты в камень превратилась, сколько можно тебя ждать!",
+      "А та ночь, рассказывают, была священной Ночью Предопределения (Лайлат аль-Кадр), когда любые слова и проклятия сбываются мгновенно.",
+      "И девушка, стоявшая у источника, в тот же миг превратилась в каменную глыбу.",
+      "Говорят, этот камень по сей день стоит у того родника."
+    ],
+    "en": [
+      "They say that a couple had an only daughter. She was a famous beauty, and in the whole village there was no girl lovelier than she. It was the holy month of Ramadan.",
+      "One night, when the moon was at its zenith, honoured guests unexpectedly came to the house. The mother rushed to prepare a meal, but found that there was no drinking water left in the house. She turned to her daughter:",
+      "\"Run quickly to the spring and bring water for the guests.\"",
+      "The girl went off to the spring. Time passed, but there was still no water. The mother, not knowing how to entertain the guests without tea and food, grew agitated and exclaimed in anger:",
+      "\"May you turn to stone, how long can we wait for you!\"",
+      "And that night, they say, was the holy Night of Power (Laylat al-Qadr), when any words and curses come true instantly.",
+      "And the girl, standing by the stream with a jug of water, was at that same instant turned into a cold block of stone.",
+      "They say this stone stands by that spring to this day."
+    ]
+  },
+  "en_from_ru": true
 }

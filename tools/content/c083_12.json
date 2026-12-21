@@ -1,27 +1,27 @@
 {
- "id": "c083_12",
- "kind": "prose",
- "parent": "c083",
- "summary_only": true,
- "ru_full": true,
- "en_full": true,
- "title": {
-  "ce": "АН",
-  "ru": "Болезнь",
-  "en": "Illness"
- },
- "paras": {
-  "ce": [
-   "Ан хилла доладелла лелаш. Цхьанце а Ӏен-даха меттиг ца карош. Аттана тӀедахана иза, цо цӀога ластийна эккхийна. Цхьагална тӀедахана - цо лергаш ластийна. Говрана тӀедахана - цо кац тоьхна* эккхийна. Котамана тӀедахана, цо тӀемаш тоьхна эккхийна.\n\nВижана Ӏуьллуш стаг хилла. \"Цо ша тӀе муха оьцур дара-те?\" - аьлла, цунна тӀедахана ан. Стага хьала ма гӀаьттинехь, куьг хьаькхна цунна. \"Шена дера тоьлу куьг хьоькхучохь\" - аьлла, кхин стагах дӀа ца къаьсташ, таханалц, цуьнца лелаш ду ан.\n\n_______________*\n\nЦе тохьна."
-  ],
-  "ru": [
+  "id": "c083_12",
+  "kind": "prose",
+  "parent": "c083",
+  "summary_only": true,
+  "ru_full": true,
+  "en_full": true,
+  "title": {
+    "ce": "АН",
+    "ru": "Болезнь",
+    "en": "Illness"
+  },
+  "paras": {
+    "ce": [
+      "Ан хилла доладелла лелаш. Цхьанце а Ӏен-даха меттиг ца карош. Аттана тӀедахана иза, цо цӀога ластийна эккхийна. Цхьагална тӀедахана - цо лергаш ластийна. Говрана тӀедахана - цо кац тоьхна* эккхийна. Котамана тӀедахана, цо тӀемаш тоьхна эккхийна.\n\nВижана Ӏуьллуш стаг хилла. \"Цо ша тӀе муха оьцур дара-те?\" - аьлла, цунна тӀедахана ан. Стага хьала ма гӀаьттинехь, куьг хьаькхна цунна. \"Шена дера тоьлу куьг хьоькхучохь\" - аьлла, кхин стагах дӀа ца къаьсташ, таханалц, цуьнца лелаш ду ан.\n\n_______________*\n\nЦе тохьна."
+    ],
+    "ru": [
    "Болезнь зародилась и стала бродить по свету, ища существо, с которым могла бы ужиться. Сперва она пришла к корове, но та взмахнула хвостом и прогнала её. Пришла к лисе — та потрясла ушами и прогнала Болезнь. Пришла к коню — конь укусил и прогнал её. Пришла к курице — та захлопала крыльями и прогнала прочь.",
-   "В это время на земле лежал и отдыхал человек. «Интересно, как он меня примет?» — подумала Болезнь и подступила к человеку. Когда человек проснулся, он погладил Болезнь рукой. «О, мне гораздо лучше там, где меня гладят рукой!» — обрадовалась Болезнь. С тех пор она больше не расстается с человеком и по сей день живет вместе с ним."
-  ],
-  "en": [
-   "Illness was born and began to wander the world, looking for a creature it could live with. First it came to the cow, but she swished her tail and drove it away. It came to the fox, and she shook her ears and drove Illness away. It came to the horse, and the horse bit it and drove it off. It came to the hen, and she flapped her wings and drove it away.",
-   "At that time a man was lying on the ground resting. \"I wonder how he will receive me?\" thought Illness, and approached the man. When the man woke, he stroked Illness with his hand. \"Oh, I feel much better where I am stroked by a hand!\" Illness rejoiced. Since then it has never parted from man and to this day lives with him."
-  ]
- },
- "en_from_ru": true
+      "В это время на земле лежал и отдыхал человек. «Интересно, как он меня примет?» — подумала Болезнь и подступила к человеку. Когда человек проснулся, он погладил Болезнь рукой. «О, мне гораздо лучше там, где меня гладят рукой!» — обрадовалась Болезнь. С тех пор она больше не расстается с человеком и по сей день живет вместе с ним."
+    ],
+    "en": [
+      "Illness was born and began to wander the world, looking for a creature it could live with. First it came to the cow, but she swished her tail and drove it away. It came to the fox, and she shook her ears and drove Illness away. It came to the horse, and the horse bit it and drove it off. It came to the hen, and she flapped her wings and drove it away.",
+      "At that time a man was lying on the ground resting. \"I wonder how he will receive me?\" thought Illness, and approached the man. When the man woke, he stroked Illness with his hand. \"Oh, I feel much better where I am stroked by a hand!\" Illness rejoiced. Since then it has never parted from man and to this day lives with him."
+    ]
+  },
+  "en_from_ru": true
 }

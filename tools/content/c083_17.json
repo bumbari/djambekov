@@ -1,29 +1,29 @@
 {
- "id": "c083_17",
- "kind": "prose",
- "parent": "c083",
- "summary_only": true,
- "ru_full": true,
- "en_full": true,
- "title": {
-  "ce": "ГЕЗГАШ",
-  "ru": "Пауки",
-  "en": "The Spiders"
- },
- "paras": {
-  "ce": [
-   "Хьалха заманахь дин лелош болу нах лоьцуш, хьийзош хилла керастанаша. ТӀаккха цхьана пайхамарна тӀаьхьабевлла хилла уьш, и лаца дагахь. Хьалхара ведда воьду иза цхьана харичу а ваьлла, хьулвелла боху. Иза дӀатийна воллушехь, гезгаша маша тийсина боху, дуьхьала.\n\nТӀаккха тӀаьхьабогӀу керастанаш, харин йисте а бахана, гезган машанаш а гина, цу чохь хир вац иза аьлла, дӀабахана боху.\n\nТӀаккха дуьйна олуш ду боху, гезиг ен мегаш дац олий."
-  ],
-  "ru": [
-   "В древние времена неверные преследовали верующих людей, подвергая их мучениям. И вот однажды они погнались за пророком, намереваясь схватить его. Убегая от погони, пророк забрался в пещеру и укрылся там. Едва он затих внутри, как пауки мгновенно затянули вход в дупло густой паутиной.",
-   "Вскоре подоспели преследователи. Подошли они к пещере, увидели целую и невредимую паутину при входе и решили: «Раз здесь всё затянуто паутиной, внутри никого быть не может», — и ушли дальше.",
-   "Говорят, с тех самых пор в народе заведено, что пауков нельзя убивать, так как они спасли пророка."
-  ],
-  "en": [
-   "In ancient times unbelievers persecuted believers, subjecting them to torment. And one day they chased a prophet, intending to seize him. Fleeing the pursuit, the prophet climbed into a cave and hid there. He had hardly fallen silent inside when spiders instantly covered the entrance to the hollow with thick webs.",
-   "Soon the pursuers arrived. They came up to the cave, saw the web at the entrance whole and undamaged and decided: \"If everything here is covered with webs, there can be no one inside,\" and went on.",
-   "They say that since then it has been the custom among the people not to kill spiders, since they saved the prophet."
-  ]
- },
- "en_from_ru": true
+  "id": "c083_17",
+  "kind": "prose",
+  "parent": "c083",
+  "summary_only": true,
+  "ru_full": true,
+  "en_full": true,
+  "title": {
+    "ce": "ГЕЗГАШ",
+    "ru": "Пауки",
+    "en": "The Spiders"
+  },
+  "paras": {
+    "ce": [
+      "Хьалха заманахь дин лелош болу нах лоьцуш, хьийзош хилла керастанаша. ТӀаккха цхьана пайхамарна тӀаьхьабевлла хилла уьш, и лаца дагахь. Хьалхара ведда воьду иза цхьана харичу а ваьлла, хьулвелла боху. Иза дӀатийна воллушехь, гезгаша маша тийсина боху, дуьхьала.\n\nТӀаккха тӀаьхьабогӀу керастанаш, харин йисте а бахана, гезган машанаш а гина, цу чохь хир вац иза аьлла, дӀабахана боху.\n\nТӀаккха дуьйна олуш ду боху, гезиг ен мегаш дац олий."
+    ],
+    "ru": [
+      "В древние времена неверные преследовали верующих людей, подвергая их мучениям. И вот однажды они погнались за пророком, намереваясь схватить его. Убегая от погони, пророк забрался в пещеру и укрылся там. Едва он затих внутри, как пауки мгновенно затянули вход в пещеру густой паутиной.",
+      "Вскоре подоспели преследователи. Подошли они к пещере, увидели целую и невредимую паутину при входе и решили: «Раз здесь всё затянуто паутиной, внутри никого быть не может», — и ушли дальше.",
+      "Говорят, с тех самых пор в народе заведено, что пауков нельзя убивать, так как они спасли пророка."
+    ],
+    "en": [
+      "In ancient times unbelievers persecuted believers, subjecting them to torment. And one day they chased a prophet, intending to seize him. Fleeing the pursuit, the prophet climbed into a cave and hid there. He had hardly fallen silent inside when spiders instantly covered the entrance to the hollow with thick webs.",
+      "Soon the pursuers arrived. They came up to the cave, saw the web at the entrance whole and undamaged and decided: \"If everything here is covered with webs, there can be no one inside,\" and went on.",
+      "They say that since then it has been the custom among the people not to kill spiders, since they saved the prophet."
+    ]
+  },
+  "en_from_ru": true
 }

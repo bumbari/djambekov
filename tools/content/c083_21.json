@@ -1,27 +1,27 @@
 {
- "id": "c083_21",
- "kind": "prose",
- "parent": "c083",
- "summary_only": true,
- "ru_full": true,
- "en_full": true,
- "title": {
-  "ce": "ПХЬИДАХ ӀОТТАБЕЛЛА БОХАМ",
-  "ru": "Беда, случившаяся с лягушкой",
-  "en": "The Frog's Misfortune"
- },
- "paras": {
-  "ce": [
-   "Хьалха заманахь стаг веллачу белхарехь цхьа а велалуш а ца хилла, хабар дуьйцуш а ца хилла.\n\nДела салам хиларг, вайн пайхамар дӀакхелхиначу хенахь массо а са долу хӀума када йогӀуш хилла. ТӀаккха пхьид а хилла йоьлуш йогӀуш када, неӀсагӀи тӀоьхула оьккхуш, аркъала охьакхетта иза. Цунах массеран а белар иккхина, хӀетахь дуьйна тезетехь, кадмехь вела а ло, хабар а дуьйцу."
-  ],
-  "ru": [
-   "В прежние времена на поминках и трауре (тезет) по умершему человеку никто никогда не смел улыбаться, смеяться или вести пустые разговоры. Все сидели в глубоком, скорбном молчании.",
-   "В день, когда покинул этот мир наш Пророк (мир ему и благословение Аллаха), все живые существа пребывали в безутешном горе и спешили выразить соболезнование. Лягушка, смеясь, тоже спешила к дому траура. Прыгая через высокий дверной порог, она не рассчитала силы, зацепилась и с размаху шлепнулась прямо на спину. Увидев  эту картину, люди рассмеялись. С тех самых пор на чеченских поминках повелось, что люди иногда позволяют себе негромко переговариваться и даже улыбаться, вспоминая покойного."
-  ],
-  "en": [
-   "In former times, at a funeral feast and in mourning (tezet) for a deceased person, no one ever dared to smile, laugh or make idle conversation. Everyone sat in deep, sorrowful silence.",
-   "On the day our Prophet (peace and Allah's blessing be upon him) left this world, all living creatures were in inconsolable grief and hurried to offer condolences. The frog, laughing, was also hurrying to the house of mourning. Leaping over the high doorstep, she misjudged her strength, caught herself and flopped right onto her back. Seeing this picture, the people laughed. Since then it has become the custom at Chechen funeral feasts that people sometimes allow themselves to talk quietly and even to smile, remembering the deceased."
-  ]
- },
- "en_from_ru": true
+  "id": "c083_21",
+  "kind": "prose",
+  "parent": "c083",
+  "summary_only": true,
+  "ru_full": true,
+  "en_full": true,
+  "title": {
+    "ce": "ПХЬИДАХ ӀОТТАБЕЛЛА БОХАМ",
+    "ru": "Беда, случившаяся с лягушкой",
+    "en": "The Frog's Misfortune"
+  },
+  "paras": {
+    "ce": [
+      "Хьалха заманахь стаг веллачу белхарехь цхьа а велалуш а ца хилла, хабар дуьйцуш а ца хилла.\n\nДела салам хиларг, вайн пайхамар дӀакхелхиначу хенахь массо а са долу хӀума када йогӀуш хилла. ТӀаккха пхьид а хилла йоьлуш йогӀуш када, неӀсагӀи тӀоьхула оьккхуш, аркъала охьакхетта иза. Цунах массеран а белар иккхина, хӀетахь дуьйна тезетехь, кадмехь вела а ло, хабар а дуьйцу."
+    ],
+    "ru": [
+      "В прежние времена на поминках и трауре (тезет) по умершему человеку никто никогда не смел улыбаться, смеяться или вести пустые разговоры. Все сидели в глубоком, скорбном молчании.",
+      "В день, когда покинул этот мир наш Пророк (мир ему и благословение Аллаха), все живые существа пребывали в безутешном горе и спешили выразить соболезнование. Лягушка, смеясь, тоже спешила к дому траура. Прыгая через высокий дверной порог, она не рассчитала силы, зацепилась и с размаху шлепнулась прямо на спину. Увидев эту картину, люди рассмеялись. С тех самых пор на чеченских поминках повелось, что люди иногда позволяют себе негромко переговариваться и даже улыбаться, вспоминая покойного."
+    ],
+    "en": [
+      "In former times, at a funeral feast and in mourning (tezet) for a deceased person, no one ever dared to smile, laugh or make idle conversation. Everyone sat in deep, sorrowful silence.",
+      "On the day our Prophet (peace and Allah's blessing be upon him) left this world, all living creatures were in inconsolable grief and hurried to offer condolences. The frog, laughing, was also hurrying to the house of mourning. Leaping over the high doorstep, she misjudged her strength, caught herself and flopped right onto her back. Seeing this picture, the people laughed. Since then it has become the custom at Chechen funeral feasts that people sometimes allow themselves to talk quietly and even to smile, remembering the deceased."
+    ]
+  },
+  "en_from_ru": true
 }
