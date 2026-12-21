@@ -1,55 +1,55 @@
 {
- "id": "c202_03",
- "kind": "prose",
- "parent": "c202",
- "summary_only": true,
- "ru_full": true,
- "en_full": true,
- "title": {
-  "ce": "АДАМИЙН ДЕГӀАН МЕЖЕНЕХ ЛАЬЦНА ДЕРШ",
-  "ru": "О частях тела человека",
-  "en": "Riddles about Parts of the Human Body"
- },
- "paras": {
-  "ce": [
-   "23. ХӀетал-метал хаийла хьуна: некъан дехьа-сехьа веха ши ваша?\n (бӀаьрхиш)",
-   "24. ХӀетал-мстал хаийла хьуна: дуьне хьох дӀахьулдеш долу девзиг?\n (цӀоцкъамаш)",
-   "25. ХӀетал-метал хаийла хьуна: цӀечу гӀожмаш тӀе хевшина кӀайн котамаш?\n (цергаш)",
-   "26. ХӀетал-метал хаийла хьуна: сих-сиха тӀеттӀа боьду ши берд?\n (балдаш)",
-   "27. ХӀетал-метал хаийла хьуна: цхьана гӀайби тӀе вижна волу пхи ваша?\n (куьйган пӀелгаш)",
-   "28. ХӀетал-метал хаийла хьуна: букъ-хьалха, гай-тӀехьа?\n (настаран пхьид)",
-   "29. ХӀетал-метал хаийла хьуна: вайн тхов тӀера деман гали?\n (коьртан хье)",
-   "30. ХӀетал-метал хаийла хьуна: хаза дийцича, хаза йолуш, къаьхьа дийцича, къаьхьа йолу хӀума?\n (мотт)",
-   "31. ХӀетал-метал хаийла хьуна: ден-ненан дарба доцуш йолу цамгар?\n (ден-ненан лаам тӀехь доцу бераш)",
-   "32. ХӀетал-метал хаийла хьуна: цхьанна дуьхьал воьду пхиъ?\n (мера тӀе доьду куьг)",
-   "33. ХӀетал-метал хаийла хьуна: хӀокху дуьненчохь хан мел йоккху ган йиш йоцу хӀума?\n (кӀесара кӀаг)"
-  ],
-  "ru": [
-   "23. Отгадай загадку: два брата, живущие по обе стороны дороги?\n(глаза)",
-   "24. Отгадай загадку: метелка, скрывающая от тебя весь мир?\n(брови)",
-   "25. Отгадай загадку: белые куры, севшие на красные жерди?\n(зубы)",
-   "26. Отгадай загадку: два берега, часто сходящиеся вместе?\n(губы)",
-   "27. Отгадай загадку: пять братьев, уснувших на одной подушке?\n(пальцы на руке)",
-   "28. Отгадай загадку: спина спереди, живот сзади?\n(икроножная мышца)",
-   "29. Отгадай загадку: мешок с мукой на нашей крыше?\n(мозг)",
-   "30. Отгадай загадку: говоришь красиво — становится красивой, говоришь горечь — становится горькой?\n(язык)",
-   "31. Отгадай загадку: болезнь, от которой нет лекарства у отца и матери?\n(непослушные дети)",
-   "32. Отгадай загадку: пять идут против одного?\n(рука, идущая к носу)",
-   "33. Отгадай загадку: вещь, которую невозможно увидеть, сколько бы ни жил на этом свете?\n(затылочная ямка)"
-  ],
-  "en": [
-   "23. Guess the riddle: two brothers living on either side of the road?\n(the eyes)",
-   "24. Guess the riddle: a broom that hides the whole world from you?\n(the eyebrows)",
-   "25. Guess the riddle: white hens sitting on red perches?\n(the teeth)",
-   "26. Guess the riddle: two banks that often come together?\n(the lips)",
-   "27. Guess the riddle: five brothers asleep on one pillow?\n(the fingers of a hand)",
-   "28. Guess the riddle: the back in front, the belly behind?\n(the calf muscle)",
-   "29. Guess the riddle: a sack of flour on our roof?\n(the brain)",
-   "30. Guess the riddle: say something fine and it becomes fine; say something bitter and it becomes bitter?\n(the tongue)",
-   "31. Guess the riddle: the illness for which a father and mother have no medicine?\n(disobedient children)",
-   "32. Guess the riddle: five going against one?\n(the hand going to the nose)",
-   "33. Guess the riddle: the thing that you cannot see, however long you live in this world?\n(the hollow at the back of the head)"
-  ]
- },
- "en_from_ru": true
+  "id": "c202_03",
+  "kind": "prose",
+  "parent": "c202",
+  "summary_only": true,
+  "ru_full": true,
+  "en_full": true,
+  "title": {
+    "ce": "АДАМИЙН ДЕГӀАН МЕЖЕНЕХ ЛАЬЦНА ДЕРШ",
+    "ru": "О частях тела человека",
+    "en": "Riddles about Parts of the Human Body"
+  },
+  "paras": {
+    "ce": [
+      "23. ХӀетал-метал хаийла хьуна: некъан дехьа-сехьа веха ши ваша?\n (бӀаьрхиш)",
+      "24. ХӀетал-мстал хаийла хьуна: дуьне хьох дӀахьулдеш долу девзиг?\n (цӀоцкъамаш)",
+      "25. ХӀетал-метал хаийла хьуна: цӀечу гӀожмаш тӀе хевшина кӀайн котамаш?\n (цергаш)",
+      "26. ХӀетал-метал хаийла хьуна: сих-сиха тӀеттӀа боьду ши берд?\n (балдаш)",
+      "27. ХӀетал-метал хаийла хьуна: цхьана гӀайби тӀе вижна волу пхи ваша?\n (куьйган пӀелгаш)",
+      "28. ХӀетал-метал хаийла хьуна: букъ-хьалха, гай-тӀехьа?\n (настаран пхьид)",
+      "29. ХӀетал-метал хаийла хьуна: вайн тхов тӀера деман гали?\n (коьртан хье)",
+      "30. ХӀетал-метал хаийла хьуна: хаза дийцича, хаза йолуш, къаьхьа дийцича, къаьхьа йолу хӀума?\n (мотт)",
+      "31. ХӀетал-метал хаийла хьуна: ден-ненан дарба доцуш йолу цамгар?\n (ден-ненан лаам тӀехь доцу бераш)",
+      "32. ХӀетал-метал хаийла хьуна: цхьанна дуьхьал воьду пхиъ?\n (мера тӀе доьду куьг)",
+      "33. ХӀетал-метал хаийла хьуна: хӀокху дуьненчохь хан мел йоккху ган йиш йоцу хӀума?\n (кӀесара кӀаг)"
+    ],
+    "ru": [
+      "23. Отгадай загадку: два брата, живущие по обе стороны дороги?\n(глаза)",
+      "24. Отгадай загадку: то, что закрывает от тебя весь мир?\n(брови)",
+      "25. Отгадай загадку: белые куры, усевшиеся на красные жерди?\n(зубы)",
+      "26. Отгадай загадку: два берега, которые то и дело сходятся?\n(губы)",
+      "27. Отгадай загадку: пять братьев, улёгшихся на одну подушку?\n(пальцы руки)",
+      "28. Отгадай загадку: спина спереди, живот сзади?\n(икроножная мышца)",
+      "29. Отгадай загадку: мешок с мукой на нашей крыше?\n(мозг)",
+      "30. Отгадай загадку: если о нём говорить красиво — он красив, а если горько — горек?\n(язык)",
+      "31. Отгадай загадку: болезнь, от которой нет лекарства ни у отца, ни у матери?\n(дети, не слушающиеся родителей)",
+      "32. Отгадай загадку: пятеро идут против одного?\n(рука, тянущаяся к носу)",
+      "33. Отгадай загадку: что невозможно увидеть, сколько бы ни прожил на этом свете?\n(затылочная ямка)"
+    ],
+    "en": [
+      "23. Guess the riddle: two brothers living on either side of the road?\n(the eyes)",
+      "24. Guess the riddle: a broom that hides the whole world from you?\n(the eyebrows)",
+      "25. Guess the riddle: white hens sitting on red perches?\n(the teeth)",
+      "26. Guess the riddle: two banks that often come together?\n(the lips)",
+      "27. Guess the riddle: five brothers asleep on one pillow?\n(the fingers of a hand)",
+      "28. Guess the riddle: the back in front, the belly behind?\n(the calf muscle)",
+      "29. Guess the riddle: a sack of flour on our roof?\n(the brain)",
+      "30. Guess the riddle: say something fine and it becomes fine; say something bitter and it becomes bitter?\n(the tongue)",
+      "31. Guess the riddle: the illness for which a father and mother have no medicine?\n(disobedient children)",
+      "32. Guess the riddle: five going against one?\n(the hand going to the nose)",
+      "33. Guess the riddle: the thing that you cannot see, however long you live in this world?\n(the hollow at the back of the head)"
+    ]
+  },
+  "en_from_ru": true
 }

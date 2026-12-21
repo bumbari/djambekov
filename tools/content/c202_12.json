@@ -1,31 +1,31 @@
 {
- "id": "c202_12",
- "kind": "prose",
- "parent": "c202",
- "summary_only": true,
- "ru_full": true,
- "en_full": true,
- "title": {
-  "ce": "ЙОЗАНАХ, КЕХАТАХ ЛАЬЦНА ДЕРШ",
-  "ru": "О письме и бумаге",
-  "en": "Riddles about Writing and Paper"
- },
- "paras": {
-  "ce": [
-   "75. ХӀетал-метал хаийла хьуна: кӀайн шаршу тӀера хӀун буьртигаш?\n (книги тӀера элпаш)",
-   "76. ХӀетал-метал хаийла хьуна: кӀайчу экъана тӀера Ӏаьржа сизаш?\n (кехат тӀехь яздина йоза)",
-   "77. Хетал-метал, хаийла хьуна: стиглара тӀай тӀе йоьжча, ца юху, тӀай тӀера хи чу йоьжча, юху?\n (кехат)"
-  ],
-  "ru": [
-   "75. Отгадай загадку: семена на белой простыне?\n(буквы из книги)",
-   "76. Отгадай загадку: черные полосы на белой плите?\n(строки в книге)",
-   "77. Отгадай загадку: с неба на мост упадет — не разлетится, а с моста в воду упадет — размокнет?\n(бумага)"
-  ],
-  "en": [
-   "75. Guess the riddle: seeds on a white sheet?\n(the letters in a book)",
-   "76. Guess the riddle: black stripes on a white slab?\n(the lines in a book)",
-   "77. Guess the riddle: if it falls from the sky onto a bridge it does not scatter, but if it falls from the bridge into water it turns soggy?\n(paper)"
-  ]
- },
- "en_from_ru": true
+  "id": "c202_12",
+  "kind": "prose",
+  "parent": "c202",
+  "summary_only": true,
+  "ru_full": true,
+  "en_full": true,
+  "title": {
+    "ce": "ЙОЗАНАХ, КЕХАТАХ ЛАЬЦНА ДЕРШ",
+    "ru": "О письме и бумаге",
+    "en": "Riddles about Writing and Paper"
+  },
+  "paras": {
+    "ce": [
+      "75. ХӀетал-метал хаийла хьуна: кӀайн шаршу тӀера хӀун буьртигаш?\n (книги тӀера элпаш)",
+      "76. ХӀетал-метал хаийла хьуна: кӀайчу экъана тӀера Ӏаьржа сизаш?\n (кехат тӀехь яздина йоза)",
+      "77. Хетал-метал, хаийла хьуна: стиглара тӀай тӀе йоьжча, ца юху, тӀай тӀера хи чу йоьжча, юху?\n (кехат)"
+    ],
+    "ru": [
+      "75. Отгадай загадку: какие семена рассыпаны на белой простыне?\n(буквы в книге)",
+      "76. Отгадай загадку: чёрные строки на белой доске?\n(письмо, написанное на бумаге)",
+      "77. Отгадай загадку: упадёт с неба на мост — не разобьётся, а с моста в воду — размокнет?\n(бумага)"
+    ],
+    "en": [
+      "75. Guess the riddle: seeds on a white sheet?\n(the letters in a book)",
+      "76. Guess the riddle: black stripes on a white slab?\n(the lines in a book)",
+      "77. Guess the riddle: if it falls from the sky onto a bridge it does not scatter, but if it falls from the bridge into water it turns soggy?\n(paper)"
+    ]
+  },
+  "en_from_ru": true
 }

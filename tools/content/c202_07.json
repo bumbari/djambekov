@@ -1,37 +1,37 @@
 {
- "id": "c202_07",
- "kind": "prose",
- "parent": "c202",
- "summary_only": true,
- "ru_full": true,
- "en_full": true,
- "title": {
-  "ce": "ЦӀИЙНАХ, ЧОХЬ-АРАХЬ АДАМАША ЛЕЛОШ ЙОЛЧУ ХӀУМАНЕХ ЛАЬЦНА ДЕРШ",
-  "ru": "О доме и бытовых предметах",
-  "en": "Riddles about the Home and Household Items"
- },
- "paras": {
-  "ce": [
-   "41. ХӀетал-метал хаийла хьуна: сарралц - ши мостагӀа, сарахь - ши доттагӀа?\n (неӀ)",
-   "42. ХӀетал-метал хаийла хьуна: даима стигала хьала хьоьжург?\n (туьнталг)",
-   "43. ХӀетал-метал хаийла хьуна: тӀехь - цӀе, кӀел - хи?\n (стогар)",
-   "44. ХӀетал-метал хаийла хьуна: буйнал бен яц, амма цӀа серла доккху?\n (тоько багон стогар)",
-   "45. ХӀетал-метал хаийла хьуна: цӀога лаьцчий бен бедана чу ца боьдург?\n (Ӏайг)"
-  ],
-  "ru": [
-   "41. Отгадай загадку: до вечера — два врага, а вечером — два друга?\n(двери)",
-   "42. Отгадай загадку: тот, кто всегда смотрит вверх на небо?\n(дымоход)",
-   "43. Отгадай загадку: сверху огонь, снизу вода?\n(керосиновая лампа)",
-   "44. Отгадай загадку: величиной не больше кулака, но весь дом освещает?\n(электрическая лампочка)",
-   "45. Отгадай загадку: пока за хвост не схватишь, в нору не идет?\n(ложка)"
-  ],
-  "en": [
-   "41. Guess the riddle: until evening two enemies, and in the evening two friends?\n(a door)",
-   "42. Guess the riddle: the one that always looks up at the sky?\n(the chimney)",
-   "43. Guess the riddle: fire above, water below?\n(a kerosene lamp)",
-   "44. Guess the riddle: no bigger than a fist, but it lights up the whole house?\n(an electric bulb)",
-   "45. Guess the riddle: it will not go into the hole until you grab it by the tail?\n(a spoon)"
-  ]
- },
- "en_from_ru": true
+  "id": "c202_07",
+  "kind": "prose",
+  "parent": "c202",
+  "summary_only": true,
+  "ru_full": true,
+  "en_full": true,
+  "title": {
+    "ce": "ЦӀИЙНАХ, ЧОХЬ-АРАХЬ АДАМАША ЛЕЛОШ ЙОЛЧУ ХӀУМАНЕХ ЛАЬЦНА ДЕРШ",
+    "ru": "О доме и бытовых предметах",
+    "en": "Riddles about the Home and Household Items"
+  },
+  "paras": {
+    "ce": [
+      "41. ХӀетал-метал хаийла хьуна: сарралц - ши мостагӀа, сарахь - ши доттагӀа?\n (неӀ)",
+      "42. ХӀетал-метал хаийла хьуна: даима стигала хьала хьоьжург?\n (туьнталг)",
+      "43. ХӀетал-метал хаийла хьуна: тӀехь - цӀе, кӀел - хи?\n (стогар)",
+      "44. ХӀетал-метал хаийла хьуна: буйнал бен яц, амма цӀа серла доккху?\n (тоько багон стогар)",
+      "45. ХӀетал-метал хаийла хьуна: цӀога лаьцчий бен бедана чу ца боьдург?\n (Ӏайг)"
+    ],
+    "ru": [
+      "41. Отгадай загадку: до вечера — два врага, а вечером — два друга?\n(дверь)",
+      "42. Отгадай загадку: тот, кто всегда смотрит в небо?\n(дымоход)",
+      "43. Отгадай загадку: сверху — огонь, снизу — вода?\n(стогар — домашний очаг/печь)",
+      "44. Отгадай загадку: размером не больше кулака, а весь дом освещает?\n(электрическая лампочка)",
+      "45. Отгадай загадку: пока не возьмёшь за хвост, в живот не попадёт?\n(ложка)"
+    ],
+    "en": [
+      "41. Guess the riddle: until evening two enemies, and in the evening two friends?\n(a door)",
+      "42. Guess the riddle: the one that always looks up at the sky?\n(the chimney)",
+      "43. Guess the riddle: fire above, water below?\n(a kerosene lamp)",
+      "44. Guess the riddle: no bigger than a fist, but it lights up the whole house?\n(an electric bulb)",
+      "45. Guess the riddle: it will not go into the hole until you grab it by the tail?\n(a spoon)"
+    ]
+  },
+  "en_from_ru": true
 }

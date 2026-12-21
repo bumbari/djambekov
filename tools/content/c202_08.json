@@ -1,52 +1,52 @@
 {
- "id": "c202_08",
- "kind": "prose",
- "parent": "c202",
- "summary_only": true,
- "ru_full": true,
- "en_full": true,
- "title": {
-  "ce": "ЦӀИЙНАН БАХАМЦА ЙОЬЗНА ЙОЛЧУ ХӀУМАНЕХ ЛАЬЦНА ДЕРШ",
-  "ru": "О предметах домашнего хозяйства",
-  "en": "Riddles about Household Utensils"
- },
- "paras": {
-  "ce": [
-   "46. ХӀетал-метал хаийла хьуна: малх санна къега, лаьхьа санна шерша?\n (мангал)",
-   "47. ХӀетал-метал хаийла хьуна: жима а ю, Ӏаьржа а ю, лата а ца лета, цергаш а ца юхку, амма керта а ца воуьйту?\n (догӀа)",
-   "48. ХӀетал-метал хаийла хьуна: говрал лекха, жӀалел лоха?\n (нуьйр)",
-   "49. ХӀетал-метал хаийла хьуна: ког - цӀа чохь, корта - арахь?\n (хьостам)",
-   "50. ХӀетал-метал хаийла хьуна: масийтта Ӏуьргахула чекхъоьккху илбаз?\n (маха)",
-   "51. ХӀетал-метал хаийла хьуна: дерриг дуьне духа а духу, ша берзана а лела?\n (маха)",
-   "52. ХӀетал-метал хаийла хьуна: цӀинцӀалга текхо минцолг?\n (тай, махий)",
-   "53. ХӀетал-метал хаийла хьуна: буса доттагӀа, дийнахь тесна Ӏуьллу?\n (гӀайба)",
-   "54. ХӀетал-метал хаийла хьуна: хьуьнах корта биттан-биттана, цӀа а кхаьчна, - дижна Ӏуьллург?\n (диг)",
-   "55. ХӀетал-метал хаийла хьуна: дӀа - хьуна, схьа - суна?\n (херх)"
-  ],
-  "ru": [
-   "46. Отгадай загадку: блестит, как солнце, скользит, как змея?\n(коса)",
-   "47. Отгадай загадку: и мал, и черен, и не лает, и не кусает, а во двор не пускает?\n(замок)",
-   "48. Отгадай загадку: выше лошади, ниже собаки?\n(седло)",
-   "49. Отгадай загадку: нога в доме, а голова снаружи?\n(гвоздь)",
-   "50. Отгадай загадку: черт, проскакивающий через несколько дыр?\n(игла)",
-   "51. Отгадай загадку: весь мир одевает, а сама голая ходит?\n(игла)",
-   "52. Отгадай загадку: малыш, тащащий хворостинку?\n(иголка с ниткой)",
-   "53. Отгадай загадку: ночью — друг, а днем — брошена лежит?\n(подушка)",
-   "54. Отгадай загадку: в лесу о деревья бился головой, а домой пришел — залег спать?\n(топор)",
-   "55. Отгадай загадку: туда — тебе, сюда — мне?\n(пила)"
-  ],
-  "en": [
-   "46. Guess the riddle: it shines like the sun and slithers like a snake?\n(a scythe)",
-   "47. Guess the riddle: small and black, it does not bark and does not bite, yet it will not let you into the yard?\n(a lock)",
-   "48. Guess the riddle: taller than a horse, lower than a dog?\n(a saddle)",
-   "49. Guess the riddle: the foot is in the house, and the head is outside?\n(a nail)",
-   "50. Guess the riddle: the devil who darts through several holes?\n(a needle)",
-   "51. Guess the riddle: she dresses the whole world, yet goes about naked herself?\n(a needle)",
-   "52. Guess the riddle: a little one dragging a twig?\n(a needle and thread)",
-   "53. Guess the riddle: a friend at night, and thrown aside in the daytime?\n(a pillow)",
-   "54. Guess the riddle: in the forest it beat its head against the trees, and when it came home it lay down to sleep?\n(an axe)",
-   "55. Guess the riddle: there it is for you, here it is for me?\n(a saw)"
-  ]
- },
- "en_from_ru": true
+  "id": "c202_08",
+  "kind": "prose",
+  "parent": "c202",
+  "summary_only": true,
+  "ru_full": true,
+  "en_full": true,
+  "title": {
+    "ce": "ЦӀИЙНАН БАХАМЦА ЙОЬЗНА ЙОЛЧУ ХӀУМАНЕХ ЛАЬЦНА ДЕРШ",
+    "ru": "О предметах домашнего хозяйства",
+    "en": "Riddles about Household Utensils"
+  },
+  "paras": {
+    "ce": [
+      "46. ХӀетал-метал хаийла хьуна: малх санна къега, лаьхьа санна шерша?\n (мангал)",
+      "47. ХӀетал-метал хаийла хьуна: жима а ю, Ӏаьржа а ю, лата а ца лета, цергаш а ца юхку, амма керта а ца воуьйту?\n (догӀа)",
+      "48. ХӀетал-метал хаийла хьуна: говрал лекха, жӀалел лоха?\n (нуьйр)",
+      "49. ХӀетал-метал хаийла хьуна: ког - цӀа чохь, корта - арахь?\n (хьостам)",
+      "50. ХӀетал-метал хаийла хьуна: масийтта Ӏуьргахула чекхъоьккху илбаз?\n (маха)",
+      "51. ХӀетал-метал хаийла хьуна: дерриг дуьне духа а духу, ша берзана а лела?\n (маха)",
+      "52. ХӀетал-метал хаийла хьуна: цӀинцӀалга текхо минцолг?\n (тай, махий)",
+      "53. ХӀетал-метал хаийла хьуна: буса доттагӀа, дийнахь тесна Ӏуьллу?\n (гӀайба)",
+      "54. ХӀетал-метал хаийла хьуна: хьуьнах корта биттан-биттана, цӀа а кхаьчна, - дижна Ӏуьллург?\n (диг)",
+      "55. ХӀетал-метал хаийла хьуна: дӀа - хьуна, схьа - суна?\n (херх)"
+    ],
+    "ru": [
+      "46. Отгадай загадку: блестит, как солнце, а длинная и извилистая, как змея?\n(коса)",
+      "47. Отгадай загадку: маленький, чёрный, не лает и не кусает, а во двор не пускает?\n(замок)",
+      "48. Отгадай загадку: выше лошади, ниже собаки?\n(седло)",
+      "49. Отгадай загадку: нога — в доме, а голова — снаружи?\n(гвоздь)",
+      "50. Отгадай загадку: чёрт, проскальзывающий через множество отверстий?\n(игла)",
+      "51. Отгадай загадку: весь мир одевает, а сама ходит голой?\n(игла)",
+      "52. Отгадай загадку: малыш, тащащий за собой тонкую веточку?\n(иголка с ниткой)",
+      "53. Отгадай загадку: ночью — друг, а днём лежит без дела?\n(подушка)",
+      "54. Отгадай загадку: в лесу бился головой о деревья, а домой пришёл и лёг спать?\n(топор)",
+      "55. Отгадай загадку: туда — тебе, обратно — мне?\n(пила)"
+    ],
+    "en": [
+      "46. Guess the riddle: it shines like the sun and slithers like a snake?\n(a scythe)",
+      "47. Guess the riddle: small and black, it does not bark and does not bite, yet it will not let you into the yard?\n(a lock)",
+      "48. Guess the riddle: taller than a horse, lower than a dog?\n(a saddle)",
+      "49. Guess the riddle: the foot is in the house, and the head is outside?\n(a nail)",
+      "50. Guess the riddle: the devil who darts through several holes?\n(a needle)",
+      "51. Guess the riddle: she dresses the whole world, yet goes about naked herself?\n(a needle)",
+      "52. Guess the riddle: a little one dragging a twig?\n(a needle and thread)",
+      "53. Guess the riddle: a friend at night, and thrown aside in the daytime?\n(a pillow)",
+      "54. Guess the riddle: in the forest it beat its head against the trees, and when it came home it lay down to sleep?\n(an axe)",
+      "55. Guess the riddle: there it is for you, here it is for me?\n(a saw)"
+    ]
+  },
+  "en_from_ru": true
 }

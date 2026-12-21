@@ -1,31 +1,31 @@
 {
- "id": "c202_11",
- "kind": "prose",
- "parent": "c202",
- "summary_only": true,
- "ru_full": true,
- "en_full": true,
- "title": {
-  "ce": "ХЬАЙБАНЕХ А, ЦӀАХЬ ЛЕЛОЧУ ДИЙНАТЕХ А ДОХУЧУ СУРСАТЕХ ЛАЬЦНА ДЕРШ",
-  "ru": "О продуктах животноводства и птицеводства",
-  "en": "Riddles about Livestock and Poultry Products"
- },
- "paras": {
-  "ce": [
-   "72. ХӀетал-метал хаийла хьуна: цӀечу бердах детталуш долу кӀайн догӀа?\n (шура)",
-   "73. ХӀетал-метал хаийла хьуна: чудотта бертиг а, лаца тӀам а боцург?\n (хӀоа)",
-   "74. ХӀетал-метал хаийла хьуна: цхьана чарми чохь шина басахь хи?\n (хӀоа)"
-  ],
-  "ru": [
-   "72. Отгадай загадку: белый дождь, бьющий о красный утес?\n(молоко)",
-   "73. Отгадай загадку: сосуд без горлышка и без ручки, чтобы наливать?\n(яйцо)",
-   "74. Отгадай загадку: в одной бочке вода двух цветов?\n(яйцо)"
-  ],
-  "en": [
-   "72. Guess the riddle: white rain beating on a red cliff?\n(milk)",
-   "73. Guess the riddle: a vessel without a neck and without a handle, for pouring?\n(an egg)",
-   "74. Guess the riddle: water of two colours in one barrel?\n(an egg)"
-  ]
- },
- "en_from_ru": true
+  "id": "c202_11",
+  "kind": "prose",
+  "parent": "c202",
+  "summary_only": true,
+  "ru_full": true,
+  "en_full": true,
+  "title": {
+    "ce": "ХЬАЙБАНЕХ А, ЦӀАХЬ ЛЕЛОЧУ ДИЙНАТЕХ А ДОХУЧУ СУРСАТЕХ ЛАЬЦНА ДЕРШ",
+    "ru": "О продуктах животноводства и птицеводства",
+    "en": "Riddles about Livestock and Poultry Products"
+  },
+  "paras": {
+    "ce": [
+      "72. ХӀетал-метал хаийла хьуна: цӀечу бердах детталуш долу кӀайн догӀа?\n (шура)",
+      "73. ХӀетал-метал хаийла хьуна: чудотта бертиг а, лаца тӀам а боцург?\n (хӀоа)",
+      "74. ХӀетал-метал хаийла хьуна: цхьана чарми чохь шина басахь хи?\n (хӀоа)"
+    ],
+    "ru": [
+      "72. Отгадай загадку: белый дождь, стучащий по красной скале?\n(молоко)",
+      "73. Отгадай загадку: сосуд без шейки и без ручки, для наливания?\n(яйцо)",
+      "74. Отгадай загадку: в одной бочке — вода двух цветов?\n(яйцо)"
+    ],
+    "en": [
+      "72. Guess the riddle: white rain beating on a red cliff?\n(milk)",
+      "73. Guess the riddle: a vessel without a neck and without a handle, for pouring?\n(an egg)",
+      "74. Guess the riddle: water of two colours in one barrel?\n(an egg)"
+    ]
+  },
+  "en_from_ru": true
 }
