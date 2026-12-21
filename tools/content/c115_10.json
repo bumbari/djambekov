@@ -1,51 +1,51 @@
 {
- "id": "c115_10",
- "kind": "prose",
- "parent": "c115",
- "summary_only": true,
- "ru_full": true,
- "en_full": true,
- "title": {
-  "ce": "БОРЗЗИЙ, ДӀАММИЙ",
-  "ru": "Волки и барсуки",
-  "en": "Wolves and Badgers"
- },
- "paras": {
-  "ce": [
-   "Мацъелла, гӀелъелла, ижу лоьхуш лелаш хилла борз. Лела-аш дӀаман бенна хьалха кхаьчна иза. Саца а сецна, лерина хьаьжна борз. Бенан неӀ чӀаьгӀна карийна. Сема ладоьгӀна цо. ДӀам чохь ю-яц хаа. ДӀам чохь хилла. ТӀаккха эсала, аз тодан а гӀерташ, чу йистхилла борз:\n\n- ДӀам, хазаниг, чуяйтахьа со.\n\n- ХӀэ-э, - аьлла дӀамано, - йоллу хир яра хьо сан дерстина пӀендарш ийзо, сан чӀамара корта бажа.\n\nБорз, дуй а бууш, хьастаелла:\n\n- Хаьддачу* жана тӀе кхочийла со, аса хьан дерстина пӀендарш ийзор делахь, чапгӀа йоцу топ йожайойла суна, аса хьан чӀамара корта божур белахь!..\n\nБарзо буург боккъала а дуй бу моьттуш, Ӏехаъелла дӀам. Меллаша неӀ дӀайиллина цо. Цхап-аьлла тӀекхеттачу барзо лаьцна иза. ГӀадьяханчу барзо аьлла дӀаме:\n\n- ХӀинца-м ас ийзор хьаха дара хьан дерстина пӀендарш, хӀинца-м ас божур хьаха бара хьан чӀамара корта!\n\nДӀамано берзан багахь йоллучохь аьлла тӀаккха:\n\n- Борз, яа-м юур яра ахь со. И-м хаьара суна. Бисмилла а алий, цул тӀаьхьа \"кхаара\" а алий, йолаехьа со яа.\n\nБарзо \"кхаара\" олуш бага гӀаттийна. КӀомсаршна юкьара хах-аьлла дӀамалъелла дӀам, парт-аьлла шен бена чу иккхина. Дукха чехка шен бенан неӀ тӀечӀаьгӀна, чукъовлаъеллачу дӀамано аьлла барзе:\n\n- ХӀета ма ца ийзий ахьа сан дерстина пӀендарш, хӀета ма ца бежи ахь сан чӀамара корта! ХӀуьссик!-\n\nХӀэ-э, елла йолийла со, - аьлла барзо, - кхаара а ца олуш, шинара ца аьлла.\n\nИштта дегабаам хилла, дӀаман бенан бертехь дӀаса а хӀаьвзина, яьлла хьуьнах дӀаяхана дӀамана тешнабехк бан аьтто ца баьлла борз.\n\n_________________\n\n*Тиллачу"
-  ],
-  "ru": [
-   "Шел голодный, истощенный волк в поисках добычи. Бродил он, бродил и набрел на нору барсука. Остановился волк и стал пристально разглядывать жилье. Дверь в норку оказалась крепко заперта. Стал он чутко прислушиваться, чтобы узнать, дома ли барсук. Барсук был дома. Тогда волк ласковым, елейным голосом, пытаясь сделать его как можно мягче, позвал:",
-   "— Барсук, красавец, впусти меня внутрь.",
-   "— Хе-хе, — отозвался барсук, — знаю я тебя, ты ведь пришел для того, чтобы ободрать мои жирные бока и обглодать мою белолобую голову.",
-   "Волк стал сладко причитать и божиться:",
-   "— Да чтоб мне никогда не набрести на отставшую отару овец, если я пришел, чтобы ободрать твои жирные ребрышки! Да сокрушит меня пуля из ружья без затвора, если я посягну на твою белолобую головку!..",
-   "Барсук поверил волчьим клятвам и поддался обману. Медленно приоткрыл он дверцу. Волк мгновенно - хап! — набросился и схватил его. Обрадованный удачей, волк сказал барсуку:",
-   "— Ну вот, теперь-то я уж точно обдержу твои жирные ребрышки, теперь-то я точно обглодаю твою белолобую головку!",
-   "Тогда барсук, зажатая в волчьей пасти, промолвил:",
-   "— Волк, ты всё равно меня съешь, это я и сам знаю. Но ты сперва скажи «Бисмиллах», а вслед за этим крикни «кхаара!», и только тогда принимайся меня есть.",
-   "Едва волк раскрыл пасть, чтобы выкрикнуть «кхаара!», барсук выскользнул из его клыков и юркнул прямо к себе в норку. Стремительно захлопнув дверцу и заперевшись изнутри, барсук крикнул волку:",
-   "— Ну что, не удалось тебе ободрать мои жирные ребрышки, не удалось обглодать мою белолобую головку! Выкуси!",
-   "— Ох, чтоб мне провалиться! — сказал волк. — И зачем я только сказал «кхаара», надо было сказать \"шинара\"!",
-   "Так и остался волк ни с чем.",
-   "Покрутился он с досады у входа в мышиную норку, повернулся и ушел обратно в лес, так и не сумев перехитрить умного барсука."
-  ],
-  "en": [
-   "A hungry, emaciated wolf was walking in search of prey. He wandered and wandered and came upon a badger's burrow. The wolf stopped and began to examine the dwelling closely. The door of the burrow was firmly shut. He began to listen intently to find out whether the badger was at home. The badger was at home. Then the wolf, in a gentle, honeyed voice, trying to make it as soft as possible, called:",
-   "\"Badger, my beauty, let me in.\"",
-   "\"Heh-heh,\" the badger replied, \"I know you, you have come to strip my fat sides and gnaw my white-browed head.\"",
-   "The wolf began sweetly to lament and swear:",
-   "\"May I never come upon a straggling flock of sheep if I have come to strip your fat little ribs! May a bullet from a gun without a bolt crush me if I lay a hand on your white-browed little head!..\"",
-   "The badger believed the wolf's oaths and was taken in by the deceit. Slowly he opened the little door a crack. The wolf instantly, snap!, pounced and seized him. Delighted with his luck, the wolf said to the badger:",
-   "\"Well, now I will surely strip your fat little ribs, now I will surely gnaw your white-browed little head!\"",
-   "Then the badger, clamped in the wolf's jaws, said:",
-   "\"Wolf, you will eat me anyway, I know that myself. But first say 'Bismillah,' and right after that shout 'khaara!', and only then begin to eat me.\"",
-   "No sooner had the wolf opened his jaws to shout \"khaara!\" than the badger slipped out of his fangs and darted straight into his burrow. Swiftly slamming the door and locking himself in, the badger shouted to the wolf:",
-   "\"Well, you did not manage to strip my fat little ribs, you did not manage to gnaw my white-browed little head! Take that!\"",
-   "\"Oh, may I fall through the ground!\" said the wolf. \"Why on earth did I say 'khaara'? I should have said 'shinara'!\"",
-   "And so the wolf was left with nothing.",
-   "In vexation he circled the entrance of a mouse hole, turned around and went back into the forest, having failed to outwit the clever badger."
-  ]
- },
- "en_from_ru": true
+  "id": "c115_10",
+  "kind": "prose",
+  "parent": "c115",
+  "summary_only": true,
+  "ru_full": true,
+  "en_full": true,
+  "title": {
+    "ce": "БОРЗЗИЙ, ДӀАММИЙ",
+    "ru": "Волки и барсуки",
+    "en": "Wolves and Badgers"
+  },
+  "paras": {
+    "ce": [
+      "Мацъелла, гӀелъелла, ижу лоьхуш лелаш хилла борз. Лела-аш дӀаман бенна хьалха кхаьчна иза. Саца а сецна, лерина хьаьжна борз. Бенан неӀ чӀаьгӀна карийна. Сема ладоьгӀна цо. ДӀам чохь ю-яц хаа. ДӀам чохь хилла. ТӀаккха эсала, аз тодан а гӀерташ, чу йистхилла борз:\n\n- ДӀам, хазаниг, чуяйтахьа со.\n\n- ХӀэ-э, - аьлла дӀамано, - йоллу хир яра хьо сан дерстина пӀендарш ийзо, сан чӀамара корта бажа.\n\nБорз, дуй а бууш, хьастаелла:\n\n- Хаьддачу* жана тӀе кхочийла со, аса хьан дерстина пӀендарш ийзор делахь, чапгӀа йоцу топ йожайойла суна, аса хьан чӀамара корта божур белахь!..\n\nБарзо буург боккъала а дуй бу моьттуш, Ӏехаъелла дӀам. Меллаша неӀ дӀайиллина цо. Цхап-аьлла тӀекхеттачу барзо лаьцна иза. ГӀадьяханчу барзо аьлла дӀаме:\n\n- ХӀинца-м ас ийзор хьаха дара хьан дерстина пӀендарш, хӀинца-м ас божур хьаха бара хьан чӀамара корта!\n\nДӀамано берзан багахь йоллучохь аьлла тӀаккха:\n\n- Борз, яа-м юур яра ахь со. И-м хаьара суна. Бисмилла а алий, цул тӀаьхьа \"кхаара\" а алий, йолаехьа со яа.\n\nБарзо \"кхаара\" олуш бага гӀаттийна. КӀомсаршна юкьара хах-аьлла дӀамалъелла дӀам, парт-аьлла шен бена чу иккхина. Дукха чехка шен бенан неӀ тӀечӀаьгӀна, чукъовлаъеллачу дӀамано аьлла барзе:\n\n- ХӀета ма ца ийзий ахьа сан дерстина пӀендарш, хӀета ма ца бежи ахь сан чӀамара корта! ХӀуьссик!-\n\nХӀэ-э, елла йолийла со, - аьлла барзо, - кхаара а ца олуш, шинара ца аьлла.\n\nИштта дегабаам хилла, дӀаман бенан бертехь дӀаса а хӀаьвзина, яьлла хьуьнах дӀаяхана дӀамана тешнабехк бан аьтто ца баьлла борз.\n\n_________________\n\n*Тиллачу"
+    ],
+    "ru": [
+      "Шёл голодный, истощённый волк в поисках добычи. Бродил он, бродил и набрёл на нору барсука. Остановился волк и стал пристально разглядывать жилье. Вход в нору оказался закрыт. Стал он чутко прислушиваться, чтобы узнать, дома ли барсук. Барсук был дома. Тогда волк ласковым, елейным голосом, пытаясь сделать его как можно мягче, позвал:",
+      "— Барсук, красавец, впусти меня внутрь.",
+      "— Хе-хе, — отозвался барсук, — знаю я тебя, ты ведь пришел для того, чтобы ободрать мои жирные бока и обглодать мою белолобую голову.",
+      "Волк стал сладко причитать и божиться:",
+      "— Да чтоб мне никогда не набрести на отставшую отару овец, если я пришел, чтобы ободрать твои жирные ребрышки! Да сокрушит меня пуля из ружья без затвора, если я посягну на твою белолобую головку!..",
+      "Барсук поверил волчьим клятвам и поддался обману. Медленно приоткрыл он дверцу. Волк мгновенно - хап! — набросился и схватил его. Обрадованный удачей, волк сказал барсуку:",
+      "— Ну вот, теперь-то я уж точно обдеру твои жирные бока, теперь-то я точно обглодаю твою белолобую головку!",
+      "Тогда барсук, зажатый в волчьей пасти, промолвил:",
+      "— Волк, ты всё равно меня съешь, это я и сам знаю. Но ты сперва скажи «Бисмиллах», а вслед за этим крикни «кхаара!», и только тогда принимайся меня есть.",
+      "Едва волк раскрыл пасть, чтобы выкрикнуть «кхаара!», барсук выскользнул из его клыков и юркнул прямо к себе в норку. Быстро захлопнув дверцу и заперевшись изнутри, барсук крикнул волку:",
+      "— Ну что, не удалось тебе ободрать мои жирные ребрышки, не удалось обглодать мою белолобую головку! Выкуси!",
+      "— Ох, чтоб мне провалиться! — сказал волк. — И зачем я только сказал «кхаара», надо было сказать \"шинара\"!",
+      "Так и остался волк ни с чем.",
+      "В досаде он ещё немного покрутился у входа в барсучью нору, затем повернулся и ушёл обратно в лес, так и не сумев перехитрить умного барсука."
+    ],
+    "en": [
+      "A hungry, emaciated wolf was walking in search of prey. He wandered and wandered and came upon a badger's burrow. The wolf stopped and began to examine the dwelling closely. The door of the burrow was firmly shut. He began to listen intently to find out whether the badger was at home. The badger was at home. Then the wolf, in a gentle, honeyed voice, trying to make it as soft as possible, called:",
+      "\"Badger, my beauty, let me in.\"",
+      "\"Heh-heh,\" the badger replied, \"I know you, you have come to strip my fat sides and gnaw my white-browed head.\"",
+      "The wolf began sweetly to lament and swear:",
+      "\"May I never come upon a straggling flock of sheep if I have come to strip your fat little ribs! May a bullet from a gun without a bolt crush me if I lay a hand on your white-browed little head!..\"",
+      "The badger believed the wolf's oaths and was taken in by the deceit. Slowly he opened the little door a crack. The wolf instantly, snap!, pounced and seized him. Delighted with his luck, the wolf said to the badger:",
+      "\"Well, now I will surely strip your fat little ribs, now I will surely gnaw your white-browed little head!\"",
+      "Then the badger, clamped in the wolf's jaws, said:",
+      "\"Wolf, you will eat me anyway, I know that myself. But first say 'Bismillah,' and right after that shout 'khaara!', and only then begin to eat me.\"",
+      "No sooner had the wolf opened his jaws to shout \"khaara!\" than the badger slipped out of his fangs and darted straight into his burrow. Swiftly slamming the door and locking himself in, the badger shouted to the wolf:",
+      "\"Well, you did not manage to strip my fat little ribs, you did not manage to gnaw my white-browed little head! Take that!\"",
+      "\"Oh, may I fall through the ground!\" said the wolf. \"Why on earth did I say 'khaara'? I should have said 'shinara'!\"",
+      "And so the wolf was left with nothing.",
+      "In vexation he circled the entrance of a mouse hole, turned around and went back into the forest, having failed to outwit the clever badger."
+    ]
+  },
+  "en_from_ru": true
 }

@@ -1,53 +1,53 @@
 {
- "id": "c115_04",
- "kind": "prose",
- "parent": "c115",
- "summary_only": true,
- "ru_full": true,
- "en_full": true,
- "title": {
-  "ce": "ХӀИЛЛАНЕ ЦХЬОГАЛ",
-  "ru": "Хитрая лиса",
-  "en": "The Cunning Fox"
- },
- "paras": {
-  "ce": [
-   "Цхьана заманчохь мацалла хӀун дийр ду а ца хууш дисина цхьогал.\n\nЛелаш цунна дагадеъна, дера деза ша нелаца гергарло таса, аьлла. Нал Ӏеха а йина, жимма хан а ялийтина, юур ма ю ша, аьлла ойла йина, цхьогал нал йолчу дахана.\n\n- Дера, нал, хӀинца юучуьнца хала а ду, вайшиъ цхьаьний хьажа деза кхача лаха, хьо реза елахь? - аьлла цхьогала.\n\nЦхьогал хӀиллане ду, кхуьнца доттагӀалла тасар зене а дац, аьлла дагадеанчу нело:\n\n- Иза бакъ ду. Цхьаний лаха реза ю ша кхача! - аьлла.\n\nИштта и барт а бина, цхьаьний шаьшинна кхача а лохуш, йолаелла наллий, цхьогаллий. Лелаш, хан яьлча, цкъа цхьогало аьлла неле:\n\n- Вайшиъ иштта леларх дика кхача ца нисло вайшиина. Дера еза вайшиъ юьрта а яхана, цигахь котам-кӀорни керадогӀийла хьажа.\n\nДӀайоьдуш и шиъ нисъелла уьшал тӀе.\n\n- Кху ишалх дихьа далалуррий техьа вайша, - аьлла нело.\n\n- Ас баькх-баьккхинчхула ког а боккхуш схьайола, - хьехардина хӀиллане цхьогало, хӀара хӀокху чохь а йиситина, юур ю ша бохуш йолу.\n\nЦхьогало баьккхинчу ког а боккхуш, йогӀуш йолу нал, цхьаьна меттахь чуйоьжна.-\n\nХӀинца-м кара еара хьо, - аьлла, тӀехьа а даьлла, цхьогал нал яа доладелла.\n\nХӀара ша яа долла аьлла дагадеанчу нело аьлла:\n\n- Цхьогал, хьо со яа доллий хиира суна. Цкъа со яа хьо йолаялале суна хьо гайта хьалха долахьа.\n\nЦхьогал хьалха а даийтина, цунна кӀомсар тухур ю ша аьлла, дагадеана цунна. И хиинчу хӀилланечу цхьогало аьлла:\n\n- Делахь, нал, хьалха дола ма алахь соьга. Кхузахь доллушехь эхь хеташ доллу хьуна со."
-  ],
-  "ru": [
-   "В одно время лиса оказалась в таком положении, что от лютого голода не знала, что и делать.",
-   "Блуждая по лесу, она подумала: «А не завязать ли мне дружбу с диким кабаном? Обману его, вотресь в доверие, выжду удобный момент, да и съем». С этими мыслями лиса отправилась к кабану.",
-   "— Послушай, кабан, нынче с пропитанием туго. Давай держаться вместе и сообща искать еду, если ты не против? — предложила лиса.",
-   "Кабан подумал, что лиса — тварь смышленая и дружба с ней не принесет вреда, а потому ответил:",
-   "— Твоя правда. Я согласен искать пропитание вместе!",
-   "Заключив уговор, кабан с лисой отправились на поиски еды. Спустя время лиса говорит кабану:",
-   "— Сколько мы ни бродим по лесу, ничего путного не находим. Давай наведаемся к человеческому жилью, может, там удастся раздобыть какую-нибудь курочку или цыпленка.",
-   "По дороге они вышли к топкому болоту.",
-   "— Сможем ли мы перейти через эту трясину? — засомневался кабан.",
-   "— Ты ступай строго след в след за мной, куда я колено ставлю, туда и ты ступай, — напутствовала хитрая лиса, задумавшая засадить кабана в болото и съесть его.",
-   "Кабан пошел за ней, ступая след в след, но в одном месте трясина оказалась глубокой, и огромный кабан увяз в грязи по самое брюхо.",
-   "— Ну вот ты и попался! — обрадовалась лиса, зашла сзади и принялась преспокойно пожирать кабана.",
-   "Кабан, поняв, что лиса предала его и собирается съесть, взмолился: \"Лиса, я вижу, ты решила меня съесть. Но перед тем как начать трапезу, сделай милость, обойди меня и покажись мне спереди\".",
-   "Кабан задумал улучить момент, когда лиса выйдет вперед, и полоснуть её своими острыми клыками. Но хитрая лиса разгадала его умысел и ответила:",
-   "— Ну уж нет, кабан, не проси меня выходить вперед. Мне и здесь, сзади, как-то совестно перед тобой."
-  ],
-  "en": [
-   "At one time the fox found herself in such a position that, from fierce hunger, she did not know what to do.",
-   "Wandering through the forest, she thought: \"Why not make friends with the wild boar? I will deceive him, win his trust, wait for a convenient moment, and eat him.\" With these thoughts the fox went to the boar.",
-   "\"Listen, boar, food is scarce these days. Let us stick together and look for food together, if you do not mind,\" the fox suggested.",
-   "The boar thought that the fox was a clever creature and that friendship with her would do no harm, and so he answered:",
-   "\"You are right. I agree to look for food together!\"",
-   "Having made the agreement, the boar and the fox set off in search of food. After a while the fox said to the boar:",
-   "\"However much we wander through the forest, we find nothing worthwhile. Let us visit the human dwellings, perhaps we can get hold of some hen or chick there.\"",
-   "On the way they came to a boggy marsh.",
-   "\"Will we be able to cross this quagmire?\" the boar wondered doubtfully.",
-   "\"You step exactly in my footprints, wherever I put my knee, there you step too,\" the cunning fox instructed, planning to trap the boar in the marsh and eat him.",
-   "The boar followed her, stepping in her tracks, but in one place the mire turned out to be deep, and the huge boar sank in the mud right up to his belly.",
-   "\"Well, now you are caught!\" the fox rejoiced, went around behind him and began to calmly devour the boar.",
-   "The boar, understanding that the fox had betrayed him and was going to eat him, begged: \"Fox, I see you have decided to eat me. But before you begin your meal, do me the favour of walking around me and showing yourself to me from the front.\"",
-   "The boar planned to seize the moment when the fox came to the front and slash her with his sharp tusks. But the cunning fox saw through his intention and answered:",
-   "\"Oh no, boar, do not ask me to come to the front. Even here, behind you, I feel somehow ashamed before you.\""
-  ]
- },
- "en_from_ru": true
+  "id": "c115_04",
+  "kind": "prose",
+  "parent": "c115",
+  "summary_only": true,
+  "ru_full": true,
+  "en_full": true,
+  "title": {
+    "ce": "ХӀИЛЛАНЕ ЦХЬОГАЛ",
+    "ru": "Хитрая лиса",
+    "en": "The Cunning Fox"
+  },
+  "paras": {
+    "ce": [
+      "Цхьана заманчохь мацалла хӀун дийр ду а ца хууш дисина цхьогал.\n\nЛелаш цунна дагадеъна, дера деза ша нелаца гергарло таса, аьлла. Нал Ӏеха а йина, жимма хан а ялийтина, юур ма ю ша, аьлла ойла йина, цхьогал нал йолчу дахана.\n\n- Дера, нал, хӀинца юучуьнца хала а ду, вайшиъ цхьаьний хьажа деза кхача лаха, хьо реза елахь? - аьлла цхьогала.\n\nЦхьогал хӀиллане ду, кхуьнца доттагӀалла тасар зене а дац, аьлла дагадеанчу нело:\n\n- Иза бакъ ду. Цхьаний лаха реза ю ша кхача! - аьлла.\n\nИштта и барт а бина, цхьаьний шаьшинна кхача а лохуш, йолаелла наллий, цхьогаллий. Лелаш, хан яьлча, цкъа цхьогало аьлла неле:\n\n- Вайшиъ иштта леларх дика кхача ца нисло вайшиина. Дера еза вайшиъ юьрта а яхана, цигахь котам-кӀорни керадогӀийла хьажа.\n\nДӀайоьдуш и шиъ нисъелла уьшал тӀе.\n\n- Кху ишалх дихьа далалуррий техьа вайша, - аьлла нело.\n\n- Ас баькх-баьккхинчхула ког а боккхуш схьайола, - хьехардина хӀиллане цхьогало, хӀара хӀокху чохь а йиситина, юур ю ша бохуш йолу.\n\nЦхьогало баьккхинчу ког а боккхуш, йогӀуш йолу нал, цхьаьна меттахь чуйоьжна.-\n\nХӀинца-м кара еара хьо, - аьлла, тӀехьа а даьлла, цхьогал нал яа доладелла.\n\nХӀара ша яа долла аьлла дагадеанчу нело аьлла:\n\n- Цхьогал, хьо со яа доллий хиира суна. Цкъа со яа хьо йолаялале суна хьо гайта хьалха долахьа.\n\nЦхьогал хьалха а даийтина, цунна кӀомсар тухур ю ша аьлла, дагадеана цунна. И хиинчу хӀилланечу цхьогало аьлла:\n\n- Делахь, нал, хьалха дола ма алахь соьга. Кхузахь доллушехь эхь хеташ доллу хьуна со."
+    ],
+    "ru": [
+      "В одно время лиса оказалась в таком положении, что от лютого голода не знала, что и делать.",
+      "Блуждая по лесу, она подумала: «А не завязать ли мне дружбу с диким кабаном? Обману его, втереться в доверие, выжду удобный момент, да и съем». С этими мыслями лиса отправилась к кабану.",
+      "— Послушай, кабан, нынче с пропитанием туго. Давай держаться вместе и сообща искать еду, если ты не против? — предложила лиса.",
+      "Кабан подумал, что лиса — тварь смышленая и дружба с ней не принесет вреда, а потому ответил:",
+      "— Твоя правда. Я согласен искать пропитание вместе!",
+      "Заключив уговор, кабан с лисой отправились на поиски еды. Спустя время лиса говорит кабану:",
+      "— Сколько мы ни бродим по лесу, ничего путного не находим. Давай наведаемся к человеческому жилью, может, там удастся раздобыть какую-нибудь курочку или цыпленка.",
+      "По дороге они вышли к топкому месту, похожему на болото.",
+      "— Сможем ли мы перейти через эту трясину? — засомневался кабан.",
+      "— Ступай за мной след в след: куда я ступлю, туда и ты ступай, — напутствовала хитрая лиса, задумавшая засадить кабана в болото и съесть его.",
+      "Кабан пошел за ней, ступая след в след, но в одном месте трясина оказалась глубокой, и кабан увяз в трясине по самое брюхо.",
+      "— Ну вот ты и попался! — обрадовалась лиса, зашла сзади и принялась спокойно пожирать кабана.",
+      "Кабан, поняв, что лиса предала его и собирается съесть, взмолился: \"Лиса, я вижу, ты решила меня съесть. Но перед тем как начать трапезу, сделай милость, обойди меня и покажись мне спереди\".",
+      "Кабан задумал улучить момент, когда лиса выйдет вперед, и полоснуть её своими острыми клыками. Но хитрая лиса разгадала его умысел и ответила:",
+      "— Ну уж нет, кабан, не проси меня выходить вперед. Мне и здесь, сзади, как-то совестно перед тобой."
+    ],
+    "en": [
+      "At one time the fox found herself in such a position that, from fierce hunger, she did not know what to do.",
+      "Wandering through the forest, she thought: \"Why not make friends with the wild boar? I will deceive him, win his trust, wait for a convenient moment, and eat him.\" With these thoughts the fox went to the boar.",
+      "\"Listen, boar, food is scarce these days. Let us stick together and look for food together, if you do not mind,\" the fox suggested.",
+      "The boar thought that the fox was a clever creature and that friendship with her would do no harm, and so he answered:",
+      "\"You are right. I agree to look for food together!\"",
+      "Having made the agreement, the boar and the fox set off in search of food. After a while the fox said to the boar:",
+      "\"However much we wander through the forest, we find nothing worthwhile. Let us visit the human dwellings, perhaps we can get hold of some hen or chick there.\"",
+      "On the way they came to a boggy marsh.",
+      "\"Will we be able to cross this quagmire?\" the boar wondered doubtfully.",
+      "\"You step exactly in my footprints, wherever I put my knee, there you step too,\" the cunning fox instructed, planning to trap the boar in the marsh and eat him.",
+      "The boar followed her, stepping in her tracks, but in one place the mire turned out to be deep, and the huge boar sank in the mud right up to his belly.",
+      "\"Well, now you are caught!\" the fox rejoiced, went around behind him and began to calmly devour the boar.",
+      "The boar, understanding that the fox had betrayed him and was going to eat him, begged: \"Fox, I see you have decided to eat me. But before you begin your meal, do me the favour of walking around me and showing yourself to me from the front.\"",
+      "The boar planned to seize the moment when the fox came to the front and slash her with his sharp tusks. But the cunning fox saw through his intention and answered:",
+      "\"Oh no, boar, do not ask me to come to the front. Even here, behind you, I feel somehow ashamed before you.\""
+    ]
+  },
+  "en_from_ru": true
 }

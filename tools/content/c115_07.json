@@ -1,47 +1,47 @@
 {
- "id": "c115_07",
- "kind": "prose",
- "parent": "c115",
- "summary_only": true,
- "ru_full": true,
- "en_full": true,
- "title": {
-  "ce": "ТЕШНАБЕХК",
-  "ru": "Предательство",
-  "en": "Betrayal"
- },
- "paras": {
-  "ce": [
-   "Едда йогӀуш хилла меца борз. Цхьана а меттахь юург ца карош схьайогӀуш йолчу цунна хьуьна юккъехула болчу новкьа варда дӀаяхана лар гина. Цу лораца гена ялале юучу хӀуманан хьожа кхетта цунна. Барзана карийра йоккха горга сискал. И дӀакхалла цо бага гӀаттошехь, мохь хезна цунна.\n\n- Ваша, ларлолахь, - аьлла. ДӀахьаьжча, цунна гина тӀедедда догӀу цхьогал.\n\n- ХӀун боху ахьа, йиша? - хьаттина барзо.\n\n- Цу сискалх дӀовш тоьхна хила мега. Хьо ларьян бохура аса-м.\n\nОйла йина барзо.\n\n- Ткъа аса хӀун дан деза кхунна?\n\n- Хаац, - аьлла жоп делла цхьогало, - сайн вешина бохам ца хилийта, и яа а йиина, яла а реза ю-кх со, хьо реза елахь.\n\nБарзо жоп делла:\n\n- Дика ду, дӀаяа.\n\nЦхьогало йиина дийнна сискал. Ехха Ӏийна борз, цхьогална хӀун хуьлу хьоьжуш. Амма цунна хӀумма а ца хилла.\n\nИштта борз лейина цхьогало, шена сискал а йиина."
-  ],
-  "ru": [
-   "Бежал по лесу голодный волк. Нигде не находя себе пропитания, он вышел на лесную тропу и заметил глубокий след от проехавшей повозки. Пойдя по этому следу, он вскоре почуял аппетитный запах еды. Вскоре волк обнаружил лежащий на земле большой круглый кукурузный чурек (сискал). Только он разинул пасть, чтобы проглотить его, как до его слуха донесся крик:",
-   "— Брат, поберегись!",
-   "Оглянулся волк и видит подбегающую лису.",
-   "— Что ты такое говоришь, сестра? — спросил волк.",
-   "— Да ведь этот чурек может быть отравлен! Я просто хотела уберечь тебя от беды.",
-   "Задумался волк:",
-   "— И что же мне теперь делать с этим чуреком?",
-   "— Не знаю, — ответила лиса, — но ради того, чтобы уберечь своего брата от верной гибели, я готова сама съесть его и умереть, если ты позволишь.",
-   "Волк ответил:",
-   "— Ну ладно, ешь.",
-   "Лиса тут же подчистую слопала весь чурек. Долго сидел волк, дожидаясь, когда лисе станет плохо. Но с ней ничего дурного не случилось.",
-   "Вот так лиса обманула волка и сама съела весь чурек."
-  ],
-  "en": [
-   "A hungry wolf was running through the forest. Finding no food anywhere, he came out onto a forest track and noticed a deep rut left by a passing cart. Following this rut, he soon caught the appetising smell of food. Soon the wolf discovered a big round maize churek (siskal) lying on the ground. He had only just opened his jaws to swallow it when a cry reached his ears:",
-   "\"Brother, beware!\"",
-   "The wolf looked round and saw the fox running up.",
-   "\"What are you saying, sister?\" asked the wolf.",
-   "\"Why, this churek may be poisoned! I just wanted to keep you from harm.\"",
-   "The wolf pondered:",
-   "\"And what am I to do with this churek now?\"",
-   "\"I do not know,\" answered the fox, \"but to save my brother from certain death, I am ready to eat it myself and die, if you allow it.\"",
-   "The wolf answered:",
-   "\"Well, all right, eat.\"",
-   "The fox at once gobbled up the whole churek, every crumb. The wolf sat for a long time, waiting for the fox to feel ill. But nothing bad happened to her.",
-   "And so the fox deceived the wolf and ate the whole churek herself."
-  ]
- },
- "en_from_ru": true
+  "id": "c115_07",
+  "kind": "prose",
+  "parent": "c115",
+  "summary_only": true,
+  "ru_full": true,
+  "en_full": true,
+  "title": {
+    "ce": "ТЕШНАБЕХК",
+    "ru": "Предательство",
+    "en": "Betrayal"
+  },
+  "paras": {
+    "ce": [
+      "Едда йогӀуш хилла меца борз. Цхьана а меттахь юург ца карош схьайогӀуш йолчу цунна хьуьна юккъехула болчу новкьа варда дӀаяхана лар гина. Цу лораца гена ялале юучу хӀуманан хьожа кхетта цунна. Барзана карийра йоккха горга сискал. И дӀакхалла цо бага гӀаттошехь, мохь хезна цунна.\n\n- Ваша, ларлолахь, - аьлла. ДӀахьаьжча, цунна гина тӀедедда догӀу цхьогал.\n\n- ХӀун боху ахьа, йиша? - хьаттина барзо.\n\n- Цу сискалх дӀовш тоьхна хила мега. Хьо ларьян бохура аса-м.\n\nОйла йина барзо.\n\n- Ткъа аса хӀун дан деза кхунна?\n\n- Хаац, - аьлла жоп делла цхьогало, - сайн вешина бохам ца хилийта, и яа а йиина, яла а реза ю-кх со, хьо реза елахь.\n\nБарзо жоп делла:\n\n- Дика ду, дӀаяа.\n\nЦхьогало йиина дийнна сискал. Ехха Ӏийна борз, цхьогална хӀун хуьлу хьоьжуш. Амма цунна хӀумма а ца хилла.\n\nИштта борз лейина цхьогало, шена сискал а йиина."
+    ],
+    "ru": [
+      "По лесу бежал голодный волк. Не найдя нигде еды, он вышел на лесную тропу и заметил глубокую колею от повозки. Пойдя по ней, вскоре он почуял аппетитный запах. На земле лежал большой круглый кукурузный чурек (сискал). Волк уже разинул пасть, чтобы проглотить его, как вдруг услышал крик:",
+      "— Брат, поберегись!",
+      "Оглянулся волк и видит подбегающую лису.",
+      "— Что ты такое говоришь, сестра? — спросил волк.",
+      "— Да ведь этот чурек может быть отравлен! Я просто хотела уберечь тебя от беды.",
+      "Задумался волк:",
+      "— И что же мне теперь делать с этим чуреком?",
+      "— Не знаю, — ответила лиса, — но ради того, чтобы уберечь своего брата от верной гибели, я готова сама съесть его и умереть, если ты позволишь.",
+      "Волк ответил:",
+      "— Ну ладно, ешь.",
+      "Лиса тут же съела весь чурек до последней крошки. Волк долго ждал, надеясь, что лисе станет плохо. Но с ней ничего дурного не случилось.",
+      "Вот так лиса обманула волка и сама съела весь чурек."
+    ],
+    "en": [
+      "A hungry wolf was running through the forest. Finding no food anywhere, he came out onto a forest track and noticed a deep rut left by a passing cart. Following this rut, he soon caught the appetising smell of food. Soon the wolf discovered a big round maize churek (siskal) lying on the ground. He had only just opened his jaws to swallow it when a cry reached his ears:",
+      "\"Brother, beware!\"",
+      "The wolf looked round and saw the fox running up.",
+      "\"What are you saying, sister?\" asked the wolf.",
+      "\"Why, this churek may be poisoned! I just wanted to keep you from harm.\"",
+      "The wolf pondered:",
+      "\"And what am I to do with this churek now?\"",
+      "\"I do not know,\" answered the fox, \"but to save my brother from certain death, I am ready to eat it myself and die, if you allow it.\"",
+      "The wolf answered:",
+      "\"Well, all right, eat.\"",
+      "The fox at once gobbled up the whole churek, every crumb. The wolf sat for a long time, waiting for the fox to feel ill. But nothing bad happened to her.",
+      "And so the fox deceived the wolf and ate the whole churek herself."
+    ]
+  },
+  "en_from_ru": true
 }
