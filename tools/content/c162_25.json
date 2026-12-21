@@ -1,28 +1,28 @@
 {
- "id": "c162_25",
- "kind": "prose",
- "parent": "c162",
- "summary_only": true,
- "ru_full": true,
- "en_full": true,
- "title": {
-  "ce": "ВОРХӀ ВЕШИН ЙИШИН ЭКЪА",
-  "ru": "Плита семеро братьев и их сестры",
-  "en": "The Slab of the Seven Brothers and Their Sister"
- },
- "paras": {
-  "ce": [
-   "Тазбичахь цхьана ламанан басахь хӀинца а лаьтташ цхьа бӀов ю. Иза ворхӀ вашас йоьттина олуш ду. И бӀов лаьтташ йолчу меттигехь Ӏуьллуш боккха тӀулг бу. Наха дуьйцу хьалхалера заманчохь и бӀов юттуш йолчу хенахь и тӀулг ворхӀ вешин йишас цхьана куьйга биллина баьхьана бохуш, и бӀов юттучу вежаршна яа хӀума тӀе а йиллина.",
-   "Цу хьалхалерачу заманахь адамаш даккхий догӀмаш долуш хилла. ХӀинца и экъа масех стаге а хьалаайлур яц."
-  ],
-  "ru": [
-   "В Тазбичи на склоне одной горы до сих пор стоит башня. Говорят, ее построили семеро братьев. Там, где стоит эта башня, лежит большой камень. Люди рассказывают, что в прежние времена при строительстве этой башни сестра семерых братьев одной рукой положила этот камень, принеся на нем еду братьям, строившим башню.",
-   "В те древние времена у людей были большие тела. Теперь эту плиту не поднимут и несколько человек."
-  ],
-  "en": [
-   "In Tazbichi on the slope of a mountain a tower still stands. They say it was built by seven brothers. Where this tower stands lies a big stone. People tell that in former times, during the building of this tower, the sister of the seven brothers laid down this stone with one hand, having brought food on it to her brothers who were building the tower.",
-   "In those ancient times people had large bodies. Now even several people could not lift this slab."
-  ]
- },
- "en_from_ru": true
+  "id": "c162_25",
+  "kind": "prose",
+  "parent": "c162",
+  "summary_only": true,
+  "ru_full": true,
+  "en_full": true,
+  "title": {
+    "ce": "ВОРХӀ ВЕШИН ЙИШИН ЭКЪА",
+    "ru": "Плита семерых братьев и их сестры",
+    "en": "The Slab of the Seven Brothers and Their Sister"
+  },
+  "paras": {
+    "ce": [
+      "Тазбичахь цхьана ламанан басахь хӀинца а лаьтташ цхьа бӀов ю. Иза ворхӀ вашас йоьттина олуш ду. И бӀов лаьтташ йолчу меттигехь Ӏуьллуш боккха тӀулг бу. Наха дуьйцу хьалхалера заманчохь и бӀов юттуш йолчу хенахь и тӀулг ворхӀ вешин йишас цхьана куьйга биллина баьхьана бохуш, и бӀов юттучу вежаршна яа хӀума тӀе а йиллина.",
+      "Цу хьалхалерачу заманахь адамаш даккхий догӀмаш долуш хилла. ХӀинца и экъа масех стаге а хьалаайлур яц."
+    ],
+    "ru": [
+      "В Тазбичи на склоне одной горы до сих пор стоит башня. Говорят, ее построили семеро братьев. Там, где стоит эта башня, лежит большой камень. Люди рассказывают, что в прежние времена при строительстве этой башни сестра семерых братьев одной рукой установила этот камень и поставила на него еду для братьев, строившим башню.",
+      "В те древние времена у людей были большие тела. Теперь эту плиту не поднимут и несколько человек."
+    ],
+    "en": [
+      "In Tazbichi on the slope of a mountain a tower still stands. They say it was built by seven brothers. Where this tower stands lies a big stone. People tell that in former times, during the building of this tower, the sister of the seven brothers laid down this stone with one hand, having brought food on it to her brothers who were building the tower.",
+      "In those ancient times people had large bodies. Now even several people could not lift this slab."
+    ]
+  },
+  "en_from_ru": true
 }

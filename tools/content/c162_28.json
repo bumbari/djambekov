@@ -1,31 +1,31 @@
 {
- "id": "c162_28",
- "kind": "prose",
- "parent": "c162",
- "summary_only": true,
- "ru_full": true,
- "en_full": true,
- "title": {
-  "ce": "ЖОЬЖАХАТ-ӀИН",
-  "ru": "Адское ущелье",
-  "en": "The Hell Gorge"
- },
- "paras": {
-  "ce": [
-   "Лаха-Варанда юьртана Къилбаседехьа ду Жоьжахат-Ӏин олуш цхьа Ӏин. Дийцарехь, цу Ӏинчухула хьалабевлла Лаха-Варандахула, Лакха-Варандахула Шуьйта бахана паччахьан салтий.",
-   "Батакъин (Шемалан цхьа наиб) тӀемалой хилла паччахьан эскар Жоьжахата Ӏинчухула хьала ца далийтуш, и Ӏин лардеш. И тӀамца схьадаккха гӀортарх кхин гӀуллакх хила а ца тигна, паччахьан эскарийн хьаькамаша деши диллина Батакъина шаьш маьрша Шуьйта дӀадахийтахь. Батакъас хӀилла дин царна. Деши схьа а эцна, цо хьаладовлийтана паччахьан эскарш. Лаха-Варандахула чекх а девла, Лаха-Варанданий, Лакха-Варанданий юккъехь йолчу хьуьна юккъе дирзича (хӀетахь и чӀогӀа юькъа хьун хилла), шайн герзаш охьа а дехкина, хьаннаш хедош, некъ баккха хӀиттина салтий. Шаьш хьаькхна хьун чалхашка охьаюьллуш хилла цара. Цунах яьлла ю Чалхи-тӀе аьлла оцу меттиган хӀинца йоккхуш йолу цӀе.",
-   "ТӀаккха и салтий иштта некъ боккхуш бахкош, цӀеххьана тӀелеттачу Батакъин тӀемалоша уьш хӀаллакбина."
-  ],
-  "ru": [
-   "К северу от села Нижняя Варанда есть ущелье под названием Адское ущелье. По рассказам, через это ущелье поднимались царские солдаты, шедшие через Нижнюю Варанду и Верхнюю Варанду в Шатой.",
-   "Воины Батако (одного из наибов Шамиля) охраняли это ущелье, не давая царскому войску подняться через него. Поскольку силой взять его не удавалось, начальник царских войск предложил Батако золото, если тот пропустит их к Шатою. Батако пошел на хитрость. Забрав золото, он пропустил царское войско. Пройдя через Нижнюю Варанду, когда они вошли в лес между Нижней и Верхней Варандой (в то время это был очень густой лес), солдаты сложили оружие и стали рубить лес, прокладывая дорогу. Срубленный лес они укладывали в бурелом. Отсюда и пошло название Чалхи-тье (По бурелому), закрепившееся за этим местом.",
-   "И пока солдаты прокладывали так дорогу, внезапно напавшие воины Батако истребили их."
-  ],
-  "en": [
-   "To the north of the village of Lower Varanda there is a gorge called the Hell Gorge. According to the stories, the tsarist soldiers who were going through Lower Varanda and Upper Varanda to Shatoy climbed through this gorge.",
-   "The warriors of Batako (one of Shamil's naibs) guarded this gorge, not letting the tsarist army climb through it. Since it could not be taken by force, the commander of the tsarist troops offered Batako gold if he would let them through to Shatoy. Batako resorted to a trick. Taking the gold, he let the tsarist army through. Passing through Lower Varanda, when they entered the forest between Lower and Upper Varanda (at that time a very dense forest), the soldiers laid down their arms and began to cut down the forest, making a road. The felled trees they laid in a windfall. Hence the name Chalkhi-tye (Through the Windfall), which has stuck to this place.",
-   "And while the soldiers were making the road like that, Batako's warriors, attacking suddenly, destroyed them."
-  ]
- },
- "en_from_ru": true
+  "id": "c162_28",
+  "kind": "prose",
+  "parent": "c162",
+  "summary_only": true,
+  "ru_full": true,
+  "en_full": true,
+  "title": {
+    "ce": "ЖОЬЖАХАТ-ӀИН",
+    "ru": "Адское ущелье",
+    "en": "The Hell Gorge"
+  },
+  "paras": {
+    "ce": [
+      "Лаха-Варанда юьртана Къилбаседехьа ду Жоьжахат-Ӏин олуш цхьа Ӏин. Дийцарехь, цу Ӏинчухула хьалабевлла Лаха-Варандахула, Лакха-Варандахула Шуьйта бахана паччахьан салтий.",
+      "Батакъин (Шемалан цхьа наиб) тӀемалой хилла паччахьан эскар Жоьжахата Ӏинчухула хьала ца далийтуш, и Ӏин лардеш. И тӀамца схьадаккха гӀортарх кхин гӀуллакх хила а ца тигна, паччахьан эскарийн хьаькамаша деши диллина Батакъина шаьш маьрша Шуьйта дӀадахийтахь. Батакъас хӀилла дин царна. Деши схьа а эцна, цо хьаладовлийтана паччахьан эскарш. Лаха-Варандахула чекх а девла, Лаха-Варанданий, Лакха-Варанданий юккъехь йолчу хьуьна юккъе дирзича (хӀетахь и чӀогӀа юькъа хьун хилла), шайн герзаш охьа а дехкина, хьаннаш хедош, некъ баккха хӀиттина салтий. Шаьш хьаькхна хьун чалхашка охьаюьллуш хилла цара. Цунах яьлла ю Чалхи-тӀе аьлла оцу меттиган хӀинца йоккхуш йолу цӀе.",
+      "ТӀаккха и салтий иштта некъ боккхуш бахкош, цӀеххьана тӀелеттачу Батакъин тӀемалоша уьш хӀаллакбина."
+    ],
+    "ru": [
+      "К северу от села Нижняя Варанда есть ущелье под названием Адское ущелье. По рассказам, через это ущелье поднимались царские солдаты, шедшие через Нижнюю Варанду и Верхнюю Варанду в Шатой.",
+      "Воины Батако (одного из наибов Шамиля) охраняли это ущелье, не давая царскому войску подняться через него. Поскольку силой взять его не удавалось, начальник царских войск предложил Батако золото, если тот пропустит их к Шатою. Батако пошел на хитрость. Забрав золото, он пропустил царское войско. Пройдя через Нижнюю Варанду, когда они вошли в лес между Нижней и Верхней Варандой (в то время это был очень густой лес), солдаты сложили оружие и стали рубить лес, прокладывая дорогу. Срубленные деревья и ветви они складывали в стороне, образуя завалы. Отсюда и пошло название Чалхи-тье (По бурелому), закрепившееся за этим местом.",
+      "И пока солдаты прокладывали так дорогу, внезапно напавшие воины Батако истребили их."
+    ],
+    "en": [
+      "To the north of the village of Lower Varanda there is a gorge called the Hell Gorge. According to the stories, the tsarist soldiers who were going through Lower Varanda and Upper Varanda to Shatoy climbed through this gorge.",
+      "The warriors of Batako (one of Shamil's naibs) guarded this gorge, not letting the tsarist army climb through it. Since it could not be taken by force, the commander of the tsarist troops offered Batako gold if he would let them through to Shatoy. Batako resorted to a trick. Taking the gold, he let the tsarist army through. Passing through Lower Varanda, when they entered the forest between Lower and Upper Varanda (at that time a very dense forest), the soldiers laid down their arms and began to cut down the forest, making a road. The felled trees they laid in a windfall. Hence the name Chalkhi-tye (Through the Windfall), which has stuck to this place.",
+      "And while the soldiers were making the road like that, Batako's warriors, attacking suddenly, destroyed them."
+    ]
+  },
+  "en_from_ru": true
 }

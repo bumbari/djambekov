@@ -1,31 +1,31 @@
 {
- "id": "c162_26",
- "kind": "prose",
- "parent": "c162",
- "summary_only": true,
- "ru_full": true,
- "en_full": true,
- "title": {
-  "ce": "КУРЧАЛОЙ-ЭВЛАН ЦӀЕ МИЧАРА ЯЬЛЛА",
-  "ru": "Откуда пошло название села курчалой",
-  "en": "How the Village of Kurchaloy Got Its Name"
- },
- "paras": {
-  "ce": [
-   "Чилла цӀе йолуш цхьа нус хилла цхьана нехан. Хаза а, кура а хилла иза. Цуьнан марзахой моз лелош, накхармозий Ӏалашдеш хилла. Цара шайгахь токхо йолчу хенахь, хама ца беш, цхьа накх дӀакхоьссина. Кху несо иза схьаэцна.",
-   "Цул тӀаьхьа хан яьлла. Мацалла хӀоьттина бах. ТӀаккха цу несо шена карийна мазах буьззина болу накх схьаэцна. Уьш цу мацаллех бевлла, и моз бахьна долуш.",
-   "Иштта сий хуьлуш, дӀахӀоьттина иза шен марзошна юккъехь. Цунах олуш хилла Кура Чилла. Цигара схьаяьлла ю бах и Курчалой боху эвлан цӀе."
-  ],
-  "ru": [
-   "Жила-была одна сноха по имени Чилла. Была она красивой и гордой. Ее свекры занимались пчеловодством и берегли пчел. Когда у них было изобилие, они, не ценя того, выбросили один сот. Эта сноха подобрала его.",
-   "Прошло время. Настал голод. И тогда эта сноха достала найденный сот, полный меда. Из-за этого меда они спаслись от голода.",
-   "Так она снискала уважение среди своих свекров. Ее стали звать Кура Чилла (Гордая Чилла). Говорят, отсюда и пошло название села Курчалой."
-  ],
-  "en": [
-   "There once lived a daughter-in-law named Chilla. She was beautiful and proud. Her parents-in-law kept bees and cherished the bees. When they had abundance, not valuing it, they threw out one honeycomb. This daughter-in-law picked it up.",
-   "Time passed. A famine came. And then this daughter-in-law brought out the honeycomb she had found, full of honey. Thanks to this honey they were saved from hunger.",
-   "So she won respect among her in-laws. They began to call her Kura Chilla (Proud Chilla). They say that this is where the name of the village of Kurchaloy comes from."
-  ]
- },
- "en_from_ru": true
+  "id": "c162_26",
+  "kind": "prose",
+  "parent": "c162",
+  "summary_only": true,
+  "ru_full": true,
+  "en_full": true,
+  "title": {
+    "ce": "КУРЧАЛОЙ-ЭВЛАН ЦӀЕ МИЧАРА ЯЬЛЛА",
+    "ru": "Откуда пошло название села Курчалой",
+    "en": "How the Village of Kurchaloy Got Its Name"
+  },
+  "paras": {
+    "ce": [
+      "Чилла цӀе йолуш цхьа нус хилла цхьана нехан. Хаза а, кура а хилла иза. Цуьнан марзахой моз лелош, накхармозий Ӏалашдеш хилла. Цара шайгахь токхо йолчу хенахь, хама ца беш, цхьа накх дӀакхоьссина. Кху несо иза схьаэцна.",
+      "Цул тӀаьхьа хан яьлла. Мацалла хӀоьттина бах. ТӀаккха цу несо шена карийна мазах буьззина болу накх схьаэцна. Уьш цу мацаллех бевлла, и моз бахьна долуш.",
+      "Иштта сий хуьлуш, дӀахӀоьттина иза шен марзошна юккъехь. Цунах олуш хилла Кура Чилла. Цигара схьаяьлла ю бах и Курчалой боху эвлан цӀе."
+    ],
+    "ru": [
+      "Жила-была одна сноха по имени Чилла. Была она красивой и гордой. Ее свекры занимались пчеловодством и берегли пчел. Когда у них было изобилие, они, не ценя того, выбросили один пчелиный сот. Эта сноха подобрала его.",
+      "Прошло время. Настал голод. И тогда эта сноха достала найденный сот, полный меда. Из-за этого меда они спаслись от голода.",
+      "Так она снискала уважение среди своих свекров. Ее стали звать Кура Чилла (Гордая Чилла). Говорят, отсюда и пошло название села Курчалой."
+    ],
+    "en": [
+      "There once lived a daughter-in-law named Chilla. She was beautiful and proud. Her parents-in-law kept bees and cherished the bees. When they had abundance, not valuing it, they threw out one honeycomb. This daughter-in-law picked it up.",
+      "Time passed. A famine came. And then this daughter-in-law brought out the honeycomb she had found, full of honey. Thanks to this honey they were saved from hunger.",
+      "So she won respect among her in-laws. They began to call her Kura Chilla (Proud Chilla). They say that this is where the name of the village of Kurchaloy comes from."
+    ]
+  },
+  "en_from_ru": true
 }

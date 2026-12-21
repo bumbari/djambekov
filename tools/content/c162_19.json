@@ -1,55 +1,55 @@
 {
- "id": "c162_19",
- "kind": "prose",
- "parent": "c162",
- "summary_only": true,
- "ru_full": true,
- "en_full": true,
- "title": {
-  "ce": "САТИЙСАР",
-  "ru": "Ожидание",
-  "en": "Waiting"
- },
- "paras": {
-  "ce": [
-   "Цхьана юьртахь ехаш йолчу цхьана йоӀана тӀехьийзаш цу юьртара бехачу нехан цхьа кӀант хилла. Ткъа хӀара йоӀ гӀийлачу ден-ненан хилла. Ша вехаш хиларе терра, йоӀана даккхий хабарш дуьйцуш хилла кӀанта.",
-   "Цхьана дийнахь юртахь доккха ловзар хилла, цу ловзаргахь йоьӀан тӀехьийзаш волчу кӀанта кхунна уллехь Ӏачу йоӀе сакъера аьлла хабар даитина. Ша лаьттахь ю, стиглахь ю ца хууш Ӏаш хилла йоӀ, шен нийсархошна хьалха юьхьӀаьржа а хӀоьттина.",
-   "Иштта хӀара холчахь Ӏача хенахь, дихьа сонехь Ӏаш волчу цхьана къонахчо тӀе хабар даийтина кхунна. Иза хилла цхьа беркъа хӀума тӀейоьхна, деха Ӏаьржа верта а доьхна. Самукъадаьлла йоӀан.",
-   "Ша халхаволуш ца хилла и къонах, делахь кхечаьрга йоккхуьйтуш хилла. ЙоӀ хелха моссаза йолу, тапча кхуссуш хилла къонахчо. Иштта яьлла дикка хан. Ша куралла йиначу йоӀана оцул сий дан ваьхьнарг мила ву хаа лиинчу вехачу кӀанта аьлла:",
-   "- Ма кхисса и тапчанаш, кхин и кхоьссинчуьнан соьца гӀуллакх хир ду, кхузахь бераш а ду.",
-   "ТӀаккха а йоӀ хелхайолуш къонахчо тапча къоьссина. Хьалаиккхина чухьаьдда вехаш волу кӀант. ГӀовгӀанаш ца езаш волчу къонахчо аьлла:",
-   "- ХӀинца кхуза Ӏедалах стаг кхача мега, цундела со дӀа ца вахча ца волу, хьоьца дерг вайша къастор ду нах боццучохь, гур ву вайша!",
-   "ТӀаккха йоӀанна тӀе а вахана. аьлла цо:",
-   "- Со юха вогӀур ву хьуна, маре ма гӀолахь, со Зеламха ву хьуна Харачуьра.",
-   "Изза дешнаш а аьлла, говра тӀе а хиина, дӀавахана къонах. Ехха лаьттина йоӀ, Ӏадийча санна. Ткъа Зеламха боху цӀе ма-хеззина, бос хийцабелла вехачу кӀентан.",
-   "Дукха хан яьлла цул тӀехьа. БӀе сов шо а кхаьчна цу йоьӀан, кхин маре ца йоьдуш. Ша маре ца яхарх иштта дуьйцу бахара цу йоӀа: оццул юхьӀаьржа хӀоьттина, ша дог доьхна Ӏача минотехь, цо шен кӀайн йина юьхь, цо шен дина сий диц ца луш, иза вогӀа ларвеш Ӏийна ша. Оццул шераш дӀаэхарх, иза вогӀар вац аьлла дага ца деана шена."
-  ],
-  "ru": [
-   "В одном селе жила девушка, за которой ухаживал один юноша из богатой семьи того же села. А сама девушка была из бедной семьи. Из-за своего богатства юноша говорил с девушкой свысока.",
-   "Однажды в селе был большой ловзар, и ухаживавший за ней юноша передал сидевшей рядом с ней девушке весть с предложением поразвлечься. Девушка сидела, не зная, на земле она или на небе, опозоренная перед своими сверстницами.",
-   "Когда она сидела в таком тяжелом положении, один джигит, сидевший в противоположном углу, передал ей весть. Он был одет в скромную одежду и длинную черную бурку. Девушка обрадовалась.",
-   "Сам тот джигит не танцевал, но заставлял танцевать других. Каждый раз, когда девушка выходила танцевать, джигит стрелял из пистолета. Так прошло довольно много времени. Богатый юноша, пожелавший узнать, кто же осмелился так оказать честь девушке, над которой он посмеялся, сказал:",
-   "— Не стреляй из пистолетов, у стрелявшего еще будут со мной дела, тут же дети.",
-   "Но джигит снова выстрелил из пистолета, когда девушка вышла танцевать. Богатый юноша вскочил и подбежал. Джигит, не любивший шума, сказал:",
-   "— Сейчас сюда могут прибыть люди из власти, поэтому мне пора идти, а наше дело мы разберем без свидетелей, еще увидимся!",
-   "Затем он подошел к девушке и сказал:",
-   "— Я еще вернусь за тобой, не выходи замуж, я Зелимхан из Харачоя.",
-   "Сказав эти слова, джигит сел на коня и уехал. Девушка долго стояла, словно завороженная. А богатый юноша изменился в лице, лишь только услышал имя Зелимхана.",
-   "С тех пор прошло много времени. Девушке исполнилось более ста лет, а замуж она так и не вышла. О том, почему она не вышла замуж, девушка рассказывала так: в ту минуту, когда она сидела опечаленная и опозоренная, он сделал ее лицо светлым, не забывая о чести, оказанной им, и она ждала его прихода. Сколько бы лет ни прошло, ей и в голову не приходило, что он не придет."
-  ],
-  "en": [
-   "In one village there lived a girl who was courted by a young man from a rich family of the same village. The girl herself came from a poor family. Because of his wealth the young man spoke to the girl from above.",
-   "One day there was a big lovzar in the village, and the young man who was courting her sent word to the girl sitting next to her proposing to amuse themselves. The girl sat, not knowing whether she was on earth or in heaven, disgraced before her peers.",
-   "While she sat in this hard position, a young horseman sitting in the opposite corner sent her word. He was dressed in modest clothes and a long black felt cloak. The girl was glad.",
-   "The horseman himself did not dance, but made others dance. Every time the girl came out to dance, the horseman fired a pistol. So quite a long time passed. The rich young man, wishing to know who had dared to do such honour to the girl he had mocked, said:",
-   "\"Do not fire pistols; the one who fired will still have business with me, there are children here.\"",
-   "But the horseman fired his pistol again when the girl came out to dance. The rich young man leapt up and ran over. The horseman, who did not like noise, said:",
-   "\"People from the authorities may arrive here any moment, so it is time for me to go, and our business we will settle without witnesses, we will meet again!\"",
-   "Then he went up to the girl and said:",
-   "\"I will come back for you, do not marry, I am Zelimkhan from Kharachoy.\"",
-   "Having said these words, the horseman mounted his horse and rode away. The girl stood for a long time as if spellbound. And the rich young man's face changed as soon as he heard Zelimkhan's name.",
-   "A great deal of time has passed since then. The girl is over a hundred years old, and she never married. Why she did not marry the girl told like this: at the moment when she sat sad and disgraced, he had made her face bright, not forgetting the honour he had shown, and she waited for his coming. However many years passed, it never entered her head that he would not come."
-  ]
- },
- "en_from_ru": true
+  "id": "c162_19",
+  "kind": "prose",
+  "parent": "c162",
+  "summary_only": true,
+  "ru_full": true,
+  "en_full": true,
+  "title": {
+    "ce": "САТИЙСАР",
+    "ru": "Ожидание",
+    "en": "Waiting"
+  },
+  "paras": {
+    "ce": [
+      "Цхьана юьртахь ехаш йолчу цхьана йоӀана тӀехьийзаш цу юьртара бехачу нехан цхьа кӀант хилла. Ткъа хӀара йоӀ гӀийлачу ден-ненан хилла. Ша вехаш хиларе терра, йоӀана даккхий хабарш дуьйцуш хилла кӀанта.",
+      "Цхьана дийнахь юртахь доккха ловзар хилла, цу ловзаргахь йоьӀан тӀехьийзаш волчу кӀанта кхунна уллехь Ӏачу йоӀе сакъера аьлла хабар даитина. Ша лаьттахь ю, стиглахь ю ца хууш Ӏаш хилла йоӀ, шен нийсархошна хьалха юьхьӀаьржа а хӀоьттина.",
+      "Иштта хӀара холчахь Ӏача хенахь, дихьа сонехь Ӏаш волчу цхьана къонахчо тӀе хабар даийтина кхунна. Иза хилла цхьа беркъа хӀума тӀейоьхна, деха Ӏаьржа верта а доьхна. Самукъадаьлла йоӀан.",
+      "Ша халхаволуш ца хилла и къонах, делахь кхечаьрга йоккхуьйтуш хилла. ЙоӀ хелха моссаза йолу, тапча кхуссуш хилла къонахчо. Иштта яьлла дикка хан. Ша куралла йиначу йоӀана оцул сий дан ваьхьнарг мила ву хаа лиинчу вехачу кӀанта аьлла:",
+      "- Ма кхисса и тапчанаш, кхин и кхоьссинчуьнан соьца гӀуллакх хир ду, кхузахь бераш а ду.",
+      "ТӀаккха а йоӀ хелхайолуш къонахчо тапча къоьссина. Хьалаиккхина чухьаьдда вехаш волу кӀант. ГӀовгӀанаш ца езаш волчу къонахчо аьлла:",
+      "- ХӀинца кхуза Ӏедалах стаг кхача мега, цундела со дӀа ца вахча ца волу, хьоьца дерг вайша къастор ду нах боццучохь, гур ву вайша!",
+      "ТӀаккха йоӀанна тӀе а вахана. аьлла цо:",
+      "- Со юха вогӀур ву хьуна, маре ма гӀолахь, со Зеламха ву хьуна Харачуьра.",
+      "Изза дешнаш а аьлла, говра тӀе а хиина, дӀавахана къонах. Ехха лаьттина йоӀ, Ӏадийча санна. Ткъа Зеламха боху цӀе ма-хеззина, бос хийцабелла вехачу кӀентан.",
+      "Дукха хан яьлла цул тӀехьа. БӀе сов шо а кхаьчна цу йоьӀан, кхин маре ца йоьдуш. Ша маре ца яхарх иштта дуьйцу бахара цу йоӀа: оццул юхьӀаьржа хӀоьттина, ша дог доьхна Ӏача минотехь, цо шен кӀайн йина юьхь, цо шен дина сий диц ца луш, иза вогӀа ларвеш Ӏийна ша. Оццул шераш дӀаэхарх, иза вогӀар вац аьлла дага ца деана шена."
+    ],
+    "ru": [
+      "В одном селе жила девушка, за которой ухаживал один юноша из богатой семьи того же села. А сама девушка была из бедной семьи. Из-за своего богатства юноша говорил с девушкой свысока.",
+      "Однажды в селе был большой ловзар, и ухаживавший за ней юноша передал сидевшей рядом с ней девушке весть с предложением поразвлечься. Девушка сидела, не зная, на земле она или на небе, опозоренная перед своими сверстницами.",
+      "Когда она сидела в таком тяжелом положении, один джигит, сидевший в противоположном углу, передал ей весть. Он был одет в скромную одежду и длинную черную бурку. Девушка обрадовалась.",
+      "Сам тот джигит не танцевал, но заставлял танцевать других. Каждый раз, когда девушка выходила танцевать, джигит стрелял из пистолета. Так прошло довольно много времени. Богатый юноша, пожелавший узнать, кто же осмелился так заступиться за девушку, над которой он насмехался, сказал:",
+      "— Не стреляй из пистолетов, у стрелявшего еще будут со мной дела, тут же дети.",
+      "Но джигит снова выстрелил из пистолета, когда девушка вышла танцевать. Богатый юноша вскочил и подбежал. Джигит, не любивший шума, сказал:",
+      "— Сейчас сюда могут прибыть люди из власти, поэтому мне пора идти, а наше дело мы разберем без свидетелей, еще увидимся!",
+      "Затем он подошел к девушке и сказал:",
+      "— Я еще вернусь за тобой, не выходи замуж за другого, я Зелимхан из Харачоя.",
+      "Сказав эти слова, джигит сел на коня и уехал. Девушка долго стояла, словно завороженная. А богатый юноша изменился в лице, лишь только услышал имя Зелимхана.",
+      "С тех пор прошло много времени. Девушке исполнилось более ста лет, а замуж она так и не вышла. О том, почему она не вышла замуж, девушка рассказывала так: в ту минуту, когда она сидела опечаленная и опозоренная, он сделал ее лицо светлым, не забывая о чести, оказанной им, и она ждала его прихода. Сколько бы лет ни прошло, ей и в голову не приходило, что он не придет."
+    ],
+    "en": [
+      "In one village there lived a girl who was courted by a young man from a rich family of the same village. The girl herself came from a poor family. Because of his wealth the young man spoke to the girl from above.",
+      "One day there was a big lovzar in the village, and the young man who was courting her sent word to the girl sitting next to her proposing to amuse themselves. The girl sat, not knowing whether she was on earth or in heaven, disgraced before her peers.",
+      "While she sat in this hard position, a young horseman sitting in the opposite corner sent her word. He was dressed in modest clothes and a long black felt cloak. The girl was glad.",
+      "The horseman himself did not dance, but made others dance. Every time the girl came out to dance, the horseman fired a pistol. So quite a long time passed. The rich young man, wishing to know who had dared to do such honour to the girl he had mocked, said:",
+      "\"Do not fire pistols; the one who fired will still have business with me, there are children here.\"",
+      "But the horseman fired his pistol again when the girl came out to dance. The rich young man leapt up and ran over. The horseman, who did not like noise, said:",
+      "\"People from the authorities may arrive here any moment, so it is time for me to go, and our business we will settle without witnesses, we will meet again!\"",
+      "Then he went up to the girl and said:",
+      "\"I will come back for you, do not marry, I am Zelimkhan from Kharachoy.\"",
+      "Having said these words, the horseman mounted his horse and rode away. The girl stood for a long time as if spellbound. And the rich young man's face changed as soon as he heard Zelimkhan's name.",
+      "A great deal of time has passed since then. The girl is over a hundred years old, and she never married. Why she did not marry the girl told like this: at the moment when she sat sad and disgraced, he had made her face bright, not forgetting the honour he had shown, and she waited for his coming. However many years passed, it never entered her head that he would not come."
+    ]
+  },
+  "en_from_ru": true
 }

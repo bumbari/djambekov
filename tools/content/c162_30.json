@@ -1,31 +1,31 @@
 {
- "id": "c162_30",
- "kind": "prose",
- "parent": "c162",
- "summary_only": true,
- "ru_full": true,
- "en_full": true,
- "title": {
-  "ce": "АКХТАРГАН ГӀАШ",
-  "ru": "Листья тополя",
-  "en": "Poplar Leaves"
- },
- "paras": {
-  "ce": [
-   "Цхьа нах хилла зуда яло бахана, зуда а йолуш волчу стагана. Хиъна зудчунна уьш стенга боьлхуш бу. Лекхачу акхтаргана тӀе а яьлла, уьш богӀий хьоьжуш Ӏаш хилла иза.",
-   "Геннахь уьш богӀуш гинчу зудчунна кийра цӀе яьлла, холчахӀоьттина иза. Кхунах яьллачу цӀаро оцу акхтарган гӀаш лесто долийна.",
-   "Иштта цигара дуьйна схьа лесташ ду боху акхтарган гӀаш. Мох хилча а, ца хилча а, даимана лесташ ду акхтарган гӀаш."
-  ],
-  "ru": [
-   "Ехали люди сватать женщину за человека, у которого уже была жена. Жена узнала, куда они едут. Взобравшись на высокий тополь, она сидела и смотрела, как они едут.",
-   "Увидев их издали, женщина загорелась изнутри и пришла в смятение. Огонь, охвативший ее, заставил дрожать листья этого тополя.",
-   "Говорят, с тех пор и дрожат листья тополя. Есть ветер или нет, листья тополя дрожат всегда."
-  ],
-  "en": [
-   "People were riding to arrange a marriage for a man who already had a wife. The wife learned where they were going. Climbing a tall poplar, she sat and watched them ride.",
-   "Seeing them from afar, the woman burned up inside and was thrown into confusion. The fire that gripped her made the leaves of this poplar tremble.",
-   "They say that is why the leaves of the poplar tremble ever since. Whether there is wind or not, the leaves of the poplar always tremble."
-  ]
- },
- "en_from_ru": true
+  "id": "c162_30",
+  "kind": "prose",
+  "parent": "c162",
+  "summary_only": true,
+  "ru_full": true,
+  "en_full": true,
+  "title": {
+    "ce": "АКХТАРГАН ГӀАШ",
+    "ru": "Листья тополя",
+    "en": "Poplar Leaves"
+  },
+  "paras": {
+    "ce": [
+      "Цхьа нах хилла зуда яло бахана, зуда а йолуш волчу стагана. Хиъна зудчунна уьш стенга боьлхуш бу. Лекхачу акхтаргана тӀе а яьлла, уьш богӀий хьоьжуш Ӏаш хилла иза.",
+      "Геннахь уьш богӀуш гинчу зудчунна кийра цӀе яьлла, холчахӀоьттина иза. Кхунах яьллачу цӀаро оцу акхтарган гӀаш лесто долийна.",
+      "Иштта цигара дуьйна схьа лесташ ду боху акхтарган гӀаш. Мох хилча а, ца хилча а, даимана лесташ ду акхтарган гӀаш."
+    ],
+    "ru": [
+      "Люди отправились сватать девушку за мужчину, у которого уже была жена. Жена узнала, куда они едут. Взобравшись на высокий тополь, она сидела и смотрела, как они едут.",
+      "Увидев их издали, женщина вспыхнула от ревности и пришла в смятение. Огонь, охвативший ее, заставил дрожать листья этого тополя.",
+      "Говорят, с тех пор и дрожат листья тополя. Есть ветер или нет, листья тополя дрожат всегда."
+    ],
+    "en": [
+      "People were riding to arrange a marriage for a man who already had a wife. The wife learned where they were going. Climbing a tall poplar, she sat and watched them ride.",
+      "Seeing them from afar, the woman burned up inside and was thrown into confusion. The fire that gripped her made the leaves of this poplar tremble.",
+      "They say that is why the leaves of the poplar tremble ever since. Whether there is wind or not, the leaves of the poplar always tremble."
+    ]
+  },
+  "en_from_ru": true
 }

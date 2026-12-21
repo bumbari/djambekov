@@ -1,48 +1,48 @@
 {
- "id": "c162_14",
- "kind": "prose",
- "parent": "c162",
- "summary_only": true,
- "ru_full": true,
- "en_full": true,
- "title": {
-  "ce": "ЧӀИНХОЧОЙ, ЧӀЕНТИЧОЙ ДОЗА КЪАСТОР",
-  "ru": "Раздел границы между чинхоевцами и чентийцами",
-  "en": "The Border Dispute between the Chinkhoi and Chenti"
- },
- "paras": {
-  "ce": [
-   "ЧӀинхой, чӀентий хилла боху, доза къастош. Ӏуьйранна вада везаш хилла и шиъ. Цхьана дийнахь ведда гуо лаьцна меттиг царна юьсуш хилла.",
-   "Сиха водуш волу чӀентий Ӏуьйранна хьалххехь араваьлла хилла вада. Хьачарошца а доза лоцуш, шикъарошца а, зумсошца а доза лоцуш ЧӀинха охьакхаьчна боху иза.",
-   "ХӀетталц вижина а Ӏиллина чӀинхо, сама а ваьлла, мац, а велла хилла. Юххерачу дитта тӀехь суьйлин чӀагӀа* гина боху цунна.",
-   "- Хьажахьа, - элира боху чӀинхочо, - селхана чу-чу бохуш, кхокха а хилла, тахана чӀа-чӀа а аьлла, со Ӏехо дог хилла-кх кхуьнан.",
-   "Топ тоьхна и чӀагӀарг е а йийна, юуш Ӏаш хилла боху и, ятта а еттина.",
-   "ТӀаккха цунна вогӀуш чӀенти гина, берриг лам чу а лаьцна. Иза ла а ца делла, чӀинхочо, чӀентина топ а тоьхна, и вийна боху.",
-   "Ша охьавужуш чӀентичо коьртара куй схьа а баьккхина, куй кхоьссина боху, меттиг схьалаца, ша леш воллушехь.",
-   "Цундела чӀинхой дакъа доцуш бисина боху, кӀеззиг бен.",
-   "_____________________________",
-   "*Суьйлин къиг."
-  ],
-  "ru": [
-   "Говорят, чинхоевцы и чентийцы делили границы. Утром они должны были бежать. Место, которое они обегут за день, оставалось им.",
-   "Быстро бегающий чентиец вышел бежать ранним утром. Устанавливая границу с хачароевцами, шакароевцами и зумсоевцами, он спустился к Чинхо.",
-   "А проспавший до тех пор чинхоец проснулся голодным. На соседнем дереве он увидел сороку.",
-   "— Посмотри-ка, — сказал чинхоец, — вчера она каркала, будто голубь, а сегодня каркает как ворона, захотела обмануть меня.",
-   "Выстрелив из ружья, он убил ту сороку и стал есть, поджарив ее.",
-   "И тут он увидел бегущего чентийца, заграбаставшего всю гору. Не вынеся этого, чинхоец выстрелил в чентийца и убил его.",
-   "Падая, чентиец снял с головы папаху и бросил ее, чтобы занять место, хотя уже умирал.",
-   "Поэтому чинхоевцы остались без земли, за исключением малой доли."
-  ],
-  "en": [
-   "They say the Chinkhoi and the Chenti people were dividing their borders. In the morning they were to run. The place they ran around in a day would remain theirs.",
-   "The fast-running man of Chenti set out to run at early morning. Setting the border with the people of Khacharoy, Shakaroy and Zumsoy, he came down to Chinkho.",
-   "And the man of Chinkho, who had slept until then, woke up hungry. On a neighbouring tree he saw a magpie.",
-   "\"Look,\" said the man of Chinkho, \"yesterday she cawed like a dove, and today she caws like a crow, she wanted to deceive me.\"",
-   "Firing his rifle, he killed that magpie and began to eat it, having roasted it.",
-   "And then he saw the man of Chenti running, grabbing up the whole mountain. Unable to bear this, the man of Chinkho shot the man of Chenti and killed him.",
-   "Falling, the man of Chenti took his papakha off his head and threw it to claim the place, although he was already dying.",
-   "That is why the Chinkhoi people were left without land, except for a small share."
-  ]
- },
- "en_from_ru": true
+  "id": "c162_14",
+  "kind": "prose",
+  "parent": "c162",
+  "summary_only": true,
+  "ru_full": true,
+  "en_full": true,
+  "title": {
+    "ce": "ЧӀИНХОЧОЙ, ЧӀЕНТИЧОЙ ДОЗА КЪАСТОР",
+    "ru": "Раздел границы между чинхоевцами и чентийцами",
+    "en": "The Border Dispute between the Chinkhoi and Chenti"
+  },
+  "paras": {
+    "ce": [
+      "ЧӀинхой, чӀентий хилла боху, доза къастош. Ӏуьйранна вада везаш хилла и шиъ. Цхьана дийнахь ведда гуо лаьцна меттиг царна юьсуш хилла.",
+      "Сиха водуш волу чӀентий Ӏуьйранна хьалххехь араваьлла хилла вада. Хьачарошца а доза лоцуш, шикъарошца а, зумсошца а доза лоцуш ЧӀинха охьакхаьчна боху иза.",
+      "ХӀетталц вижина а Ӏиллина чӀинхо, сама а ваьлла, мац, а велла хилла. Юххерачу дитта тӀехь суьйлин чӀагӀа* гина боху цунна.",
+      "- Хьажахьа, - элира боху чӀинхочо, - селхана чу-чу бохуш, кхокха а хилла, тахана чӀа-чӀа а аьлла, со Ӏехо дог хилла-кх кхуьнан.",
+      "Топ тоьхна и чӀагӀарг е а йийна, юуш Ӏаш хилла боху и, ятта а еттина.",
+      "ТӀаккха цунна вогӀуш чӀенти гина, берриг лам чу а лаьцна. Иза ла а ца делла, чӀинхочо, чӀентина топ а тоьхна, и вийна боху.",
+      "Ша охьавужуш чӀентичо коьртара куй схьа а баьккхина, куй кхоьссина боху, меттиг схьалаца, ша леш воллушехь.",
+      "Цундела чӀинхой дакъа доцуш бисина боху, кӀеззиг бен.",
+      "_____________________________",
+      "*Суьйлин къиг."
+    ],
+    "ru": [
+      "Говорят, чинхоевцы и чентийцы делили земли. Условие было таким: утром оба должны были отправиться в путь бегом, и каждому отходила та земля, которую он успеет обежать.",
+      "Более быстрый чентиец рано утром вышел на пробежку. Он обозначил границу с хачароевцами, шакароевцами и зумсоевцами и спустился к Чинхо.",
+      "Чинхоец всё это время спал. Проснувшись, он почувствовал голод и увидел на соседнем дереве сороку.",
+      "— Посмотри-ка, — сказал чинхоец, — вчера она кричала «чу-чу», словно голубь, а сегодня каркает «ча-ча», как ворона. Видно, хочет меня обмануть.",
+      "Он выстрелил в сороку, убил ее, затем зажарил и съел.",
+      "Тут он увидел приближавшегося чентийца, который уже обежал всю гору. Не вынеся этого, чинхоец выстрелил в него и убил.",
+      "Падая, чентиец снял с головы папаху и бросил ее, обозначив ею границу, — так он поступил, уже умирая.",
+      "Поэтому чинхоевцам досталась лишь малая доля земли."
+    ],
+    "en": [
+      "They say the Chinkhoi and the Chenti people were dividing their borders. In the morning they were to run. The place they ran around in a day would remain theirs.",
+      "The fast-running man of Chenti set out to run at early morning. Setting the border with the people of Khacharoy, Shakaroy and Zumsoy, he came down to Chinkho.",
+      "And the man of Chinkho, who had slept until then, woke up hungry. On a neighbouring tree he saw a magpie.",
+      "\"Look,\" said the man of Chinkho, \"yesterday she cawed like a dove, and today she caws like a crow, she wanted to deceive me.\"",
+      "Firing his rifle, he killed that magpie and began to eat it, having roasted it.",
+      "And then he saw the man of Chenti running, grabbing up the whole mountain. Unable to bear this, the man of Chinkho shot the man of Chenti and killed him.",
+      "Falling, the man of Chenti took his papakha off his head and threw it to claim the place, although he was already dying.",
+      "That is why the Chinkhoi people were left without land, except for a small share."
+    ]
+  },
+  "en_from_ru": true
 }

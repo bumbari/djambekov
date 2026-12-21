@@ -1,43 +1,43 @@
 {
- "id": "c162_16",
- "kind": "prose",
- "parent": "c162",
- "summary_only": true,
- "ru_full": true,
- "en_full": true,
- "title": {
-  "ce": "ИСМАЙЛИН ДУДА",
-  "ru": "Дуда исмаилов",
-  "en": "Duda Ismailov"
- },
- "paras": {
-  "ce": [
-   "Исмайлин Дуда хиллера шен бежнаш дажош жима волуш. Цунна новкъа йогӀуш цхьа жима зуда гина. И зуда хилла йоьлхуш. Дуьхьалваьлла Дудас хаьттинера:",
-   "- Хьо хӀунда йоьлху, хӀун хилла хьуна?",
-   "Ша ца йитича, жимчу зудчо аьллера: ша маре яхана ден цӀа еача, шайн дас етт лур бу, аьллера шена, и дестечо бала а ца балийтина, марзошна тӀеяха юьхь йоцуш, йоьлху ша.",
-   "Дудас хаьттина: \"Бос муьлха бу а, эса ду-дац, аьллерий ахь?\"",
-   "Ца дийцинера ша аьлла зудчо.",
-   "ТӀаккха Дудас схьа а лаьцна, шайн бежнаш юккъера етт дӀабигийтинера цуьнга.",
-   "- Эса а ду хьуна кхуьнан и дӀадига йогӀур ю хьо, - аьлла цо. Оцу марзошна хиънера и цо динарг."
-  ],
-  "ru": [
-   "Дуда Исмаилов в молодости пас свой скот. Навстречу ему шла одна молодая женщина. Эта женщина плакала. Выйдя навстречу, Дуда спросил:",
-   "— Почему ты плачешь, что с тобой случилось?",
-   "Видя, что ее не отпустят, молодая женщина ответила: придя в дом отца после замужества, отец сказал, что даст ей корову, но мачеха не отдала ее, и она плачет оттого, что ей не с чем показаться свекрам.",
-   "Дуда спросил: «Какого она была цвета и говорила ли ты, есть у нее теленок или нет?»",
-   "Женщина ответила, что не говорила.",
-   "Тогда Дуда поймал и заставил ее увести корову из своего скота.",
-   "— У нее есть и теленок, ты придешь увести и его, — сказал он. Свекры узнали о том, что он сделал."
-  ],
-  "en": [
-   "In his youth Duda Ismailov tended his livestock. A young woman was coming toward him. This woman was weeping. Going out to meet her, Duda asked:",
-   "\"Why are you weeping, what has happened to you?\"",
-   "Seeing that she would not be let go, the young woman answered: when she had come to her father's house after her marriage, her father had said that he would give her a cow, but her stepmother had not given it, and she was weeping because she had nothing to show to her parents-in-law.",
-   "Duda asked: \"What colour was she, and did you say whether she has a calf or not?\"",
-   "The woman answered that she had not said.",
-   "Then Duda caught and made her take the cow from his own livestock.",
-   "\"She has a calf too, you will come to take it as well,\" he said. The parents-in-law learned of what he had done."
-  ]
- },
- "en_from_ru": true
+  "id": "c162_16",
+  "kind": "prose",
+  "parent": "c162",
+  "summary_only": true,
+  "ru_full": true,
+  "en_full": true,
+  "title": {
+    "ce": "ИСМАЙЛИН ДУДА",
+    "ru": "Дуда исмаилов",
+    "en": "Duda Ismailov"
+  },
+  "paras": {
+    "ce": [
+      "Исмайлин Дуда хиллера шен бежнаш дажош жима волуш. Цунна новкъа йогӀуш цхьа жима зуда гина. И зуда хилла йоьлхуш. Дуьхьалваьлла Дудас хаьттинера:",
+      "- Хьо хӀунда йоьлху, хӀун хилла хьуна?",
+      "Ша ца йитича, жимчу зудчо аьллера: ша маре яхана ден цӀа еача, шайн дас етт лур бу, аьллера шена, и дестечо бала а ца балийтина, марзошна тӀеяха юьхь йоцуш, йоьлху ша.",
+      "Дудас хаьттина: \"Бос муьлха бу а, эса ду-дац, аьллерий ахь?\"",
+      "Ца дийцинера ша аьлла зудчо.",
+      "ТӀаккха Дудас схьа а лаьцна, шайн бежнаш юккъера етт дӀабигийтинера цуьнга.",
+      "- Эса а ду хьуна кхуьнан и дӀадига йогӀур ю хьо, - аьлла цо. Оцу марзошна хиънера и цо динарг."
+    ],
+    "ru": [
+      "Дуда Исмаилов в молодости пас свой скот. Навстречу ему шла одна молодая женщина. Эта женщина плакала. Выйдя навстречу, Дуда спросил:",
+      "— Почему ты плачешь, что с тобой случилось?",
+      "Видя, что ее не отпустят, молодая женщина ответила: придя в дом отца после замужества, отец сказал, что даст ей корову, но мачеха не отдала ее, и она плачет оттого, что ей не с чем вернуться к свекрам.",
+      "Дуда спросил: «Какого она была цвета? Ты сказала, есть ли у нее теленок?»",
+      "Женщина ответила, что не говорила.",
+      "Тогда Дуда поймал и заставил ее увести корову из своего скота.",
+      "— У нее есть и теленок, ты придешь увести и его, — сказал он. Свекры узнали о том, что он сделал."
+    ],
+    "en": [
+      "In his youth Duda Ismailov tended his livestock. A young woman was coming toward him. This woman was weeping. Going out to meet her, Duda asked:",
+      "\"Why are you weeping, what has happened to you?\"",
+      "Seeing that she would not be let go, the young woman answered: when she had come to her father's house after her marriage, her father had said that he would give her a cow, but her stepmother had not given it, and she was weeping because she had nothing to show to her parents-in-law.",
+      "Duda asked: \"What colour was she, and did you say whether she has a calf or not?\"",
+      "The woman answered that she had not said.",
+      "Then Duda caught and made her take the cow from his own livestock.",
+      "\"She has a calf too, you will come to take it as well,\" he said. The parents-in-law learned of what he had done."
+    ]
+  },
+  "en_from_ru": true
 }

@@ -1,56 +1,54 @@
 {
- "id": "c162_05",
- "kind": "prose",
- "parent": "c162",
- "summary_only": true,
- "ru_full": true,
- "en_full": true,
- "title": {
-  "ce": "КӀАНТ ЗЕР",
-  "ru": "Испытание юноши",
-  "en": "The Youth’s Trial"
- },
- "paras": {
-  "ce": [
-   "Цхьана шийлачу цӀевзинчу суьйренахь цхьа жима стаг эрна арахь чуваха цӀа доцуш висина хилла. Хьена-мила ву ца хаьа бохуш, саьхьарчу наха тӀеоьцуш ца хилла иза. Жима къонах цӀенна чот йоьхна висинчу хенахь цхьана воккхачу стага ша волчу чукхайкхина:",
-   "- Схьавола, цхьана буьйса йоккхур вай. Чохь сой, и вай йоӀӀий бен стаг вац, - аьлла.",
-   "Воккхачу стеган йоӀ кхиъна яьлла йоӀ хила тарло. Ткъа иза суна гӀиллакхехь а ма дац аьлла, гӀайгӀане хьаьвзина кӀант. Цуьнан дагахь долчух шекваьллачу воккхачу стага, дуьхьло ца йойтуш, чу а вигина, йовхачу пеша хьалха охьа а хаийна:",
-   "- Ас хьо чу а витина, цундела ахьа сан йоӀ йига еза, - аьлла. Цецваьлла, воьхна йоьхьанца кӀант, амма дагара ца хаийтина.",
-   "Ша хьалхе дӀабоху хьоьга. Сан йоьӀан ши бӀаьрг бац хьуна, сан йоьӀан ши куьг, багахь мотт бац хьуна аьлла, тӀетоьхна воккхачу стага.",
-   "- ХӀумма а дац, - аьлла резахилла кӀант.",
-   "Цул тӀаьхьа воккхачу стага схьакхайкхина шен йоӀ. ЧӀепалгаш чохь шун а дахьаш йоӀ чоьхьа яьлча, цецваьлла, дӀахьаьжжинчохь висина кӀант, ша левина хилла-кх кху стага аьлла дагадеана цунна.",
-   "ТӀаккха хаьттина кӀанта йоӀе, цу хьан дас хьо-м дала тоьхна ю ма бахара: ши бӀаьрг бац, ши куьг дац, бийца мотт бац...",
-   "- Сан ши куьг дац бохург, со сайн гӀуллакх доцучу ца гӀерта бохург дара хьуна, - аьлла, дӀадолийна йоӀа къамел. - Сан ши бӀаьрг бац бохург, со сайн бала боцучу ца хьоьжу бохург дара хьуна. - Мотт багахь бац бохург - сайн гӀуллакх доцург аса ца дуьйцу бохург дара хьуна.",
-   "Ма хьекъал долуш ю хӀара йоӀ аьлла, и тӀаьхьа а хӀоттийна, цӀавахана кӀант."
-  ],
-  "ru": [
-   "Одной холодной, ненастной ночью один молодой человек остался в чистом поле без крова. Считая, что неизвестно, кто он такой, жестокие люди не принимали его. Когда юноша совершенно отчаялся, один старик позвал его к себе:",
-   "— Иди сюда, заночуем вместе. Дома только я да наша дочь, — сказал он.",
-   "Дочь старика, вероятно, была уже взрослой девушкой. Подумав, что это с его стороны не по этикету, юноша смутился. Заподозрив, о чем думает юноша, старик, не давая ему возразить, повел его в дом, усадил перед теплой печью и сказал:",
-   "— Раз я впустил тебя в дом, ты должен жениться на моей дочери.",
-   "Сначала юноша удивился и растерялся, но не подал виду.",
-   "— Я заранее предупреждаю тебя. У моей дочери нет двух глаз, нет двух рук и во рту нет языка, — добавил старик.",
-   "— Ничего страшного, — ответил согласный юноша.",
-   "После этого старик позвал свою дочь. Когда дочь вошла, неся поднос с чепалгаш, юноша изумился и так и остался сидеть, глядя на нее, подумав, что этот человек подшутил над ним.",
-   "Тогда юноша спросил у девушки:",
-   "— Твой отец говорил, что тебя поразила беда: нет двух глаз, нет двух рук, нет языка, чтобы говорить...",
-   "— То, что у меня нет двух рук, означало, что я не лезу не в свои дела, — начала разговор девушка. — То, что у меня нет двух глаз, означало, что я не смотрю на то, что меня не касается. То, что во рту нет языка — означало, что я не говорю о том, что не является моим делом.",
-   "Подумав, какая умная эта девушка, юноша забрал ее с собой и вернулся домой."
-  ],
-  "en": [
-   "On one cold, foul night a young man was left in an open field without shelter. Thinking that it was unknown who he was, cruel people would not take him in. When the young man had quite despaired, an old man called him to his house:",
-   "\"Come here, we will spend the night together. At home there is only I and our daughter,\" he said.",
-   "The old man's daughter was probably already a grown girl. Thinking that this was not proper etiquette on his part, the young man was embarrassed. Suspecting what the young man was thinking, the old man, not letting him object, led him into the house, seated him before a warm stove and said:",
-   "\"Since I have let you into the house, you must marry my daughter.\"",
-   "At first the young man was surprised and bewildered, but did not show it.",
-   "\"I warn you in advance. My daughter has no two eyes, no two hands, and in her mouth there is no tongue,\" the old man added.",
-   "\"It does not matter,\" answered the agreeable young man.",
-   "After that the old man called his daughter. When the daughter came in, carrying a tray with chepalgash, the young man was amazed and just sat looking at her, thinking that this man had played a joke on him.",
-   "Then the young man asked the girl:",
-   "\"Your father said that misfortune had struck you: you have no two eyes, no two hands, no tongue to speak with...\"",
-   "\"That I have no two hands meant that I do not meddle in what is not my business,\" the girl began the conversation. \"That I have no two eyes meant that I do not look at what does not concern me. That in my mouth there is no tongue meant that I do not speak of what is not my affair.\"",
-   "Thinking how clever this girl was, the young man took her with him and returned home."
-  ]
- },
- "en_from_ru": true
+  "id": "c162_05",
+  "kind": "prose",
+  "parent": "c162",
+  "summary_only": true,
+  "ru_full": true,
+  "en_full": true,
+  "title": {
+    "ce": "КӀАНТ ЗЕР",
+    "ru": "Испытание юноши",
+    "en": "The Youth’s Trial"
+  },
+  "paras": {
+    "ce": [
+      "Цхьана шийлачу цӀевзинчу суьйренахь цхьа жима стаг эрна арахь чуваха цӀа доцуш висина хилла. Хьена-мила ву ца хаьа бохуш, саьхьарчу наха тӀеоьцуш ца хилла иза. Жима къонах цӀенна чот йоьхна висинчу хенахь цхьана воккхачу стага ша волчу чукхайкхина:",
+      "- Схьавола, цхьана буьйса йоккхур вай. Чохь сой, и вай йоӀӀий бен стаг вац, - аьлла.",
+      "Воккхачу стеган йоӀ кхиъна яьлла йоӀ хила тарло. Ткъа иза суна гӀиллакхехь а ма дац аьлла, гӀайгӀане хьаьвзина кӀант. Цуьнан дагахь долчух шекваьллачу воккхачу стага, дуьхьло ца йойтуш, чу а вигина, йовхачу пеша хьалха охьа а хаийна:",
+      "- Ас хьо чу а витина, цундела ахьа сан йоӀ йига еза, - аьлла. Цецваьлла, воьхна йоьхьанца кӀант, амма дагара ца хаийтина.",
+      "Ша хьалхе дӀабоху хьоьга. Сан йоьӀан ши бӀаьрг бац хьуна, сан йоьӀан ши куьг, багахь мотт бац хьуна аьлла, тӀетоьхна воккхачу стага.",
+      "- ХӀумма а дац, - аьлла резахилла кӀант.",
+      "Цул тӀаьхьа воккхачу стага схьакхайкхина шен йоӀ. ЧӀепалгаш чохь шун а дахьаш йоӀ чоьхьа яьлча, цецваьлла, дӀахьаьжжинчохь висина кӀант, ша левина хилла-кх кху стага аьлла дагадеана цунна.",
+      "ТӀаккха хаьттина кӀанта йоӀе, цу хьан дас хьо-м дала тоьхна ю ма бахара: ши бӀаьрг бац, ши куьг дац, бийца мотт бац...",
+      "- Сан ши куьг дац бохург, со сайн гӀуллакх доцучу ца гӀерта бохург дара хьуна, - аьлла, дӀадолийна йоӀа къамел. - Сан ши бӀаьрг бац бохург, со сайн бала боцучу ца хьоьжу бохург дара хьуна. - Мотт багахь бац бохург - сайн гӀуллакх доцург аса ца дуьйцу бохург дара хьуна.",
+      "Ма хьекъал долуш ю хӀара йоӀ аьлла, и тӀаьхьа а хӀоттийна, цӀавахана кӀант."
+    ],
+    "ru": [
+      "Одной холодной ненастной ночью молодой человек остался в чистом поле без крова. Люди не принимали его, не зная, кто он такой. Когда юноша совсем отчаялся, один старик позвал его к себе:",
+      "— Иди сюда, переночуем вместе. Дома только я да наша дочь, — сказал он.",
+      "Дочь старика, по-видимому, уже была взрослой. Юноше стало неловко: он подумал, что оставаться наедине с девушкой было бы неприлично. Старик догадался о его мыслях, не дал ему возразить, ввел в дом и усадил перед теплой печью.",
+      "— Раз уж я впустил тебя в дом, ты должен жениться на моей дочери, — сказал старик. Юноша удивился и растерялся, но виду не подал.",
+      "— Сразу предупреждаю: у моей дочери нет двух глаз, нет двух рук и нет языка во рту, — добавил старик.",
+      "— Ничего страшного, — ответил юноша, соглашаясь.",
+      "После этого старик позвал дочь. Девушка вошла с подносом, на котором были чепалгаш и суп. Юноша изумился и не мог отвести от нее глаз: ему показалось, что старик просто подшутил над ним.",
+      "Тогда юноша спросил девушку: «Твой отец сказал, что тебя постигла беда: у тебя нет двух глаз, нет двух рук и нет языка, чтобы говорить...»",
+      "— Слова о том, что у меня нет двух рук, означали, что я не вмешиваюсь в чужие дела, — начала девушка. — Нет двух глаз — значит, я не заглядываюсь на то, что меня не касается. А нет языка во рту — значит, я не говорю о том, что не относится ко мне.",
+      "Подумав, какая мудрая девушка ему досталась, юноша взял ее с собой и вернулся домой."
+    ],
+    "en": [
+      "On one cold, foul night a young man was left in an open field without shelter. Thinking that it was unknown who he was, cruel people would not take him in. When the young man had quite despaired, an old man called him to his house:",
+      "\"Come here, we will spend the night together. At home there is only I and our daughter,\" he said.",
+      "The old man's daughter was probably already a grown girl. Thinking that this was not proper etiquette on his part, the young man was embarrassed. Suspecting what the young man was thinking, the old man, not letting him object, led him into the house, seated him before a warm stove and said:",
+      "\"Since I have let you into the house, you must marry my daughter.\"",
+      "At first the young man was surprised and bewildered, but did not show it.",
+      "\"I warn you in advance. My daughter has no two eyes, no two hands, and in her mouth there is no tongue,\" the old man added.",
+      "\"It does not matter,\" answered the agreeable young man.",
+      "After that the old man called his daughter. When the daughter came in, carrying a tray with chepalgash, the young man was amazed and just sat looking at her, thinking that this man had played a joke on him.",
+      "Then the young man asked the girl:",
+      "\"Your father said that misfortune had struck you: you have no two eyes, no two hands, no tongue to speak with...\"",
+      "\"That I have no two hands meant that I do not meddle in what is not my business,\" the girl began the conversation. \"That I have no two eyes meant that I do not look at what does not concern me. That in my mouth there is no tongue meant that I do not speak of what is not my affair.\"",
+      "Thinking how clever this girl was, the young man took her with him and returned home."
+    ]
+  },
+  "en_from_ru": true
 }

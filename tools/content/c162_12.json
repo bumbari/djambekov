@@ -1,49 +1,49 @@
 {
- "id": "c162_12",
- "kind": "prose",
- "parent": "c162",
- "summary_only": true,
- "ru_full": true,
- "en_full": true,
- "title": {
-  "ce": "ДОТТАГӀИЙ",
-  "ru": "Друзья",
-  "en": "Friends"
- },
- "paras": {
-  "ce": [
-   "Вехаш хилла цхьа ши доттагӀ. Цхьаъ чӀогӀа вехаш хилла боху, важа къен хилла. Къен Ӏаш волчунна чӀогӀа езаелла бехаш Ӏаш болчу нехан йоӀ. Ткъа оцу кӀентан нанна а цо и бен ялон лууш ца хилла.",
-   "Вехаш Ӏачу доттагӀчо ша болу шен бахам дӀабелла шен доттагӀчунна. Ткъа цунах чӀогӀа кхаъ хилла, и йоӀ ялийна, ваха хиъна къен Ӏаш хилла доттагӀ.",
-   "Цхьана дийнахь газа дуккха хан яьлча, ша ца вовзийтуш, ша сагӀа доьхург ву аьлла, кетӀа веана бахам дӀабелларг. Иза, хӀум-ма ца луш, дӀавахийтина. ЧӀогӀа и новкъадаьлла, ойлане ваьлла хӀара дӀавоьдуш, цхьана базар кхаьчна. Кхунна тӀевеана, цхьана воккхачу стага дехар дина, ша схьаваллалц хӀара гали лардахьара аьлла. Нагахь ша делкъале схьа ца вагӀахь, хьайна дуьтур ахьа иза аьлла, дӀавахна и воккха стаг. Ши-кхо де даьлча а, и схьа ца веача, чухьаьжча, кхунна гина гали дуьззина ахча.",
-   "И ахча схьа а эцна, дӀаваханчу кхо керт а эцна, ша хьалха ма-хиллара ваха хиъна. Дикка хӀара ваха охьахиинчу хенахь кхуьнан кетӀа еана цхьа йоккха стаг. Ша хьайна чохь гӀуллакх дан яийтахьара аьлла цо. Шен нана хир ю хьо тахана дуьйна дӀа аьлла кӀанта. Дукха хан ялале, оцу цуьнан нана ю бохучо йоӀ хьахийна кхунна, резахилла кхо и ялийна.",
-   "Дагадеана доттагӀчунна, хьаха веза ша шен доттагӀ ву бохург шен ловзарга кхайкхина, бехкбаккха аьлла. ХӀокхуо шен нана яхийтина цуьнга кхайкха.",
-   "Шен зуда цӀаялийнчохь, дика самукъадаьлла хӀорш Ӏача хенахь, къамел долийра боху кӀанта:",
-   "- Цхьа доттагӀ вара сан, хьал долчу нехан йоӀ ца йоуьйту шега ша къен ву аьлла, цо соьга аьлча, цхьа хӀума ца кхоош, цунна со долара ваьлла керт-ков дӀаделла аравелира со, - аьлла и воллушехь, къамел долийра боху вукхо: ша дийца мегар дарий цхьа хӀума?",
-   "Цхьана диннахь хьо со волче кетӀа веара, ас хьо хӀумма ца луш дӀа а вахийтира. Цул тӀаьхьа базарахь цхьа воккха стаг веарий хьуна тӀе, гали ахча дитина вахарий иза дӀа? Ас ваийтина сан да вара хьуна иза. Хьо ваха охьахиъначу хенахь цхьа зуда еарий хьо волча, хьайна чохь гӀуллакх дайта дӀаэца аьлла? И сан нана яра хьуна, ас яийтина, ахь цунах хьайн нана йийр юй хууш. Оцу вайн нанас захало хьахийна зуда ялийний ахь? И аса хьоьга яийтина сайн йиша ю хьуна. Сайн йишин ловзаргахь Ӏаш волу со муха кӀант хета хьуна? - аьлла чекхдаьккхира боху цо.",
-   "Эццахь та а тайна, гергарло кхин а чӀагӀделла, ваха хиъна и шиъ."
-  ],
-  "ru": [
-   "Жили-были два друга. Один жил очень богато, а другой был беден. Бедняк очень полюбил дочь богатых людей. А мать этого юноши тоже не хотела за него никакой другой невестки.",
-   "Богатый друг отдал всё свое имущество своему другу. Тот очень обрадовался, женился на той девушке и стал жить хорошо.",
-   "Однажды, спустя долгое время, отдавшая имущество друг пришел к воротам под видом просящего милостыню, не называя себя. Ничего не дав, его прогнали. Ему стало очень обидно, и ушел он в задумчивости на базар. К нему подошел один старик и попросил посторожить мешок, пока он не вернется. «Если не вернусь до обеда, оставишь себе», — сказал старик и ушел. Когда прошло два-три дня, а тот так и не пришел, он заглянул внутрь и увидел мешок, полный денег.",
-   "Забрав эти деньги, он купил три подворья и стал жить, как и прежде. Когда он хорошо обустроился, к его воротам пришла одна пожилая женщина. Она попросила взять ее прислуживать по дому. Юноша сказал, что с этого дня она будет ему матерью. Вскоре эта женщина, считавшаяся его матерью, сосватала ему девушку, и он с радостью женился.",
-   "Вспомнил друг, что нужно навестить того, кто называл себя его другом, позвать на свадьбу и укорить. Тот отправил свою мать позвать его.",
-   "Когда привезли жену и все весело проводили время, юноша завел разговор:",
-   "— Был у меня один друг. Когда он сказал мне, что за него не отдают дочь богачей оттого, что он беден, я, ничего не пожалев, отдал ему свое подворье и ушел... — и пока он это говорил, другой начал свой рассказ:",
-   "— Можно и мне кое-что рассказать? Однажды ты пришел к моим воротам, и я отпустил тебя ни с чем. После этого на базаре к тебе подошел один старик и ушел, оставив мешок с деньгами? Это был мой отец, которого я подослал. Когда ты обустроился, к тебе пришла одна женщина с просьбой взять ее служанкой? Это была моя мать, которую я прислал, зная, что ты сделаешь ее своей матерью. А девушка, которую сосватала наша мать? Это моя сестра, которую я подослал к тебе. Каковым ты считаешь меня, сидящего на свадьбе моей сестры? — закончил он свой рассказ.",
-   "Тут они помирились, их родство еще больше укрепилось, и они стали жить дальше."
-  ],
-  "en": [
-   "There once lived two friends. One lived very richly, and the other was poor. The poor man fell in love with the daughter of rich people. And the young man's mother did not want any other daughter-in-law for him either.",
-   "The rich friend gave all his property to his friend. He was very glad, married that girl and began to live well.",
-   "One day, after a long time, the friend who had given away his property came to the gate in the guise of a beggar, without giving his name. He was given nothing and was driven away. He felt very hurt, and went off in thought to the market. An old man came up to him and asked him to watch a sack until he returned. \"If I do not return before noon, keep it for yourself,\" said the old man and went away. When two or three days had passed and the old man had still not come, he looked inside and saw a sack full of money.",
-   "Taking this money, he bought three homesteads and began to live as before. When he had settled in well, an elderly woman came to his gate. She asked to be taken to serve in the house. The young man said that from this day she would be a mother to him. Soon this woman, who was considered his mother, found him a bride, and he gladly married.",
-   "The friend remembered that he should visit the one who called himself his friend, invite him to the wedding and reproach him. The other sent his mother to invite him.",
-   "When the bride was brought and everyone was making merry, the young man began a conversation:",
-   "\"I had a friend. When he told me that the rich man's daughter was not being given to him because he was poor, sparing nothing, I gave him my homestead and went away...\" and while he was saying this, the other began his own tale:",
-   "\"May I tell something too? One day you came to my gate, and I sent you away with nothing. After that in the market an old man came up to you and went away leaving a sack of money? That was my father, whom I sent. When you had settled in, a woman came to you asking you to take her as a servant? That was my mother, whom I sent, knowing that you would make her your mother. And the girl whom our mother matched for you? That is my sister, whom I sent to you. What do you take me for, sitting at my sister's wedding?\" he finished his tale.",
-   "Then they made peace, their kinship grew even stronger, and they went on living."
-  ]
- },
- "en_from_ru": true
+  "id": "c162_12",
+  "kind": "prose",
+  "parent": "c162",
+  "summary_only": true,
+  "ru_full": true,
+  "en_full": true,
+  "title": {
+    "ce": "ДОТТАГӀИЙ",
+    "ru": "Друзья",
+    "en": "Friends"
+  },
+  "paras": {
+    "ce": [
+      "Вехаш хилла цхьа ши доттагӀ. Цхьаъ чӀогӀа вехаш хилла боху, важа къен хилла. Къен Ӏаш волчунна чӀогӀа езаелла бехаш Ӏаш болчу нехан йоӀ. Ткъа оцу кӀентан нанна а цо и бен ялон лууш ца хилла.",
+      "Вехаш Ӏачу доттагӀчо ша болу шен бахам дӀабелла шен доттагӀчунна. Ткъа цунах чӀогӀа кхаъ хилла, и йоӀ ялийна, ваха хиъна къен Ӏаш хилла доттагӀ.",
+      "Цхьана дийнахь газа дуккха хан яьлча, ша ца вовзийтуш, ша сагӀа доьхург ву аьлла, кетӀа веана бахам дӀабелларг. Иза, хӀум-ма ца луш, дӀавахийтина. ЧӀогӀа и новкъадаьлла, ойлане ваьлла хӀара дӀавоьдуш, цхьана базар кхаьчна. Кхунна тӀевеана, цхьана воккхачу стага дехар дина, ша схьаваллалц хӀара гали лардахьара аьлла. Нагахь ша делкъале схьа ца вагӀахь, хьайна дуьтур ахьа иза аьлла, дӀавахна и воккха стаг. Ши-кхо де даьлча а, и схьа ца веача, чухьаьжча, кхунна гина гали дуьззина ахча.",
+      "И ахча схьа а эцна, дӀаваханчу кхо керт а эцна, ша хьалха ма-хиллара ваха хиъна. Дикка хӀара ваха охьахиинчу хенахь кхуьнан кетӀа еана цхьа йоккха стаг. Ша хьайна чохь гӀуллакх дан яийтахьара аьлла цо. Шен нана хир ю хьо тахана дуьйна дӀа аьлла кӀанта. Дукха хан ялале, оцу цуьнан нана ю бохучо йоӀ хьахийна кхунна, резахилла кхо и ялийна.",
+      "Дагадеана доттагӀчунна, хьаха веза ша шен доттагӀ ву бохург шен ловзарга кхайкхина, бехкбаккха аьлла. ХӀокхуо шен нана яхийтина цуьнга кхайкха.",
+      "Шен зуда цӀаялийнчохь, дика самукъадаьлла хӀорш Ӏача хенахь, къамел долийра боху кӀанта:",
+      "- Цхьа доттагӀ вара сан, хьал долчу нехан йоӀ ца йоуьйту шега ша къен ву аьлла, цо соьга аьлча, цхьа хӀума ца кхоош, цунна со долара ваьлла керт-ков дӀаделла аравелира со, - аьлла и воллушехь, къамел долийра боху вукхо: ша дийца мегар дарий цхьа хӀума?",
+      "Цхьана диннахь хьо со волче кетӀа веара, ас хьо хӀумма ца луш дӀа а вахийтира. Цул тӀаьхьа базарахь цхьа воккха стаг веарий хьуна тӀе, гали ахча дитина вахарий иза дӀа? Ас ваийтина сан да вара хьуна иза. Хьо ваха охьахиъначу хенахь цхьа зуда еарий хьо волча, хьайна чохь гӀуллакх дайта дӀаэца аьлла? И сан нана яра хьуна, ас яийтина, ахь цунах хьайн нана йийр юй хууш. Оцу вайн нанас захало хьахийна зуда ялийний ахь? И аса хьоьга яийтина сайн йиша ю хьуна. Сайн йишин ловзаргахь Ӏаш волу со муха кӀант хета хьуна? - аьлла чекхдаьккхира боху цо.",
+      "Эццахь та а тайна, гергарло кхин а чӀагӀделла, ваха хиъна и шиъ."
+    ],
+    "ru": [
+      "Жили-были два друга. Один жил очень богато, а другой был беден. Бедняк очень полюбил дочь богатых людей. А мать этого юноши тоже не хотела за него никакой другой невестки.",
+      "Богатый друг отдал всё свое имущество своему другу. Тот очень обрадовался, женился на той девушке и стал жить хорошо.",
+      "Однажды, спустя долгое время, друг, отдавший ему своё имущество пришел к воротам под видом просящего милостыню, не называя себя. Ничего не дав, его прогнали. Ему стало очень обидно, и ушел он в задумчивости на базар. К нему подошел один старик и попросил присмотреть за мешком, пока он не вернется. «Если не вернусь до обеда, оставишь себе», — сказал старик и ушел. Когда прошло два-три дня, а тот так и не пришел, он заглянул внутрь и увидел мешок, полный денег.",
+      "Забрав эти деньги, он купил три подворья и стал жить, как и прежде. Когда он хорошо обустроился, к его воротам пришла одна пожилая женщина. Она попросила взять ее прислуживать по дому. Юноша сказал, что с этого дня она будет ему матерью. Вскоре эта женщина, считавшаяся его матерью, сосватала ему девушку, и он с радостью женился.",
+      "Вспомнил друг, что нужно навестить того, кто называл себя его другом, позвать на свадьбу и укорить. Тот отправил свою мать позвать его.",
+      "Когда привезли жену и все весело проводили время, юноша завел разговор:",
+      "— Был у меня один друг. Когда он сказал мне, что за него не отдают дочь богачей оттого, что он беден, я, ничего не пожалев, отдал ему свое подворье и ушел... — и пока он это говорил, другой начал свой рассказ:",
+      "— Можно и мне кое-что рассказать? Однажды ты пришел к моим воротам, и я отпустил тебя ни с чем. После этого на базаре к тебе подошел один старик и ушел, оставив мешок с деньгами? Это был мой отец, которого я подослал. Когда ты обустроился, к тебе пришла одна женщина с просьбой взять ее служанкой? Это была моя мать, которую я прислал, зная, что ты сделаешь ее своей матерью. А девушка, которую сосватала наша мать? Это моя сестра, которую я подослал к тебе. Ну и каков я в твоих глазах, сидящего на свадьбе моей сестры? — закончил он свой рассказ.",
+      "Тут они помирились, их родство еще больше укрепилось, и они стали жить дальше."
+    ],
+    "en": [
+      "There once lived two friends. One lived very richly, and the other was poor. The poor man fell in love with the daughter of rich people. And the young man's mother did not want any other daughter-in-law for him either.",
+      "The rich friend gave all his property to his friend. He was very glad, married that girl and began to live well.",
+      "One day, after a long time, the friend who had given away his property came to the gate in the guise of a beggar, without giving his name. He was given nothing and was driven away. He felt very hurt, and went off in thought to the market. An old man came up to him and asked him to watch a sack until he returned. \"If I do not return before noon, keep it for yourself,\" said the old man and went away. When two or three days had passed and the old man had still not come, he looked inside and saw a sack full of money.",
+      "Taking this money, he bought three homesteads and began to live as before. When he had settled in well, an elderly woman came to his gate. She asked to be taken to serve in the house. The young man said that from this day she would be a mother to him. Soon this woman, who was considered his mother, found him a bride, and he gladly married.",
+      "The friend remembered that he should visit the one who called himself his friend, invite him to the wedding and reproach him. The other sent his mother to invite him.",
+      "When the bride was brought and everyone was making merry, the young man began a conversation:",
+      "\"I had a friend. When he told me that the rich man's daughter was not being given to him because he was poor, sparing nothing, I gave him my homestead and went away...\" and while he was saying this, the other began his own tale:",
+      "\"May I tell something too? One day you came to my gate, and I sent you away with nothing. After that in the market an old man came up to you and went away leaving a sack of money? That was my father, whom I sent. When you had settled in, a woman came to you asking you to take her as a servant? That was my mother, whom I sent, knowing that you would make her your mother. And the girl whom our mother matched for you? That is my sister, whom I sent to you. What do you take me for, sitting at my sister's wedding?\" he finished his tale.",
+      "Then they made peace, their kinship grew even stronger, and they went on living."
+    ]
+  },
+  "en_from_ru": true
 }

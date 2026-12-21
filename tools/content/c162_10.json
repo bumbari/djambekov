@@ -1,31 +1,31 @@
 {
- "id": "c162_10",
- "kind": "prose",
- "parent": "c162",
- "summary_only": true,
- "ru_full": true,
- "en_full": true,
- "title": {
-  "ce": "ШОТОЙН АЬСТМАР",
-  "ru": "Астамар из шатоя",
-  "en": "Astamar of Shatoi"
- },
- "paras": {
-  "ce": [
-   "Шотойн Аьстамар бохуш дика кӀант хилла. Наха, доьналла долуш майра ву, олуш хилла цунах. Дукха чӀогӀа оьзда, гӀиллакхе хилла иза.",
-   "Хьалха заманчохь жимачу зудчо дуьхьала вогӀуш къонах стаг хилча, шен карара бер кхечуьнга дӀалуш хилла я охьа а дуьллий, дӀанехьо йолуш хилла.",
-   "Шотойн Аьстамарана дуьхьал йогӀуш нисъелла бер а карахь цхьа жима зуда. Кхунах шен бӀаьрг кхетча, шен керара кӀант охьа а виллина, дӀанехьа яьлла иза. ТӀевеанчу Аьстамара, хӀара божа-бер дуй а хаьттина, юххе топ а, шортта ахча а диллана, дӀавахана."
-  ],
-  "ru": [
-   "Был один добрый молодец по имени Астамар из Шатоя. Люди говорили о нем, что он мужествен и храбр. Он был очень благороден и воспитан.",
-   "В прежние времена, если навстречу молодой женщине шел мужчина, она передавала ребенка из рук другому или клала на землю и отходила в сторону.",
-   "Навстречу Астамару из Шатоя попалась молодая женщина с ребенком на руках. Заметив его, она положила сына на землю и отошла в сторону. Подошедший Астамар, узнав, что это мальчик, положил рядом ружье, много денег и ушел."
-  ],
-  "en": [
-   "There was a good lad named Astamar of Shatoy. People said of him that he was courageous and brave. He was very noble and well brought up.",
-   "In former times, if a man was walking toward a young woman, she would hand the child from her arms to someone else or lay it on the ground and step aside.",
-   "A young woman with a child in her arms came toward Astamar of Shatoy. Noticing him, she laid her son on the ground and stepped aside. Astamar, coming up and learning that it was a boy, laid his rifle and a lot of money beside him and went away."
-  ]
- },
- "en_from_ru": true
+  "id": "c162_10",
+  "kind": "prose",
+  "parent": "c162",
+  "summary_only": true,
+  "ru_full": true,
+  "en_full": true,
+  "title": {
+    "ce": "ШОТОЙН АЬСТМАР",
+    "ru": "Астамар из шатоя",
+    "en": "Astamar of Shatoi"
+  },
+  "paras": {
+    "ce": [
+      "Шотойн Аьстамар бохуш дика кӀант хилла. Наха, доьналла долуш майра ву, олуш хилла цунах. Дукха чӀогӀа оьзда, гӀиллакхе хилла иза.",
+      "Хьалха заманчохь жимачу зудчо дуьхьала вогӀуш къонах стаг хилча, шен карара бер кхечуьнга дӀалуш хилла я охьа а дуьллий, дӀанехьо йолуш хилла.",
+      "Шотойн Аьстамарана дуьхьал йогӀуш нисъелла бер а карахь цхьа жима зуда. Кхунах шен бӀаьрг кхетча, шен керара кӀант охьа а виллина, дӀанехьа яьлла иза. ТӀевеанчу Аьстамара, хӀара божа-бер дуй а хаьттина, юххе топ а, шортта ахча а диллана, дӀавахана."
+    ],
+    "ru": [
+      "Был один добрый молодец по имени Астамар из Шатоя. Люди говорили о нем, что он мужествен и храбр. Он был очень благороден и воспитан.",
+      "В прежние времена, если навстречу молодой женщине шел мужчина, она передавала ребенка из рук другому или клала на землю и отходила в сторону.",
+      "Навстречу Астамару из Шатоя попалась молодая женщина с ребенком на руках. Заметив его, она опустила ребенка на землю и отошла в сторону. Подошедший Астамар, узнав, что это мальчик, положил рядом с мальчиком ружье и немало денег, а затем ушел."
+    ],
+    "en": [
+      "There was a good lad named Astamar of Shatoy. People said of him that he was courageous and brave. He was very noble and well brought up.",
+      "In former times, if a man was walking toward a young woman, she would hand the child from her arms to someone else or lay it on the ground and step aside.",
+      "A young woman with a child in her arms came toward Astamar of Shatoy. Noticing him, she laid her son on the ground and stepped aside. Astamar, coming up and learning that it was a boy, laid his rifle and a lot of money beside him and went away."
+    ]
+  },
+  "en_from_ru": true
 }
