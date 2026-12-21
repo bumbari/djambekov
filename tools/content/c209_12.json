@@ -1,32 +1,32 @@
 {
- "id": "c209_12",
- "kind": "prose",
- "parent": "c209",
- "summary_only": true,
- "ru_full": true,
- "en_full": true,
- "title": {
-  "ce": "ДЕГӀ ДАККХАР",
-  "ru": "Рост тела",
-  "en": "Physical Growth"
- },
- "paras": {
-  "ce": [
-   "1. Лаьтта хьоькху нуй кхетча, лоха вуьсу олу.",
-   "2. ЦӀул сара тоьхча а, иза карахь лелийча - а, лоха вуьсу олу.",
-   "3. Старана цӀула сара тоьхча, цо дегӀ ца доккху олу.",
-   "1-2. ДӀаязбина Арсалиев Шавадис 1980 шеран март баттахь Гуьнахь Тамалаев Адотера. 3. ДӀаязбина Арсалиев Шавадис 1980 шеран март баттахь Гуьнахь Адизов Ӏадизера."
-  ],
-  "ru": [
-   "1. Если задеть (ударить) метелкой, которой метут землю — говорят, останешься низкорослым.",
-   "2. Если ударить ивовым прутом или носить его в руках — говорят, останешься низкорослым.",
-   "3. Если ударить ивовым прутом быка — говорят, он не вырастет."
-  ],
-  "en": [
-   "1. If you are touched (struck) with the broom used to sweep the ground, they say you will remain short.",
-   "2. If you strike someone with a willow switch, or carry one in your hands, they say you will remain short.",
-   "3. If you strike an ox with a willow switch, they say it will not grow."
-  ]
- },
- "en_from_ru": true
+  "id": "c209_12",
+  "kind": "prose",
+  "parent": "c209",
+  "summary_only": true,
+  "ru_full": true,
+  "en_full": true,
+  "title": {
+    "ce": "ДЕГӀ ДАККХАР",
+    "ru": "Рост тела",
+    "en": "Physical Growth"
+  },
+  "paras": {
+    "ce": [
+      "1. Лаьтта хьоькху нуй кхетча, лоха вуьсу олу.",
+      "2. ЦӀул сара тоьхча а, иза карахь лелийча - а, лоха вуьсу олу.",
+      "3. Старана цӀула сара тоьхча, цо дегӀ ца доккху олу.",
+      "1-2. ДӀаязбина Арсалиев Шавадис 1980 шеран март баттахь Гуьнахь Тамалаев Адотера. 3. ДӀаязбина Арсалиев Шавадис 1980 шеран март баттахь Гуьнахь Адизов Ӏадизера."
+    ],
+    "ru": [
+      "1. Если тебя заденет метла, которой подметают землю, — говорят, останешься низкорослым.",
+      "2. Если ударить ивовым прутом или носить его в руках — говорят, останешься низкорослым.",
+      "3. Если ударить быка ивовым прутом — говорят, он не вырастет."
+    ],
+    "en": [
+      "1. If you are touched (struck) with the broom used to sweep the ground, they say you will remain short.",
+      "2. If you strike someone with a willow switch, or carry one in your hands, they say you will remain short.",
+      "3. If you strike an ox with a willow switch, they say it will not grow."
+    ]
+  },
+  "en_from_ru": true
 }

@@ -1,32 +1,32 @@
 {
- "id": "c209_07",
- "kind": "prose",
- "parent": "c209",
- "summary_only": true,
- "ru_full": true,
- "en_full": true,
- "title": {
-  "ce": "РИЦКЪА",
-  "ru": "Пропитание (достаток)",
-  "en": "Livelihood and Prosperity"
- },
- "paras": {
-  "ce": [
-   "1. Бутт цӀинлучу хенахь дуьххьара иза гича, карахь ахча я рицкъанах хӀума хилахь, и бутт чекхбаллалц ахча я рицкъа тоъал хир ду олу.",
-   "2. ЦӀерах суйнаш хьуна тӀекхиссалахь - рицкъа догӀу олу.",
-   "3. Харц рицкъа лоьхуш волчунна дуьнено ша бо олу бах, бохам.",
-   "1-2. ДӀаязбина Арсалиев Шавадис 1980 шеран март баттахь Гуьнахь Алсултанова Басартера. 3. ДӀаязбина Арсалива Шавадис 1980 шеран март баттахь Гуьнахь Мукушева Саратера."
-  ],
-  "ru": [
-   "1. Если в новолуние, впервые увидев месяц, в руках окажутся деньги или еда — говорят, до конца этого месяца денег или пропитания будет в достатке.",
-   "2. Если от огня на тебя летят искры — говорят, прибудет богатство.",
-   "3. Ищущему неправедное богатство, мир сам ставит подножку."
-  ],
-  "en": [
-   "1. If at the new moon, when you first see the crescent, you happen to hold money or food in your hands, they say there will be enough money or sustenance until the end of that month.",
-   "2. If sparks from the fire fly at you, they say wealth will come.",
-   "3. For one who seeks unrighteous wealth, the world itself sets a snare."
-  ]
- },
- "en_from_ru": true
+  "id": "c209_07",
+  "kind": "prose",
+  "parent": "c209",
+  "summary_only": true,
+  "ru_full": true,
+  "en_full": true,
+  "title": {
+    "ce": "РИЦКЪА",
+    "ru": "Пропитание (достаток)",
+    "en": "Livelihood and Prosperity"
+  },
+  "paras": {
+    "ce": [
+      "1. Бутт цӀинлучу хенахь дуьххьара иза гича, карахь ахча я рицкъанах хӀума хилахь, и бутт чекхбаллалц ахча я рицкъа тоъал хир ду олу.",
+      "2. ЦӀерах суйнаш хьуна тӀекхиссалахь - рицкъа догӀу олу.",
+      "3. Харц рицкъа лоьхуш волчунна дуьнено ша бо олу бах, бохам.",
+      "1-2. ДӀаязбина Арсалиев Шавадис 1980 шеран март баттахь Гуьнахь Алсултанова Басартера. 3. ДӀаязбина Арсалива Шавадис 1980 шеран март баттахь Гуьнахь Мукушева Саратера."
+    ],
+    "ru": [
+      "1. Если, впервые увидев молодой месяц, держишь в руках деньги или еду, — говорят, до конца месяца денег и пропитания будет вдоволь.",
+      "2. Если от огня в тебя попадут искры — говорят, прибудет достаток.",
+      "3. Ищущему неправедного достатка сам мир ставит подножку — так говорят."
+    ],
+    "en": [
+      "1. If at the new moon, when you first see the crescent, you happen to hold money or food in your hands, they say there will be enough money or sustenance until the end of that month.",
+      "2. If sparks from the fire fly at you, they say wealth will come.",
+      "3. For one who seeks unrighteous wealth, the world itself sets a snare."
+    ]
+  },
+  "en_from_ru": true
 }

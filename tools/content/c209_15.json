@@ -1,29 +1,29 @@
 {
- "id": "c209_15",
- "kind": "prose",
- "parent": "c209",
- "summary_only": true,
- "ru_full": true,
- "en_full": true,
- "title": {
-  "ce": "ИРС",
-  "ru": "Счастье",
-  "en": "Happiness"
- },
- "paras": {
-  "ce": [
-   "1. Бедарна тӀеюьйхина йолуш маха баьккхича, ирс дов олу; бага цӀаза пӀелг биллина тега мега олу.",
-   "2. ЧӀегӀардиго чохь бен бахь ирс (беркат) хир ду олу.",
-   "1. ДӀаязбина Арсалиев Шавадис 1980 шеран март баттахь Гуьнахь Арсалиев Индарбайсера. 2. ДӀаязбина Арсалиев Шавадис 1980 шеран март баттахь Гуьнахь Мукушева Саратера."
-  ],
-  "ru": [
-   "1. Если зашивать одежду, не снимая ее — говорят, счастье уйдет; можно шить, положив в рот мизинец.",
-   "2. Если ласточка вьет гнездо в доме — говорят, будет счастье (благодать)."
-  ],
-  "en": [
-   "1. If you mend a garment without taking it off, they say your happiness will go away; you may sew it with your little finger in your mouth.",
-   "2. If a swallow builds its nest in the house, they say there will be happiness (blessing)."
-  ]
- },
- "en_from_ru": true
+  "id": "c209_15",
+  "kind": "prose",
+  "parent": "c209",
+  "summary_only": true,
+  "ru_full": true,
+  "en_full": true,
+  "title": {
+    "ce": "ИРС",
+    "ru": "Счастье",
+    "en": "Happiness"
+  },
+  "paras": {
+    "ce": [
+      "1. Бедарна тӀеюьйхина йолуш маха баьккхича, ирс дов олу; бага цӀаза пӀелг биллина тега мега олу.",
+      "2. ЧӀегӀардиго чохь бен бахь ирс (беркат) хир ду олу.",
+      "1. ДӀаязбина Арсалиев Шавадис 1980 шеран март баттахь Гуьнахь Арсалиев Индарбайсера. 2. ДӀаязбина Арсалиев Шавадис 1980 шеран март баттахь Гуьнахь Мукушева Саратера."
+    ],
+    "ru": [
+      "1. Если зашивать одежду, не снимая её, — говорят, счастье уйдёт; шить можно, зажав мизинец во рту.",
+      "2. Если ласточка свила гнездо в доме — говорят, в доме будет счастье (благодать)."
+    ],
+    "en": [
+      "1. If you mend a garment without taking it off, they say your happiness will go away; you may sew it with your little finger in your mouth.",
+      "2. If a swallow builds its nest in the house, they say there will be happiness (blessing)."
+    ]
+  },
+  "en_from_ru": true
 }

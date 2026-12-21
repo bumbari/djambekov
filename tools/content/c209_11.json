@@ -1,29 +1,29 @@
 {
- "id": "c209_11",
- "kind": "prose",
- "parent": "c209",
- "summary_only": true,
- "ru_full": true,
- "en_full": true,
- "title": {
-  "ce": "НУСКАЛ",
-  "ru": "Невестка",
-  "en": "Daughter-in-law"
- },
- "paras": {
-  "ce": [
-   "1. Нускал доссинчара хьуш долу хьевлан шун дадийча, зуда цӀа йоьду олу.",
-   "2. Нускал хелхадаьлча, майра кураволу олу.",
-   "1. ДӀаязбина Арсалиев Шавадис 1980 шеран март баттахь Гуьнахь Алсултанов Ӏадсаламера. 2. ДӀаязбина Арсалиев Шавадис 1980 шеран март баттахь Гуьнахь Адизов Ӏадизера."
-  ],
-  "ru": [
-   "1. Если у тех, кто привез невесту, украдут поднос с халвой — говорят, женщина вернется домой (разведется).",
-   "2. Если невестка пойдет в пляс — говорят, муж зазнается."
-  ],
-  "en": [
-   "1. If a tray of halva is stolen from those who brought the bride, they say the woman will return home (divorce).",
-   "2. If the daughter-in-law breaks into a dance, they say her husband will grow arrogant."
-  ]
- },
- "en_from_ru": true
+  "id": "c209_11",
+  "kind": "prose",
+  "parent": "c209",
+  "summary_only": true,
+  "ru_full": true,
+  "en_full": true,
+  "title": {
+    "ce": "НУСКАЛ",
+    "ru": "Невестка",
+    "en": "Daughter-in-law"
+  },
+  "paras": {
+    "ce": [
+      "1. Нускал доссинчара хьуш долу хьевлан шун дадийча, зуда цӀа йоьду олу.",
+      "2. Нускал хелхадаьлча, майра кураволу олу.",
+      "1. ДӀаязбина Арсалиев Шавадис 1980 шеран март баттахь Гуьнахь Алсултанов Ӏадсаламера. 2. ДӀаязбина Арсалиев Шавадис 1980 шеран март баттахь Гуьнахь Адизов Ӏадизера."
+    ],
+    "ru": [
+      "1. Если у сопровождающих невесту украдут поднос с халвой, который они несут, — говорят, невестка вернётся в родительский дом.",
+      "2. Если невестка пустится в пляс — говорят, муж станет заносчивым."
+    ],
+    "en": [
+      "1. If a tray of halva is stolen from those who brought the bride, they say the woman will return home (divorce).",
+      "2. If the daughter-in-law breaks into a dance, they say her husband will grow arrogant."
+    ]
+  },
+  "en_from_ru": true
 }

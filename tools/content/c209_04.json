@@ -1,47 +1,47 @@
 {
- "id": "c209_04",
- "kind": "prose",
- "parent": "c209",
- "summary_only": true,
- "ru_full": true,
- "en_full": true,
- "title": {
-  "ce": "НЕКЪ",
-  "ru": "Дорога",
-  "en": "The Road"
- },
- "paras": {
-  "ce": [
-   "1. Ӏаьржачу цициго некъ хадийча, некъ ца тов олу.",
-   "2. Яьсса ведарш дуьхьал кхетча, некъ ца тов олу, ткъа - юьзна ведарш дуьхьал кхетча, тов олу.",
-   "3. Къорзачу цициго некъ хадийча, некъ тов олу.",
-   "4. Новкъа воьдучу хенахь жиманиг хьалха ваьккхича, некъ бацло олу, ткъа воккханиг хьалха хилча, некъ тов олу.",
-   "5. Новкъа волуш тӀехь йолчу хӀуманна маха баьккхича, некъ ца тов олу.",
-   "6. ДӀа-схьа ваха кечвеллачунна тӀаьхьа кхайкхича, некъ ца тов олу.",
-   "7. Нагахь дӀа-схьа ваха ваьллачара вуха верзахь, некъ ца тов олу.",
-   "8. Мича воьдуш ву аьлча, некъ ца тов олу.",
-   "1-2, 8. ДӀаязбина Арсалиев Шавадис 1980 шеран март баттахь Гуьнахь Адизов Ӏадизера. 3. ДӀаязбина Арсалиев Шавадис 1980 шеран март баттахь Гуьнахь Джанаралиев Ӏимранера. 4-7. ДӀаязбина Арсалиев Шавадис 1980 шеран март баттахь Гуьнахь Арсалиев Индарбайсера."
-  ],
-  "ru": [
-   "1. Если черная кошка перебежит дорогу — говорят, дорога не удастся.",
-   "2. Если навстречу попадутся пустые ведра — говорят, дорога не удастся, а если полные ведра — удастся.",
-   "3. Если пестрая кошка перебежит дорогу — говорят, дорога удастся.",
-   "4. Если при отправлении в путь пустить младшего вперед — говорят, дорога сократится, а если старший идет впереди — дорога удастся.",
-   "5. Если при отправлении в путь зашить что-нибудь из одежды на себе — говорят, дорога не удастся.",
-   "6. Если окликнуть вслед того, кто собрался в путь — говорят, дорога не удастся.",
-   "7. Если собравшийся в путь вернется назад — говорят, дорога не удастся.",
-   "8. Если спросить «куда идешь?» — говорят, дорога не удастся."
-  ],
-  "en": [
-   "1. If a black cat runs across the road, they say the journey will not go well.",
-   "2. If you meet empty buckets, they say the journey will not go well, and if full buckets, it will go well.",
-   "3. If a speckled cat runs across the road, they say the journey will go well.",
-   "4. If, when setting out, the younger one is let go first, they say the road will be shorter, and if the elder goes first, the journey will go well.",
-   "5. If, when setting out, you sew something on a garment while wearing it, they say the journey will not go well.",
-   "6. If you call out after someone who has set out on a journey, they say the journey will not go well.",
-   "7. If someone who has set out on a journey turns back, they say the journey will not go well.",
-   "8. If you ask, \"Where are you going?\" they say the journey will not go well."
-  ]
- },
- "en_from_ru": true
+  "id": "c209_04",
+  "kind": "prose",
+  "parent": "c209",
+  "summary_only": true,
+  "ru_full": true,
+  "en_full": true,
+  "title": {
+    "ce": "НЕКЪ",
+    "ru": "Дорога",
+    "en": "The Road"
+  },
+  "paras": {
+    "ce": [
+      "1. Ӏаьржачу цициго некъ хадийча, некъ ца тов олу.",
+      "2. Яьсса ведарш дуьхьал кхетча, некъ ца тов олу, ткъа - юьзна ведарш дуьхьал кхетча, тов олу.",
+      "3. Къорзачу цициго некъ хадийча, некъ тов олу.",
+      "4. Новкъа воьдучу хенахь жиманиг хьалха ваьккхича, некъ бацло олу, ткъа воккханиг хьалха хилча, некъ тов олу.",
+      "5. Новкъа волуш тӀехь йолчу хӀуманна маха баьккхича, некъ ца тов олу.",
+      "6. ДӀа-схьа ваха кечвеллачунна тӀаьхьа кхайкхича, некъ ца тов олу.",
+      "7. Нагахь дӀа-схьа ваха ваьллачара вуха верзахь, некъ ца тов олу.",
+      "8. Мича воьдуш ву аьлча, некъ ца тов олу.",
+      "1-2, 8. ДӀаязбина Арсалиев Шавадис 1980 шеран март баттахь Гуьнахь Адизов Ӏадизера. 3. ДӀаязбина Арсалиев Шавадис 1980 шеран март баттахь Гуьнахь Джанаралиев Ӏимранера. 4-7. ДӀаязбина Арсалиев Шавадис 1980 шеран март баттахь Гуьнахь Арсалиев Индарбайсера."
+    ],
+    "ru": [
+      "1. Если чёрная кошка перебежит дорогу — говорят, путь будет неудачным.",
+      "2. Если навстречу попадутся пустые вёдра — говорят, путь будет неудачным; если вёдра полные — путь будет удачным.",
+      "3. Если дорогу перебежит пёстрая кошка — говорят, путь будет удачным.",
+      "4. Если перед отправлением в путь вперёд пустить младшего — говорят, дорога станет короче; если же впереди пойдёт старший — путь будет удачным.",
+      "5. Если в пути заплатить за какую-либо вещь, которая при тебе, — говорят, путь будет неудачным.",
+      "6. Если окликнуть вслед человеку, собравшемуся в дорогу, — говорят, путь будет неудачным.",
+      "7. Если отправившийся в путь вернётся обратно — говорят, путь будет неудачным.",
+      "8. Если спросить отправляющегося: «Куда идёшь?» — говорят, путь будет неудачным."
+    ],
+    "en": [
+      "1. If a black cat runs across the road, they say the journey will not go well.",
+      "2. If you meet empty buckets, they say the journey will not go well, and if full buckets, it will go well.",
+      "3. If a speckled cat runs across the road, they say the journey will go well.",
+      "4. If, when setting out, the younger one is let go first, they say the road will be shorter, and if the elder goes first, the journey will go well.",
+      "5. If, when setting out, you sew something on a garment while wearing it, they say the journey will not go well.",
+      "6. If you call out after someone who has set out on a journey, they say the journey will not go well.",
+      "7. If someone who has set out on a journey turns back, they say the journey will not go well.",
+      "8. If you ask, \"Where are you going?\" they say the journey will not go well."
+    ]
+  },
+  "en_from_ru": true
 }
