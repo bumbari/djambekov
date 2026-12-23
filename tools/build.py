@@ -73,6 +73,8 @@ def vocab(ids, G):
 
 def songs_panel(p, l, ents, G, used):
     out = []
+    if l == 'en' and p.get('en_from_ru'):
+        out.append('<p class="sub">English translation made from the Russian text.</p>')
     for v in p['variants']:
         n = v['n']
         out.append(f'<article class="song" id="{l}-v{n or 0}">')
