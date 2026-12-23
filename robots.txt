@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bumbari.github.io/djsmbekov/sitemap.xml
