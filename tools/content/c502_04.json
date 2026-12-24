@@ -4,8 +4,8 @@
  "parent": "c502",
  "title": {
   "ce": "ДӀАВАХА ЦА КХЕТТА ХЬАША",
-  "ru": "Гость, не умевший уходить",
-  "en": "The Guest Who Couldn’t Take a Hint"
+  "ru": "Гость, который всё не уезжал",
+  "en": "The Guest Who Would Not Leave"
  },
  "paras": {
   "ce": [
@@ -20,26 +20,26 @@
    "Кхин цхьа гӀиллакх дика ду хьан, Шартес, дӀа ваха а саготту вац хьо, - аьлла."
   ],
   "ru": [
-   "Приехал гость. Жены хозяина дома дома не было. Хозяин выставил гостю перед ним то, что нашлось у него дома. Гость пробыл два дня, три дня и не убирается.",
-   "Домашняя еда кончилась, оглядевшись по сторонам, поесть ничего не нашлось. До прихода жены эти двое обнаружили ведро с отстоявшимся молоком. Выпили и кончили это молоко. Потом оба залезли на кровать и повернулись лицом друг к другу. Вспоминая проведенное ими время, завели беседу.",
-   "Гость Шартес начал свою речь:-",
-   "Быть среди детей не последним было моим добрым обычаем, - сказал он.-",
-   "Оно и было так, - ответил хозяин Шемалю.-",
-   "Идя на вечерку, никогда не просить чувяков у друга было моим добрым обычаем, - сказал гость во вторую очередь.-",
-   "Оно и было так, - ответил ему хозяин.",
-   "Когда гость донельзя расхвалил сам себя, хозяин сказал гостю, говорят:-",
-   "Еще один обычай у тебя хорош, Шартес, уходя ты не беспокоишь, - сказал он."
+   "Приехал, говорят, гость. Жены хозяина дома не было, и хозяин сам выставил гостю всё, что нашлось. А гость прожил день, другой, третий и всё не уезжает.",
+   "Вся еда в доме вышла, куда ни глянь — есть нечего. Нашлось только ведро молока, которое жена надоила перед уходом, — они вдвоём выпили и его. Потом оба улеглись на кровати лицом друг к другу и пустились в разговоры, вспоминая прожитые годы.",
+   "Гость, которого звали Шартес, начал так:",
+   "— Был у меня добрый обычай: среди ребят никогда не плошать.",
+   "— Что было, то было, — отозвался хозяин Шамиль.",
+   "— Был у меня и другой добрый обычай: собираясь на вечеринку, никогда не просить у друга чувяки, — продолжал гость.",
+   "— Что было, то было, — ответил хозяин.",
+   "Когда гость вдоволь себя нахвалил, хозяин сказал ему, говорят:",
+   "— Есть у тебя, Шартес, и ещё один прекрасный обычай: об отъезде ты нисколько не тревожишься."
   ],
   "en": [
-   "A guest had arrived. The master of the house's wife was not at home. The master of the house set before the guest whatever he found inside for himself. The guest stayed for two days, three days, and would not leave.",
-   "The food in the house had run out, and when they looked this way and that, no food to eat was found. Before the wife came back, the two of them found a bucket of settled milk standing on the floor. They drank that milk up completely. Then both climbed onto the bed and turned face to face. Recalling the time they had spent, he started a conversation.",
-   "The guest Shartes began his speech:-",
-   "\"Among children, not being mean was a good custom of mine,\" he said.-",
-   "\"Indeed it was,\" the master of the house replied to Shemal.-",
-   "\"Going to a gathering, never asking a friend for soft leather shoes was also a good custom of mine,\" said the guest a second time.-",
-   "\"Indeed it was,\" the master of the house replied to him.",
-   "When the guest had gone on praising himself endlessly, the master of the house said to the guest, they say:-",
-   "\"Another custom of yours is good, Shartes, when you leave, you do not cause worry,\" he said."
+   "A guest came, they say. The host’s wife was away, so the host himself set before the guest whatever there was. But the guest stayed a day, then two, then three, and still did not leave.",
+   "All the food in the house ran out; wherever you looked, there was nothing to eat. All they found was a bucket of milk that the wife had left after milking before she went away, and the two of them finished that too. Then both lay down on the bed facing each other and fell to talking, recalling the years gone by.",
+   "The guest, whose name was Shartes, began like this:",
+   "“I had a fine habit: among the lads I was never the one to fall short.”",
+   "“So it was, so it was,” replied the host, Shamil.",
+   "“And I had another fine habit: when I went to an evening gathering, I never asked a friend to lend me his slippers,” the guest went on.",
+   "“So it was, so it was,” the host answered.",
+   "When the guest had praised himself to his heart’s content, the host said to him, they say:",
+   "“You have one more excellent habit, Shartes: you never trouble yourself about leaving.”"
   ]
  },
  "note": {

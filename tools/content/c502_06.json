@@ -4,8 +4,8 @@
  "parent": "c502",
  "title": {
   "ce": "ШИ КЪУ",
-  "ru": "Два старика",
-  "en": "Two Old Men"
+  "ru": "Два вора",
+  "en": "Two Thieves"
  },
  "paras": {
   "ce": [
@@ -15,16 +15,16 @@
    "Етт узу хан хилла-кх, - жоп делла сахьт лачкъийнчо."
   ],
   "ru": [
-   "Ши къу хилла набахте чу воьллина: цхьаъ - сахьт лачкъорний, шолгӀаниг - етт лачкъорний. Шаьшшиъ лацаран бахьана дийцина цара вовшашна.",
-   "Кхано Ӏаш, етт лачкъийнчо:-",
-   "Мас сахьта даьлла вайна? - аьлла, хаьттина.-",
-   "Етт узу хан хилла-кх, - жоп делла сахьт лачкъийнчо."
+   "Сидели в тюрьме два вора: один за кражу часов, другой за кражу коровы. Рассказали они друг другу, за что их взяли.",
+   "Наутро тот, что украл корову, спрашивает:",
+   "— Который у нас теперь час?",
+   "— Да уж пора коров доить, — ответил тот, что украл часы."
   ],
   "en": [
-   "Two thieves were put into prison: one - for stealing a watch, the second - for stealing a cow. They told each other the reason for their being caught.",
-   "Later, sitting [there], the one who stole the cow:-",
-   "How many hours have passed for us? - he asked, and said.-",
-   "It has become the time to drag the cow, - answered the one who stole the watch."
+   "Two thieves were in prison: one for stealing a watch, the other for stealing a cow. They told each other what they had been caught for.",
+   "The next day the cow thief asked:",
+   "“What time would it be now?”",
+   "“Time to milk the cows,” answered the watch thief."
   ]
  },
  "note": {

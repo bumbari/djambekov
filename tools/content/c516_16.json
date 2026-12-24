@@ -4,8 +4,8 @@
  "parent": "c516",
  "title": {
   "ce": "ИРЧОХ МИЛА ВУ?",
-  "ru": "Кто некрасив?",
-  "en": "Who Is Ugly?"
+  "ru": "Кто из нас урод?",
+  "en": "Which of Us Is Ugly?"
  },
  "paras": {
   "ce": [
@@ -15,16 +15,16 @@
    "Деллахь хуур дара-кх, хьо чохь ца хилча-м..."
   ],
   "ru": [
-   "Цхьана зудчо шен цӀийндега аьлла:-",
-   "Ва стаг, ирчаниг аьлла мохь тоьхча, ма хьоьга беттий хуур дара...",
-   "Вукхо жоп делла:-",
-   "Деллахь хуур дара-кх, хьо чохь ца хилча-м..."
+   "Одна женщина сказала мужу:",
+   "— Муженёк, если бы кто крикнул: «Эй, урод!» — ты бы сразу понял, что зовут тебя...",
+   "А он ответил:",
+   "— Ей-богу, понял бы — если бы тебя не было дома..."
   ],
   "en": [
-   "One woman said to her husband:",
-   "- Oh man, if someone shouts \"ugly one\", they would know whether they are cursing you...",
-   "The other answered:",
-   "- By God, they would know indeed, if you were not at home..."
+   "A woman said to her husband:",
+   "“Husband, if someone shouted, ‘Hey, ugly!’ you’d know at once he was calling you…”",
+   "And he answered:",
+   "“By God, I would, if you weren’t at home…”"
   ]
  },
  "note": {

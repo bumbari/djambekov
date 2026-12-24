@@ -4,8 +4,8 @@
  "parent": "c502",
  "title": {
   "ce": "КЪУ",
-  "ru": "Медведь",
-  "en": "The Bear"
+  "ru": "Вор",
+  "en": "The Thief"
  },
  "paras": {
   "ce": [
@@ -19,10 +19,24 @@
    "Хевзина бахана туькана дӀакхаьчча, хехочо дӀа ма-вехккара, Ӏуьллуш карийна царна къу."
   ],
   "ru": [
-   "Жил-быль один беноевец. Поймал он вора, приставив к нему ружье. Связав ему ноги, он положил его у себя в бутке и пошел заявить властям. В милиции удивились, когда тот передал весть, что он связал ноги вору и оставил его лежать.- Ой, как же так привязывают вора, чтобы он не ушел, связав ему ноги, он же уйдет, - заволновались милиционеры. - Из какого ты тейпа рода, а? - спросили они наконец.- Из беноевцев, - ответил без тени сомнения охранник.- Тогда понятно, - сказали, улыбнувшись, милиционеры. - Ступай, неси свою службу, твой вор уже ушел.- Не уйдет, - уверенно ответил охранник.- С чего ты это говоришь? - спросили те.- Потому что он тоже беноевец, - ответил охранник, - ему и в голову не придет развязываться и уходить...Добравшись пешком до магазина, как только охранник развязал его, вор обнаружился лежащим там же."
+   "Служил сторожем один беноевец. Поймал он вора, наставил на него ружьё, связал ему ноги, уложил у себя в будке и пошёл заявить властям. В милиции удивились, когда он сообщил, что связал вору ноги и оставил его лежать.",
+   "— Да разве так вора вяжут? Развяжет себе ноги и уйдёт! — всполошились милиционеры. — Ты из какого тейпа будешь? — спросили они наконец.",
+   "— Из беноевцев, — без тени сомнения ответил сторож.",
+   "— Тогда всё понятно, — рассмеялись милиционеры. — Ступай, сторожи дальше, ушёл уже твой вор.",
+   "— Не уйдёт, — стоял на своём сторож.",
+   "— Почему ты так думаешь? — спросили те.",
+   "— Да он тоже беноевец, — ответил сторож. — Ему и в голову не придёт развязаться и уйти...",
+   "Дошли они до того магазина, который он сторожил, и нашли вора лежащим там же, где сторож его оставил."
   ],
   "en": [
-   "Once upon a time there was a Benoy man. He caught a thief, setting a gun at him. Having tied his feet and laid him down in his guardhouse, he went to report it to the authorities."
+   "A man from Benoy was working as a watchman. He caught a thief, held him at gunpoint, tied up his legs, laid him down in his hut and went to report it to the authorities. The police were amazed to hear that he had tied the thief’s legs and left him lying there.",
+   "“Is that how you tie up a thief? He’ll untie his legs and be off!” cried the policemen in alarm. “Which teip are you from?” they asked at last.",
+   "“From Benoy,” the watchman answered without a shadow of doubt.",
+   "“Then it all makes sense,” laughed the policemen. “Off you go and carry on guarding. Your thief has already gone.”",
+   "“He won’t have gone,” the watchman insisted.",
+   "“What makes you think so?” they asked.",
+   "“Because he’s from Benoy too,” said the watchman. “It would never enter his head to untie himself and leave…”",
+   "When they reached the shop he was guarding, they found the thief lying right where the watchman had left him."
   ]
  },
  "note": {

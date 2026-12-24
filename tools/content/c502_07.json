@@ -4,8 +4,8 @@
  "parent": "c502",
  "title": {
   "ce": "ДОГЦӀЕНАЛЛА",
-  "ru": "Самодовольство",
-  "en": "Complacency"
+  "ru": "Простодушие",
+  "en": "Plain Honesty"
  },
  "paras": {
   "ce": [
@@ -18,23 +18,22 @@
    "Вуо болу дела балийна-кх, - аьлла, жоп делла етт болчо."
   ],
   "ru": [
-   "Был один человек, который пошел на базар продавать корову. Кто-то подошел к нему и спросил:",
-   "- Разве эта твоя корова не так мала телом?",
-   "- Хотя она и мала телом, но по возрасту-то она вовсе не мала, мол.",
-   "- Ой, а сколько молока она дает, литра два-три будет?",
-   "- Будет, если дотянешь до того, сколько ты себе представляешь, мол.",
-   "- А зачем ты привел ее на базар?",
-   "- Из-за того, что она плохая, привел-де, - ответил хозяин коровы."
+   "Пошёл один человек на базар продавать корову. Подходит к нему кто-то и спрашивает:",
+   "— Не мелковата ли твоя корова?",
+   "— Ростом, может, и невелика, да годами не мала.",
+   "— А молока много даёт? Литра два-три будет?",
+   "— Будет, если доить до самой осени.",
+   "— Зачем же ты тогда привёл её на базар?",
+   "— Оттого и привёл, что плохая, — ответил хозяин коровы."
   ],
   "en": [
-   "One man went to the market to sell a cow, they say.",
-   "Someone came up to him and asked this one:",
-   "\"Is not this cow of yours too small in body?\"",
-   "\"Even if it is small in body, by age this one is not small, you see.\"",
-   "\"Oh, how much milk does it give, will it be two or three liters?\"",
-   "\"It will be, if you milk it up to as much as you can picture.\"",
-   "\"Then why did you bring it to the market?\"",
-   "\"I brought it because it is bad,\" said the owner of the cow, giving his answer."
+   "A man went to the market to sell a cow. Someone came up and asked him:",
+   "“Isn’t your cow rather small?”",
+   "“Small in size she may be, but she’s not small in years.”",
+   "“And does she give much milk? Will it be two or three litres?”",
+   "“It will, if you go on milking till autumn.”",
+   "“Then why did you bring her to market?”",
+   "“I brought her because she’s no good,” said the cow’s owner."
   ]
  },
  "note": {
