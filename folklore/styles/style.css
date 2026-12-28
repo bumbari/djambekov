@@ -128,10 +128,22 @@ ol.toc a:hover .t-ce{text-decoration:underline}
 .t-tr [lang=en]::before{content:' / '}
 .toc.book>li{padding:.1rem 0}
 .soon{color:var(--muted)}
-.toc.book a{font-weight:700}
+.toc.book a{font-weight:700;color:var(--ink);text-decoration:none;display:block;padding:.45rem 0}
+.toc.book a:hover{text-decoration:underline}
+.toc.book>li{border-top:1px solid var(--line)}
 @media (max-width:34rem){
   body{font-size:1.0625rem}
   .title{font-size:1.45rem}
   .ent{grid-template-columns:1fr}
 }
-@media print{.tabs,.pager,.skip{display:none}.js .panel{display:block}}
+@media print{.tabs,.pager,.skip,.jump,.top,.search{display:none}}
+
+.song{scroll-margin-top:3.5rem}
+.search{width:100%;min-height:44px;padding:.4rem .75rem;font:1rem var(--sans);color:var(--ink);background:var(--raised);border:1px solid var(--line);border-radius:4px;margin-bottom:.75rem}
+[data-filter]>[hidden],.toc[hidden]{display:none}
+.jump nav{display:flex;flex-wrap:wrap;gap:.25rem}
+.jump a{min-width:44px;min-height:44px;display:grid;place-items:center;border:1px solid var(--line);font:1rem var(--sans)}
+.top{position:fixed;right:.75rem;bottom:.75rem;padding:.5rem .75rem;background:var(--raised);border:1px solid var(--line);border-radius:4px;font:.9rem var(--sans)}
+.pager a{flex-direction:column;justify-content:center;flex:1;text-align:center;min-width:0}
+.pager small{max-width:100%;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;color:var(--muted)}
+.ent dd a{display:block;font-size:.9rem}
