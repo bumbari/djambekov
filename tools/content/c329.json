@@ -12,6 +12,7 @@
    "n": null,
    "ce": [
     [
+     "I",   
      "Ша веза ца ваьлла маьрша стаг вийна,",
      "Валал воцчу хенахь ден-ненах ваьлла,",
      "Валал воцчу хенахь нийсархойх ваьлла,",
@@ -76,6 +77,7 @@
      "Набарна ма вижир и дика ши кӀант."
     ],
     [
+     "II",   
      "Нур дашо можа малх кхетале хӀалха,",
      "Син метта топ кхетта цӀен экха санна,",
      "ТӀехьа ши куьг тоьхна,",
@@ -115,6 +117,7 @@
      "Олуш, цӀехьа ма ва вирзир жерочун жима кӀант."
     ],
     [
+     "III",   
      "Буьйсанан цхьа зама яьллачу хенахь",
      "Буьйсанан кхозлагӀчу декъехь,",
      "Йолаелла чуяхар цу хьешийн ото чу кӀант вина ва нана,",
@@ -138,6 +141,7 @@
      "Олуш, лен велира кӀант вина нана."
     ],
     [
+     "IV",   
      "Ша веха жима юрт хьийзаш сурт ва хӀуттуш,",
      "Йоккхачу гӀайгӀина шен корта базбелла,",
      "Ша цӀехьа ма веар жерочун жима кӀант.",
@@ -239,7 +243,10 @@
      "Ша халха ма хьаьвзир кӀант вина и нана.",
      "Дуьттаца шок етта цӀен горга болат тур",
      "Баттара даьккхина, сел чехка божийра",
-     "Шен ненан корта жерочун цу кӀанта.",
+     "Шен ненан корта жерочун цу кӀанта."
+    ],
+    [
+     "V",   
      "Вахан дӀа ма кхечир жерочун жима кӀант,",
      "Ша йоьлхуш ма карийр шен мерза ва езар.",
      "- Дакъаза ма яла, шен мерза ва езар,",
@@ -276,6 +283,7 @@
      "Бохуш, лен ма елир цуьн мерза ва езар."
     ],
     [
+     "VI",   
      "Ша сиха ма хьаьдир жерочун жима кӀант",
      "Буьйсанан ва кийрахь Сосанан цу мере,",
      "Вахана дӀа ма кхечир Сосанан цу мере,",
@@ -300,6 +308,7 @@
    ],
    "ru": [
     [
+     "I",   
      "Не по своей охоте убив вольного человека,",
      "В пору, когда не время расставаться с отцом и матерью,",
      "В пору, когда не время расставаться со сверстниками,",
@@ -364,6 +373,7 @@
      "Уснули те двое добрых молодцев."
     ],
     [
+     "II",   
      "Прежде чем взошло жёлтое лучезарное солнце,",
      "Словно зверь, которому пуля попала в самое нутро,",
      "Упершись сзади обеими руками,",
@@ -403,6 +413,7 @@
      "Так сказав, повернул домой молодой сын вдовы."
     ],
     [
+     "III",   
      "А когда миновала часть ночи,",
      "В третью долю ночи,",
      "Стала входить в кунацкую родившая сына мать,",
@@ -426,6 +437,7 @@
      "Так сказала родившая сына мать."
     ],
     [
+     "IV",   
      "Виделось ему село, где он жил,",
      "От великого горя шла кругом голова,",
      "Когда возвращался домой молодой сын вдовы.",
@@ -527,7 +539,10 @@
      "Пустилась в пляс, родившая сына мать.",
      "Звонкую, кованную из красной стали саблю",
      "Выхватив из ножен, так быстро снёс",
-     "Тот сын вдовы голову своей матери.",
+     "Тот сын вдовы голову своей матери."
+    ],
+    [
+     "V",   
      "Пришёл и вошёл молодой сын вдовы",
      "И застал в слезах свою милую возлюбленную.",
      "«Не пропадать бы тебе, милая моя возлюбленная,",
@@ -564,6 +579,7 @@
      "Так сказала его милая возлюбленная."
     ],
     [
+     "VI",   
      "Быстро помчался молодой сын вдовы",
      "Среди ночи на тот Сосанов отрог,",
      "Добрался до того Сосанова отрога,",
@@ -579,6 +595,7 @@
      "Те двое добрых молодцев на том Сосановом отроге."
     ],
     [
+     "***",   
      "Да не будет у наших близких таких отца и матери,",
      "А коли не миновать, чтобы такие были на свете,",
      "Пусть постигнет их смерть, а остановятся — пусть настигнет хворь,",
@@ -588,6 +605,7 @@
    ],
    "en": [
     [
+     "I",   
      "Having killed a free man through no wish of his own,",
      "At a time of life too early to be parted from father and mother,",
      "At a time of life too early to be parted from his fellows,",
@@ -652,6 +670,7 @@
      "Those two fine young men fell asleep."
     ],
     [
+     "II",   
      "Before the golden, radiant sun had risen,",
      "Like a beast struck to the vitals by a bullet,",
      "Pushing off behind him with both hands,",
@@ -691,6 +710,7 @@
      "So saying, the widow’s young son turned for home."
     ],
     [
+     "III",   
      "And when part of the night had passed,",
      "In the third part of the night,",
      "Into the guest room came the mother who bore a son,",
@@ -714,6 +734,7 @@
      "So said the mother who bore a son."
     ],
     [
+     "IV",   
      "The village where he lived rose before his eyes,",
      "His head swam with his great grief,",
      "As the widow’s young son came back home.",
@@ -751,7 +772,7 @@
      "So saying, Tarkho’s young son took his stand,",
      "And that son of the widow fired his gun,",
      "Straight to the heart he struck Tarkho’s son,",
-     "With red grass* in his mouth, like a grey stag,",
+     "With red grass in his mouth, like a grey stag,",
      "With blood welling from his mouth, with blue lead in his breast,",
      "Tarkho’s young son fell dying,",
      "And the widow’s young son turned for home.",
@@ -815,7 +836,10 @@
      "Fell to dancing, the mother who bore a son.",
      "His ringing sabre of red steel",
      "He drew from its sheath, and swiftly struck off,",
-     "That son of the widow, his mother’s head.",
+     "That son of the widow, his mother’s head."
+    ],
+    [
+     "V",   
      "On went the widow’s young son and came",
      "And found his sweet beloved weeping.",
      "“May you not perish, my sweet beloved,",
@@ -852,6 +876,7 @@
      "So said his sweet beloved."
     ],
     [
+     "VI",   
      "Swiftly sped the widow’s young son",
      "In the depth of night to that spur of Sosan,",
      "He came to that spur of Sosan,",
@@ -867,6 +892,7 @@
      "Those two fine young men on that spur of Sosan."
     ],
     [
+     "***",   
      "May those dear to us never have such a father and mother,",
      "And if it cannot be but that such there are,",
      "May death overtake them, may sickness strike them when they stop,",
