@@ -87,16 +87,16 @@
         [
           "Видел ли ты эту высокую гору,",
           "Бросал ли ты на него свой взгляд?",
-          "Моя честь размером с эту гору,",
+          "Гордости во мне больше, чем в той горе,",
           "Я смогу жить и без тебя."
         ]
       ],
       "en": [
         [
-          "Why does my soul wander, they say?",
-          "Why does my soul grow tight, they say?",
-          "Is it that I am becoming doomed, they say?",
-          "Or is it that I am becoming blessed, they say?"
+          "Why is my soul so restless, I wonder?",
+          "Why does my soul grow tight, I wonder?",
+          "Am I to be doomed, I wonder,",
+          "Or am I to be happy, I wonder?"
         ],
         [
           "Evening will be, they say to me,",
@@ -126,7 +126,7 @@
           "And that high mountain with a forest,",
           "Did you cast an eye upon it?",
           "It has more yakh [honor] than that mountain,",
-          "If she separates from you, she will wander."
+          "Even parted from you, I will get by."
         ]
       ],
       "note": {
@@ -173,7 +173,7 @@
           "В то прекрасное утро, в тот испуганный день.",
           "В тот прекрасный вечер, в тот испуганный день.",
           "В те прекрасные твои слова, в тот испуганный день.",
-          "Разве ты скажешь мне, что я не покрою голову папахой?"
+          "Разве ты говорил мне, что не наденешь на голову папаху?"
         ],
         [
           "Ничего, что на утро я тоскливо смотрю,",
@@ -182,9 +182,9 @@
           "Сколько же еще будет топтать эту черную землю солнце."
         ],
         [
-          "Дависа, была бы возможность утро тебе показать,",
-          "Дависа, была бы возможность вечер тебе показать,",
-          "Дависа, была бы возможность грудь тебе показать,",
+          "Ах, если бы можно было показать тебе утро,",
+          "Ах, если бы можно было показать тебе вечер,",
+          "Ах, если бы можно было открыть тебе грудь,",
           "Любящее тебя, болящее сердце тебе показать."
         ]
       ],
@@ -199,7 +199,7 @@
           "On that beautiful morning, on the dismayed day.",
           "On that beautiful evening, on the dismayed day.",
           "On those beautiful words of yours, on the dismayed day.",
-          "Will you not put the hat on your head, do you tell me?"
+          "Did you tell me you would not put a papakha on your head?"
         ],
         [
           "It matters not that I look sorrowfully toward the morning,",
@@ -208,9 +208,9 @@
           "How much longer will this sun tread upon the black earth."
         ],
         [
-          "Davisa, there would be a way to show you the morning,",
-          "Davisa, there would be a way to show you the evening,",
-          "Davisa, there would be a way to show you the chest,",
+          "Ah, if only I could show you the morning,",
+          "Ah, if only I could show you the evening,",
+          "Ah, if only I could open my breast to you,",
           "To show you the heart that loves and aches for you."
         ]
       ],
@@ -239,13 +239,13 @@
         [
           "Вечер ли ты намерен испортить?",
           "Утро ли ты намерен испортить?",
-          "Когда от тебя отрекусь я, когда я буду умирать,",
-          "Позволить ли ты мне жениться на другой?"
+          "Когда, разлучённая с тобой, я буду умирать,",
+          "Неужто тогда ты захочешь взять меня замуж?"
         ],
         [
-          "Мне вечер ведь не наступает,",
-          "Мне утро ведь не наступает,",
-          "Пока жив рожденный матерью,",
+          "Для меня вечер ведь не рушится,",
+          "Для меня утро ведь не рушится,",
+          "Пока жив мой брат, рождённый той же матерью,",
           "Мир для меня ведь не рушится."
         ]
       ],
@@ -254,12 +254,12 @@
           "Are you about to ruin the evening?",
           "Are you about to ruin the morning?",
           "When I am parted from you, when I am dying,",
-          "Are you determined to let me be taken in marriage?"
+          "Will you then want to take me as your bride?"
         ],
         [
-          "To me the evening does not come,",
-          "To me the morning does not come,",
-          "As long as he born of mother is alive,",
+          "For me the evening does not collapse,",
+          "For me the morning does not collapse,",
+          "As long as my brother, my mother’s son, is alive,",
           "The world for me does not perish."
         ]
       ],
@@ -376,19 +376,19 @@
           "Поутру у окна стоя,",
           "Вечером у окна стоя,",
           "Плакать будет маленький птенец,",
-          "Звоня матери, которой не будет.",
+          "Зовя мать, которой не будет.",
           "Поутру в окно заглядывая,",
           "Вечером в окно заглядывая,",
           "Плачь, птенец, «мама» говоря,",
           "Не придет ли отец на помощь.",
-          "Через Яссал теленка пригнав,",
-          "Через Яссал мать пригнав,",
+          "Телёнка отогнав по ту сторону Яссала,",
+          "Мать-корову — по эту сторону Яссала,",
           "Приди, мама, к тем двоим прислушайся,",
           "Это заставило бы тебя вспомнить меня о мне.",
           "Большие леса рубить ли надо было,",
           "Их выравнивая, укладывать ли надо было,",
           "Узнав, что своего маленького птенца увижу,",
-          "Миру простить разве нельзя было бы.",
+          "Разве не обошла бы я весь мир?",
           "Об этом утре не думая,",
           "Об этом вечере не думая,",
           "О маленьком птенце не думая,",
@@ -401,10 +401,10 @@
           "Плачущей и рыдающей меня не увидя,",
           "Подумают ровесницы,",
           "Что у меня за птенца сердце не болит.",
-          "Этих утр матерью пусть буду,",
-          "Этих вечеров матерью пусть буду,",
+          "Пусть умрёт мать этих утр,",
+          "Пусть умрёт мать этих вечеров,",
           "Среди всего, что случается между ними",
-          "Дочери, сына матерью пусть буду."
+          "Пусть умрёт мать дочери и сына."
         ]
       ],
       "en": [
@@ -425,14 +425,14 @@
           "In the evening glancing at the window,",
           "Weep, nestling, saying \"mama\",",
           "Will not father come to the rescue.",
-          "Driving a calf across Yassal,",
-          "Driving a mother across Yassal,",
+          "Driving the calf beyond Yassal,",
+          "Driving its mother to this side of Yassal,",
           "Come, mama, listen to those two,",
           "This would touch your heart regarding me.",
           "Was it necessary to cut down great forests,",
           "Was it necessary to straighten and lay them down,",
           "Knowing that I would see my little nestling,",
-          "Would it not have been possible to forgive the world.",
+          "Would I not have gone round the whole world?",
           "Not thinking of this morning,",
           "Not thinking of this evening,",
           "Not thinking of the little nestling,",
@@ -445,10 +445,10 @@
           "If I am not seen weeping and sobbing,",
           "My peers will think",
           "That my heart does not ache for my nestling.",
-          "May I be the mother of these mornings,",
-          "May I be the mother of these evenings,",
+          "May the mother of these mornings die,",
+          "May the mother of these evenings die,",
           "Of whatever happens between them,",
-          "May I be the mother of daughter and son."
+          "May the mother of daughter and son die."
         ]
       ],
       "note": {
@@ -507,13 +507,13 @@
           "Один жаркий ветер подул нам,",
           "Он всё растопил вокруг,",
           "А из моей груди льдину он не растопил,",
-          "Потому что меня обманули в молодости."
+          "Потому что я была обманута со времён молодости."
         ],
         [
           "Один такой ветер подул для нас,",
           "Не было воды, которую он не иссушил бы.",
           "Не иссушил бы он слезы моих глаз,",
-          "Потому что меня обманули в молодости."
+          "Потому что я была обманута со времён молодости."
         ],
         [
           "Когда мне исполнилось пятнадцать,",
@@ -536,13 +536,13 @@
         [
           "Тебя называют выше гор,",
           "Тебя называют дороже всех,",
-          "Я не прощаю сама себя,",
-          "За то, что меня обманули в молодости."
+          "Не прощу я тебя,",
+          "Потому что я была обманута со времён молодости."
         ],
         [
           "Грех вечеров да будет тебе,",
           "Грех утр да будет тебе,",
-          "За то, что меня обманули в молодости,",
+          "Потому что я была обманута со времён молодости,",
           "Грех моего тела да будет тебе."
         ]
       ],
@@ -551,13 +551,13 @@
           "One warm wind blew for us,",
           "It melted everything completely,",
           "The ice in my chest it did not melt,",
-          "Because while young I used to roam."
+          "Because I have been deceived since my youth."
         ],
         [
           "A certain wind blew for us,",
           "There was no water it would not dry up.",
           "It would not dry up the tears of my eyes,",
-          "Because I was wandering while being young."
+          "Because I have been deceived since my youth."
         ],
         [
           "When I turned fifteen,",
@@ -580,13 +580,13 @@
         [
           "You are praised as higher than the mountain,",
           "You are praised as dearer than all,",
-          "I do not forgive myself, indeed,",
-          "For having loved you while being young."
+          "I will not forgive you,",
+          "Because I have been deceived since my youth."
         ],
         [
           "May the sin of the evenings be upon you,",
           "May the sin of the mornings be upon you,",
-          "For having wandered while I was young,",
+          "Because I have been deceived since my youth,",
           "May the sin of my body be upon you."
         ]
       ],
@@ -726,7 +726,7 @@
           "Хотя весь мир закричал бы о помощи",
           "Моему разбитому молодому сердцу,",
           "Хотя я сам горел бы в огне,",
-          "Я не поднял бы такого крика о помощи."
+          "Я не подняла бы такого крика о помощи."
         ],
         [
           "Думая, что я буду счастлива,",
@@ -743,7 +743,7 @@
         [
           "Хотя текущая вода огромна,",
           "Хотя это меня уносит вода,",
-          "Пусть донесут весть, мои ровесники,",
+          "Пошлите весть, мои ровесницы,",
           "Что несчастную девушку увозят, мол."
         ]
       ],
@@ -811,7 +811,7 @@
           "Об этом утре не жалей,",
           "Об этом вечере не жалей;",
           "Спрашивая, куда ушла матушка,",
-          "Не жалей плачущих сыновей."
+          "Не жалей плачущих детей."
         ],
         [
           "Этого вечера горечь горя,",
@@ -822,7 +822,7 @@
         [
           "На каждый холм взбираясь,",
           "Где нет людей — скрываясь,",
-          "Ой, мать, мол, снег идет,",
+          "«О мама, лайла!» — причитая,",
           "Плача бродит рожденная мать."
         ],
         [
@@ -837,7 +837,7 @@
           "Do not pity this morning,",
           "Do not pity this evening;",
           "Saying where mother has gone,",
-          "Do not pity the weeping sons."
+          "Do not pity the weeping children."
         ],
         [
           "The bitterness of this evening, it is told,",
@@ -848,7 +848,7 @@
         [
           "Ascending every single hill,",
           "Vanishing where there are no people,",
-          "Crying \"Oh mother, the snow is falling,\" they say,",
+          "Crying “Oh mother, layla!”",
           "The mother who bore him walks about weeping."
         ],
         [
@@ -900,18 +900,18 @@
         ],
         [
           "Хотя бы великим пламенем горел огонь,",
-          "Хотя бы с именем пылал я сам,",
+          "Хоть огнём горела бы я,",
           "Позволь сгореть мне, породившая мать,",
-          "Чтобы не говорили: девица счастья лишилась."
+          "Скажи: то была девушка, потерявшая счастье."
         ],
         [
           "Хотя идет большая вода,",
           "Хотя водой уносимым я являюсь,",
-          "Сохрани честь, рожденная мать,",
+          "Пошли весть, родившая мать,",
           "Сказав, что это была потерявшая счастье девушка."
         ],
         [
-          "Счастливой девушкой я была,",
+          "Потерявшей счастье девушкой оказалась я,",
           "Несчастной девушкой я была,",
           "Должна я исчезнуть с этого света,",
           "Вспоминая свое утраченное счастье."
@@ -926,18 +926,18 @@
         ],
         [
           "Even if it is a great burning fire,",
-          "Even if I am burning with renown,",
+          "Even if I am burning with fire,",
           "Allow me to burn, mother who bore me,",
-          "Lest they say: a maiden who has lost her happiness."
+          "And say: it was a maiden who had lost her happiness."
         ],
         [
           "Though a great river is coming,",
           "Though I am one being carried away by the water,",
-          "Preserve my yakh, my birth mother,",
+          "Send word, mother who bore me,",
           "Saying she was a maiden who lost her happiness."
         ],
         [
-          "A fortunate girl I was,",
+          "A girl who had lost her happiness I turned out to be,",
           "An unfortunate girl I was,",
           "I should perish from this world,",
           "Remembering my lost happiness."
@@ -968,7 +968,7 @@
         [
           "Не развязали ли вы опоясание?",
           "Не сняли ли вы обувь с ног?",
-          "Разве я не разлучился с сыновьями моими,",
+          "Разве, не разлучись я со своими детьми,",
           "Разве вы не возвратились в свои жилища."
         ],
         [
@@ -1017,14 +1017,14 @@
         [
           "Когда дверь отворят — на дверь смотрят,",
           "Когда окно отворят — на окно смотрят,",
-          "Небывалую мать призывая,",
+          "Призывая мать, которой больше не будет,",
           "Плачет несчастный, малый птенец."
         ],
         [
-          "Не плачь же, младший птенец,",
-          "Почему ты плачешь, младший птенец.",
+          "Не плачь же, маленький птенец,",
+          "Почему ты плачешь, маленький птенец?",
           "Не будет ведь тебе родившей матери,",
-          "Не плачь же, младший птенец."
+          "Не плачь же, маленький птенец."
         ]
       ],
       "en": [
@@ -1133,7 +1133,7 @@
         [
           "Эти вечера опрокинулись для меня,",
           "Эти утра опрокинулись для меня.",
-          "С тех пор как я лишился матери, родившей меня,",
+          "С тех пор как я лишилась матери, родившей меня,",
           "Этот свет разрушился для меня."
         ],
         [
@@ -1252,7 +1252,7 @@
           "Говорят, что ты моё чистое золото,",
           "Говорят, что ты белое серебро,",
           "Говорят, что ты любим среди моих ровесников,",
-          "Я сам возгордился тобою."
+          "Сама я сделала тебя гордым."
         ],
         [
           "Красным золотом ты не был,",
@@ -1296,7 +1296,7 @@
           "Saying that you are my pure gold,",
           "Saying that you are white silver,",
           "Saying that you are dear to my peers,",
-          "I made myself proud because of you."
+          "I myself made you proud."
         ],
         [
           "Red gold thou hast not been,",
@@ -1347,8 +1347,8 @@
         [
           "Дождь идет, к земле клонясь,",
           "Он утихнет — вновь поднимется,",
-          "Согласен ли я ходить так,",
-          "Если бы он понравился твоей маме."
+          "Согласна бы я ходить так,",
+          "Если бы я полюбилась твоей матери."
         ],
         [
           "Дождь идет, земля впитывает,",
@@ -1361,8 +1361,8 @@
         [
           "While rain is falling, bowing to the earth,",
           "When it calms down, rising back up,",
-          "Am I indeed willing to go like that,",
-          "If it had pleased your mother."
+          "I would gladly walk so,",
+          "If your mother had liked me."
         ],
         [
           "As the rain falls and the earth absorbs it,",
@@ -1422,12 +1422,12 @@
         [
           "И всё отдав",
           "Тебя я выкупил бы.",
-          "С высоких гор я",
-          "Выше тебя называю,",
-          "С широкой равнины",
-          "Шире тебя я называю,",
-          "С пятнистой мечети",
-          "Дороже тебя я называю,",
+          "Выше высоких гор",
+          "Я называю тебя,",
+          "Шире широких равнин",
+          "Я называю тебя,",
+          "Пятничной мечети",
+          "Дороже я называю тебя,",
           "Любимый моего сердца,",
           "Живи здраствуя ты."
         ],
@@ -1454,10 +1454,10 @@
         [
           "And giving away everything",
           "I would have bought you.",
-          "From the high mountain",
-          "I call you higher,",
-          "From the wide plain",
-          "I call you wider,",
+          "Higher than the high mountains",
+          "I call you,",
+          "Wider than the wide plains",
+          "I call you,",
           "Than the Friday mosque",
           "I call you dearer,",
           "My heart's beloved,",
@@ -1495,7 +1495,7 @@
           "Лато эшахь, йогӀур ю со."
         ],
         [
-          "Ӏалалай ала аеъна,",
+          "Ӏалалай ала веъна,",
           "Яйри хьуна и яьлла цӀе?",
           "Шена-м ма ца яйра иза,",
           "КӀеззиг яьлла хилла-теша?"
@@ -1515,8 +1515,8 @@
           "Если понадобится зажечь, я приду."
         ],
         [
-          "Ты пришёл с возгласом удивления,",
-          "Спросить, видела ли я разгоревшийся огонь.",
+          "Ты пришёл, чтобы меня удивить:",
+          "«Видела ли ты, как разгорелся огонь?»",
           "А я его и не видела,",
           "Наверное, он был не такой большой."
         ]
@@ -1535,8 +1535,8 @@
           "If it needs to be kindled, I will come."
         ],
         [
-          "Alalai made her utter,",
-          "From where did this fire break out for you?",
+          "You have come to astonish me,",
+          "Asking, “Have you seen the fire that broke out?”",
           "It surely did not ignite by itself,",
           "Could it be that it has flared up just a little?"
         ]
@@ -1569,7 +1569,7 @@
           "Песня девушки, у которой появилось желание выйти замуж"
         ],
         [
-          "«Участок, участок», — говорит моя мать,",
+          "«Участок, участок», — говорит родившая мать,",
           "Отец говорит: «У него много скотины».",
           "Меня не радует скотина,",
           "Сладкую любовь не измеряют землёй,",
@@ -1585,10 +1585,10 @@
           "The song sung by the maiden who desired to go to marriage"
         ],
         [
-          "Corpse, corpse, says the mother who bore him,",
+          "“Land, land,” says the mother who bore me,",
           "The father says, the livestock is his,",
           "With the livestock do I not measure myself,",
-          "With the earth does not fade her tender love,",
+          "Sweet love is not measured out in land,",
           "When a thousand plows the Georgian mountains have,",
           "By day being driven out thrice,",
           "By night being driven out twice,",
@@ -1646,13 +1646,13 @@
           "Не подобает тебе выходить к воротам,",
           "Не подобает тебе ходить к воде,",
           "Как серо-бурый волк овцу,",
-          "Я угнав, увезу тебя."
+          "Я угоню и увезу тебя."
         ],
         [
-          "- К воде ли тебе идти, моя родная,",
-          "Выйти ли тебе наружу, моя родная,",
+          "– Разве мне так уж нужно идти к воде?",
+          "Разве нужно мне выходить наружу?",
           "Словно барс серого волка,",
-          "Тебя прогоняющий брат я твой."
+          "Есть у меня брат, что тебя прогонит."
         ]
       ],
       "en": [
@@ -1672,13 +1672,13 @@
           "To the gate it is not fitting for you to go,",
           "To the water it is not fitting for you to go,",
           "Like a gray-brown wolf a sheep,",
-          "I having driven away will take you."
+          "I will drive you off and carry you away."
         ],
         [
-          "- To the water must you go, my dear,",
-          "To come outside must you, my dear,",
+          "– Must I go to the water at all, my dear?",
+          "Must I come outside at all, my dear?",
           "Like a leopard chasing a grey wolf,",
-          "A brother who drives you away am I."
+          "I have a brother who will drive you away."
         ]
       ],
       "note": {
@@ -1756,8 +1756,8 @@
           "Till the cold spring stops flowing, cursed vessel that I am."
         ],
         [
-          "A single snake was there, created without wings,",
-          "A wingless snake is he who has no brother or sister."
+          "A single dove there was, created without wings,",
+          "A wingless dove is a sister who has no brother."
         ]
       ],
       "note": {
@@ -1801,7 +1801,7 @@
       ],
       "ru": [
         [
-          "Был однажды некий рыбык",
+          "Была однажды некая рыбка,",
           "сотворенный без воды,",
           "если Бог дарует ему воду,",
           "говорил, что станет резвиться."
@@ -1813,10 +1813,10 @@
           "Торила бы, сама говоря."
         ],
         [
-          "Был один слепень,",
-          "созданный без крыльев.",
-          "Когда Бог даровал бы ему крылья,",
-          "он думал, что оживил бы самого себя."
+          "Был однажды прутик,",
+          "Созданный без листьев.",
+          "Когда Бог дал бы ему листья,",
+          "«Я ожил бы», — говорил он."
         ],
         [
           "Была одна птичка",
@@ -1845,10 +1845,10 @@
           "It said it would wander by itself."
         ],
         [
-          "A horsefly once was,",
-          "created without wings.",
-          "When God would give wings to him,",
-          "he thought he would bring himself to life."
+          "A twig once was,",
+          "Created without leaves.",
+          "If God would give it leaves,",
+          "It said it would come to life."
         ],
         [
           "A single little bird there was",
@@ -1910,8 +1910,8 @@
           "Почему ты вечно плачущей ходишь?"
         ],
         [
-          "Этим утром горько плачет,",
-          "Этим вечером горько плачет,",
+          "Этим утром горько плачу,",
+          "Этим вечером горько плачу,",
           "Оплачьте же меня, мои ровни,",
           "Ведь мне положено плакать."
         ],
@@ -1942,8 +1942,8 @@
           "Why do you go about weeping always?"
         ],
         [
-          "This very morning she bitterly weeps,",
-          "This very evening she bitterly weeps,",
+          "This very morning I bitterly weep,",
+          "This very evening I bitterly weep,",
           "Weep for me indeed, my peers,",
           "Because it is destined for me to weep."
         ],
@@ -2012,7 +2012,7 @@
       "ru": [
         [
           "Ой, отец, не говори так,",
-          "Своему отцу не призывай -",
+          "Не зовите своего отца —",
           "В груди девушки, у которой нет отца,",
           "Синий огонь горит, мол.",
           "Ой, матушка, не говорите так,",
@@ -2035,7 +2035,7 @@
         [
           "О, кузен, не говори так,",
           "Кузен, изрекая, не призывай так, —",
-          "В грудь не-кузена сестры",
+          "В груди сестры, у которой нет кузена,",
           "О, холодный лед ложится."
         ],
         [
@@ -2048,7 +2048,7 @@
       "en": [
         [
           "Oh, father, do not say it,",
-          "Do not call upon your father -",
+          "Do not call for your father -",
           "In the breast of a maiden who has no father,",
           "A blue fire burns, they say.",
           "Oh, mother, do not say it,",
@@ -2124,8 +2124,8 @@
         [
           "Слушайте, мои ровни,",
           "Думая о вашем счастье, собираюсь поведать,",
-          "Когда вы сойдетесь вечернею порою,",
-          "Вспомните же нас, братья."
+          "Когда вы вечером вернётесь домой,",
+          "У вас-то хоть есть брат, с которым можно поговорить по душам."
         ]
       ],
       "en": [
@@ -2144,8 +2144,8 @@
         [
           "Listen, my peers,",
           "Thinking of your happiness, I am about to tell,",
-          "When you gather together in the evening time,",
-          "Remember us, brothers."
+          "When you return home in the evening,",
+          "You at least have a brother to open your hearts to."
         ]
       ],
       "note": {
@@ -2250,16 +2250,16 @@
       ],
       "ru": [
         [
-          "Без отца ведь оказался я,",
-          "Без матери ведь оказался я.",
+          "Без отца, выходит, я оказалась,",
+          "Без матери, выходит, я оказалась.",
           "О раббана, о милосердный бог,",
-          "Напрасно ли родиться довелось мне?"
+          "Напрасно, выходит, я родилась?"
         ],
         [
-          "Разве без сестры я был-таки?",
-          "Разве без брата я был-таки?",
+          "Без сестры, выходит, я оказалась?",
+          "Без брата, выходит, я оказалась?",
           "О Господи, Всевышний Аллах,",
-          "Разве всуе пропал я-таки?"
+          "Напрасно, выходит, я родилась?"
         ],
         [
           "Отец был — отцов лишились,",
@@ -2268,7 +2268,7 @@
           "Наше друг с другом расставание случилось."
         ],
         [
-          "Брат был - сестер лишился,",
+          "Брат был — брата лишился,",
           "Сестра была - сестер лишилась,",
           "О Господи, великий Бог,",
           "Наше взаимное расставание случилось."
@@ -2282,10 +2282,10 @@
           "In vain, it turns out, did I come into this world?"
         ],
         [
-          "Was I, it is told, without a sister?",
-          "Was I, it is told, without a brother?",
+          "Without a sister, it turns out, was I?",
+          "Without a brother, it turns out, was I?",
           "Oh Rabbi, Exalted God,",
-          "Was I, it is told, born in vain?"
+          "In vain, it turns out, was I born?"
         ],
         [
           "Father was - from fathers we were left,",
@@ -2397,8 +2397,8 @@
       "ru": [
         [
           "Сгинь, пропади, сгинь, пропади,",
-          "Тому, кто не был шурином,",
-          "Разве хочется быть дядей по матери,",
+          "Того, кто не рождён дядей по отцу,",
+          "Двоюродным братом не признают.",
           "Сгинь, пропади, сгинь, пропади."
         ],
         [
@@ -2409,16 +2409,16 @@
         ],
         [
           "Сгорела, пропала, сгорела, пропала,",
-          "грудь Ангали",
-          "траве вырасти ведь не хочется,",
+          "На стеклянной тарелке",
+          "Траве ведь не вырасти,",
           "сгорела, пропала, сгорела, пропала."
         ]
       ],
       "en": [
         [
           "Perish, be lost, perish, be lost,",
-          "To him who was not born a brother-in-law,",
-          "Does he not desire to be a maternal uncle,",
+          "One not born to a father’s brother",
+          "Is not wanted as a cousin.",
           "Perish, be lost, perish, be lost."
         ],
         [
@@ -2429,8 +2429,8 @@
         ],
         [
           "Burned away, perished, burned away, perished,",
-          "The chest of Angali",
-          "Grass does not want to grow,",
+          "On a glass plate",
+          "Grass will not grow,",
           "Burned away, perished, burned away, perished."
         ]
       ],
@@ -2465,8 +2465,8 @@
           "Ветку без сучка срубить легко ведь для вас.",
           "Да погибну же я, когда брошу взгляд у берега реки -",
           "У берега реки нет моего брата.",
-          "Да погибну же я, когда брошу взгляд на сельскомходе (сходе) -",
-          "На сельскомходе нет моего отца."
+          "Да погибну же я, когда брошу взгляд на сельском сходе -",
+          "На сельском сходе нет моего отца."
         ]
       ],
       "en": [
@@ -2514,7 +2514,7 @@
         [
           "Я скажу вам одну вещь,",
           "Удивительно великую вещь,",
-          "Стоящую не дороже старой читы для обуви,",
+          "Стоящую не дороже старой заплатки на обуви,",
           "Девица оспаривает у меня парня."
         ],
         [
@@ -2585,7 +2585,7 @@
       ],
       "ru": [
         [
-          "Три кукушки были, на берегу реки они кричали,",
+          "Были голуби, что ворковали у реки,",
           "Людям казалось, от голода они кричат.",
           "Они кричали потому, что обрушился берег и разрушено гнездо,",
           "Тяжело, ровесники, жить, оставшись без матери."
@@ -2611,7 +2611,7 @@
       ],
       "en": [
         [
-          "Three cuckoos were crying by the riverbank,",
+          "There were doves crying by the riverbank,",
           "It seemed to people that they were crying from hunger.",
           "They were crying because the bank had collapsed and the nest was ruined,",
           "It is hard, peers, to walk the earth having lost one's mother."
@@ -2671,9 +2671,9 @@
       "ru": [
         [
           "Рассказывая-рассказывай это, бабка,",
-          "Что, мол, собачий хвост — из меди,",
+          "Что, мол, собачья кормушка — из меди,",
           "Пусть наш дорогой не идет туда,",
-          "Те холодные сквозняки высоки."
+          "Чтобы вести там пустые, холодные разговоры."
         ],
         [
           "Утром оставляя, не оставляя,",
@@ -2697,9 +2697,9 @@
       "en": [
         [
           "Telling and telling this, grandmother,",
-          "Saying that the dog's tail is of copper,",
+          "Saying that the dog’s trough is of copper,",
           "May our beloved one not go there,",
-          "Those cold drafts are high."
+          "To idle away in cold, empty talk."
         ],
         [
           "Leaving him in the morning, not leaving him,",
