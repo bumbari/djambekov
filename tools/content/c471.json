@@ -55,8 +55,8 @@
           "Чтобы всё как есть тебе на сердце рассказать.",
           "Любовь — тяжелая болезнь,",
           "Избавившийся от нее жить не может,",
-          "Пусть я буду твоей, родившая меня мать,",
-          "Если от полюбившего меня радость исходит.",
+          "Пусть я умру за тебя, родившая мать,",
+          "Если разлучишь меня с тем, кто меня любит.",
           "Без вечера утра не будет,",
           "Без утра вечера не будет,",
           "Без любви мира не будет,",
@@ -83,8 +83,8 @@
           "To tell you everything as it is in my heart.",
           "Love is a hard illness indeed,",
           "He who has escaped it cannot live,",
-          "May I be yours, mother who bore me,",
-          "If joy comes from the one who loved me.",
+          "May I die for you, mother who bore me,",
+          "If you part me from the one who loves me.",
           "Without evening there will be no morning,",
           "Without morning there will be no evening,",
           "Without love there will be no world,",
@@ -339,7 +339,7 @@
           "Let the blue sky heave up,",
           "Let the black earth stand as witness,",
           "The pain of my loving you",
-          "Let the dappled horses carry away."
+          "May the leaves and the grass tell you of it."
         ],
         [
           "May you not be ruined,",
@@ -392,7 +392,7 @@
           "Этот прекрасный вечер, мол, заставляет задуматься,",
           "Это прекрасное утро, мол, заставляет задуматься,",
           "Сладкая любовь, мол, заставляет задуматься,",
-          "Сколько ни ешь, не забываются думы о любви."
+          "Сколько бы ни длилось, не иссякают думы о любви."
         ],
         [
           "Тех, кто говорит «оставь его», очень много мне говорят,",
@@ -418,7 +418,7 @@
           "This beautiful evening makes one ponder,",
           "This beautiful morning makes one ponder,",
           "Sweet love makes one ponder,",
-          "However much you eat, thoughts of love remain."
+          "However long it lasts, thoughts of love never run out."
         ],
         [
           "Those who say 'leave him' are indeed many to me,",
@@ -504,9 +504,9 @@
           "Если только я не заболела любовью."
         ],
         [
-          "Без вечера мне нельзя,",
-          "Без утра мне нельзя,",
-          "Еще без тебя мне нельзя —",
+          "Без вечера мне не выдержать,",
+          "Без утра мне не выдержать,",
+          "Ещё — без тебя мне не выдержать.",
           "С твоим именем я другого буду искать."
         ]
       ],
@@ -521,7 +521,7 @@
           "Look up, weep, two eyes,",
           "Look down, weep, two eyes,",
           "Weep for yourself, heart from within the chest,",
-          "I have renounced love for you, it is told."
+          "For I have renounced my love for you."
         ],
         [
           "On the right side there is fire, mother,",
@@ -536,9 +536,9 @@
           "Unless I have fallen sick of love."
         ],
         [
-          "Without the evening I am not allowed,",
-          "Without the morning I am not allowed,",
-          "Without you further I am not allowed,",
+          "Without the evening I cannot bear it,",
+          "Without the morning I cannot bear it,",
+          "And without you I cannot bear it.",
           "Bearing your name another one I will seek."
         ]
       ],
@@ -579,7 +579,7 @@
         [
           "Окруженная гора это, мол, скажи,",
           "У той горы я нахожусь, мол, скажи,",
-          "К той полюбившейся мне ложбине,",
+          "Тому любимому мною птенцу,",
           "Меня отвезти отправляйся, мол, скажи."
         ],
         [
@@ -605,7 +605,7 @@
         [
           "Say it is a circled mountain,",
           "Say that I am by that mountain,",
-          "To that ravine which I have loved,",
+          "To that nestling whom I love,",
           "Say to set out and take me away."
         ],
         [
@@ -621,10 +621,10 @@
           "Say that I am standing in the blizzard."
         ],
         [
-          "Say that the bud's forming is I,",
+          "Say that hard ice has formed,",
           "Say that the one standing upon it is I,",
-          "Without taking the stirred-up water,",
-          "Waiting for my beloved to become."
+          "Without breaking the ice to draw water,",
+          "Waiting for my beloved to appear."
         ]
       ],
       "note": {
@@ -659,7 +659,7 @@
           "Всходил золотой солнце еще не всходило,",
           "Заходил золотой солнце еще не заходило,",
           "То, что я тебе рассказала, если бы не было рассказано,",
-          "Если бы это было рассказано, я бы умерла два года назад."
+          "Если бы это было рассказано, я бы умерла ещё год назад."
         ],
         [
           "Взойти золотому солнцу не восходя нельзя,",
@@ -679,7 +679,7 @@
           "The rising golden sun had not yet risen,",
           "The setting golden sun had not yet set,",
           "What I have told you remained untold,",
-          "Had this been told, I would have died two years ago."
+          "Had this been told, I would have died a year ago."
         ],
         [
           "The golden sun, rising, cannot not rise.",
@@ -899,15 +899,15 @@
       ],
       "ru": [
         [
-          "Поднимая чёрный чуб,",
+          "Поскольку ты молод,",
           "Поскольку я мала,",
           "Поскольку мы оба малы,",
           "Два года срока я назначаю."
         ],
         [
-          "Черный дым поднимается,",
-          "Размахивая полами алого костюма,",
-          "По улице дорогой когда шел наш, -",
+          "Чёрный чуб зачёсывая кверху,",
+          "Размахивая полами алой черкески,",
+          "Когда наш шёл по улице,",
           "На год разом затягивается дума."
         ]
       ],
@@ -919,9 +919,9 @@
           "Two years of time I set as a term."
         ],
         [
-          "Lifting black smoke upward,",
-          "Repeating the name of Allah,",
-          "When our man walked the street path,",
+          "Sweeping up his black forelock,",
+          "Swinging the skirts of a scarlet coat,",
+          "As our man came walking along the street,",
           "A single thought stretches out for a year."
         ]
       ],
@@ -988,7 +988,7 @@
         [
           "Saying this, having made a firm vow in the heart,",
           "When she went to the water on the second evening,",
-          "Raising a black cloud of smoke upwards,",
+          "Raising his black forelock,",
           "A fledgling was standing by the water, it is told."
         ]
       ],
@@ -1132,22 +1132,22 @@
         [
           "Подумай, родная мать, взгляни вверх,",
           "Подумай, родная мать, взгляни вниз,",
-          "Переведи любимого на эту сторону Терека,",
+          "Переведи любимого на ту сторону Терека,",
           "Выведи его сюда, ко мне."
         ],
         [
           "Говорят мне мои ровни",
-          "Что ваша душа сегодня не мается.",
+          "«Душа у вас сегодня мается».",
           "Ваша душа лишь сегодня мается,",
           "Моя душа мается уже давно."
         ]
       ],
       "en": [
         [
-          "It is filling with moon my chest,",
-          "It is scorning my chest...",
+          "My breast grows heavy,",
+          "Grief gnaws at my breast...",
           "From afar calling a nestling stands,",
-          "A mother who will not let go yakh [noble rivalry/honor] exists."
+          "But there is a mother who will not let me go."
         ],
         [
           "Raise your thought upward, born mother,",
@@ -1157,7 +1157,7 @@
         ],
         [
           "My peers say to me,",
-          "That your soul does not languish today.",
+          "“Your soul is restless today.”",
           "Only today does your soul languish,",
           "My soul has been languishing for a long time."
         ]
@@ -1211,7 +1211,7 @@
       ],
       "ru": [
         [
-          "К Всевышнему"
+          "Любимому"
         ],
         [
           "Какое право было у меня",
@@ -1251,7 +1251,7 @@
       ],
       "en": [
         [
-          "To the Holy One"
+          "To the beloved"
         ],
         [
           "What right was mine",
@@ -1472,25 +1472,25 @@
           "Хотя бы большой горящий огонь был,",
           "Хотя бы сам я сгорал в огне,",
           "Позволь сжечь меня, родившая мать,",
-          "Чтоб шла дева, потерявшая счастье."
+          "Скажи: горит девушка, потерявшая счастье."
         ],
         [
           "Хотя идет большая вода,",
-          "Поскольку я провожу скот в это время,",
+          "Хоть эта вода уносит меня,",
           "Пусть уносит меня вода, родная мать,",
-          "Что ведут девушку, потерявшую счастье, мол."
+          "Скажи: уносит девушку, потерявшую счастье."
         ],
         [
-          "Черную землю я положил бы в основание,",
-          "Синее небо обрушилось бы на нее.",
-          "Если бы я излил свою горесть с оленя величиной,",
-          "Засохли бы холодные родники."
+          "Разверзлась бы чёрная земля,",
+          "Заплакало бы синее небо,",
+          "Если бы я выплакала своё горе,",
+          "Высохли бы холодные родники."
         ],
         [
           "С тех пор, как мне исполнилось пятнадцать лет,",
           "С тех пор, как я встретила чужого парня,",
-          "Разве не переставало, родная мать,",
-          "Сердце в груди плакать."
+          "Так и не перестало, родившая мать,",
+          "Плакать сердце в груди."
         ]
       ],
       "en": [
@@ -1498,25 +1498,25 @@
           "Even if it is a great burning fire,",
           "Even if I am burning in the fire,",
           "Allow me to be burned, my born mother,",
-          "So that the maiden who lost her happiness may walk."
+          "Say: a maiden who lost her happiness is burning."
         ],
         [
           "Although a great flood is coming,",
-          "Since I am leading the cattle across at this time,",
-          "Grant that yakh is shown, dear mother,",
-          "That they are leading a girl who has lost her happiness, they say."
+          "Though it is I whom the water carries away,",
+          "Let the water carry me, mother who bore me,",
+          "Say: a maiden who lost her happiness is being carried off."
         ],
         [
-          "Black earth I would lay as a foundation,",
-          "The blue sky would collapse upon it.",
-          "If I were to weep my grief the size of a red deer,",
+          "The black earth would give way,",
+          "The blue sky would weep,",
+          "If I were to weep out my grief,",
           "The cold springs would dry up."
         ],
         [
           "Since I turned fifteen,",
-          "Ever since I knew that son of the Nekh,",
-          "Did it not cease, my birth mother,",
-          "The heart within my chest from weeping."
+          "Ever since I knew that young man, another’s son,",
+          "It has never ceased, mother who bore me,",
+          "The heart within my chest, from weeping."
         ]
       ],
       "note": {
@@ -1557,7 +1557,7 @@
           "До восхода солнца, пока солнце не взойдет,",
           "До захода солнца, пока солнце не зайдет,",
           "Поведай, птенец, то, что на сердце, ради Бога,",
-          "Пусть мы полностью откроем друг другу [души]."
+          "Дело идёт к нашему расставанию."
         ],
         [
           "На земле, где восходит солнце,",
@@ -1575,7 +1575,7 @@
           "По небу прилетел самолет,",
           "По земле приехала машина,",
           "Каждой любимой пришел любимый,",
-          "А ты-то ведь не пришел, о моя мать (сиротиночка)."
+          "А ты-то так и не пришёл, милый."
         ]
       ],
       "en": [
@@ -1583,7 +1583,7 @@
           "Before the sun rises, before the sun rises up,",
           "Before the sun sets, before the sun sets down,",
           "Tell what is in your heart, child, for God's sake,",
-          "So that we may tell each other everything completely."
+          "We are heading toward our parting."
         ],
         [
           "In the world where the sun rises,",
@@ -1595,13 +1595,13 @@
           "Through the sky if an airplane comes,",
           "Across the earth if a car comes,",
           "To a certain maiden if her lover goes,",
-          "You, they said, would surely come."
+          "You did say that you would come."
         ],
         [
           "An airplane came through the sky,",
           "A car came across the earth,",
           "To every beloved came a beloved one,",
-          "Yet you, indeed, did not come, oh motherless one."
+          "Yet you, my dear, did not come."
         ]
       ],
       "note": {
@@ -1653,8 +1653,8 @@
       ],
       "en": [
         [
-          "To me, they say, your sister to be,",
-          "To you, they say, my brother to be,",
+          "They tell me to be your sister,",
+          "They tell you to be my brother,",
           "Walking as brother and sister,",
           "Were we not close to one another, we two."
         ],
@@ -1708,14 +1708,14 @@
         [
           "Вечер наступает, а ты не приходишь,",
           "Утро наступает, а ты не приходишь.",
-          "Мать, которая тебя родила,",
+          "Ах, пусть умрёт родившая тебя мать!",
           "Что же с тобой случилось, что ты задержался?"
         ],
         [
           "Когда вечером я отправилась к роднику,",
           "Когда лучезарное солнце стало клониться к закату,",
           "Я думала, мама:",
-          "Что же будет с моим малышом?"
+          "Что же с моим любимым, думая."
         ]
       ],
       "en": [
@@ -1728,14 +1728,14 @@
         [
           "Evening comes, you do not come,",
           "Morning comes, you do not come,",
-          "We are the mother who gave birth to you,",
+          "Oh, may the mother who bore you die!",
           "What has happened to you that you stayed away?"
         ],
         [
           "When evening was approaching in the evening,",
           "When the ray-golden sun began to set,",
           "I was thinking, mother,",
-          "Wondering what I should do for my son."
+          "Wondering what had become of my beloved."
         ]
       ],
       "note": {
@@ -1906,7 +1906,7 @@
       "en": [
         [
           "Do not hurry, cold spring,",
-          "I do not feel like buying [taking] you.",
+          "I have no wish to draw water from you.",
           "The nestling that grew up drinking you,",
           "They say, is being taken away for two years."
         ],
@@ -1935,13 +1935,13 @@
           "A handsome youth will deceive you."
         ],
         [
-          "Do not disrupt the paths of the cart,",
+          "Do not wander the roads the cars travel,",
           "Do not weep for your peers,",
           "Until the time I return,",
           "Guard you two years of time."
         ],
         [
-          "- The roads of the Majars I will not tear apart,",
+          "– I will not wander the motor roads,",
           "Before my peers I will not weep,",
           "Until the time you return home,",
           "A term of two years I will guard."
@@ -1997,7 +1997,7 @@
           "Я оставляю тебе завещание, мама,",
           "Исполни моё завещание:",
           "В тот день, когда меня положат в могилу,",
-          "Позволь моему малышу оплакать меня."
+          "Пусть меня положит в могилу любимый."
         ],
         [
           "Я обращаюсь к тебе с просьбой, мама,",
@@ -2023,7 +2023,7 @@
           "I leave a bequest to you, mother,",
           "Fulfil this my bequest,",
           "On the day when they lay [me] in the dead man's grave,",
-          "Let my little nestling [child] wail for me."
+          "Let my beloved be the one to lay me in the grave."
         ],
         [
           "I make one request of you, mother,",
@@ -2079,10 +2079,10 @@
           "Отняла у меня моего малыша."
         ],
         [
-          "Если я солгу самой себе,",
-          "Если я солгу перед всем миром,",
-          "Если не выверну наизнанку то, что внутри у моего малыша,",
-          "Если я солгу перед всем миром…"
+          "Да лишусь я своего Бога,",
+          "Да лишусь я этого мира,",
+          "Если не верну я своего любимого,",
+          "Да лишусь я этого мира!"
         ],
         [
           "Клятва, данная мною от всего сердца,",
@@ -2099,7 +2099,7 @@
         [
           "Ты расскажи, что у тебя на сердце,",
           "А я расскажу, что у меня на сердце.",
-          "Любя друг друга, мы оказываемся обречены на разлуку.",
+          "Любим друг друга, а дело идёт к расставанию.",
           "Расскажи, малыш, что у тебя на сердце."
         ]
       ],
@@ -2111,10 +2111,10 @@
           "They say she has taken my nestling from me."
         ],
         [
-          "If I lie to myself, they say,",
-          "If I lie before the world, they say,",
-          "If I do not pull the chick's inside out,",
-          "If I lie before the world, they say."
+          "May I be cut off from my God,",
+          "May I be cut off from this world,",
+          "If I do not win my beloved back,",
+          "May I be cut off from this world!"
         ],
         [
           "An oath made with my own heart,",
@@ -2131,7 +2131,7 @@
         [
           "You, tell what is in your heart,",
           "I will tell what is in my heart,",
-          "Loving one another, we are fated to part,",
+          "We love each other, yet we are heading toward parting.",
           "Tell, fledgeling, what is in your heart."
         ]
       ],
@@ -2239,8 +2239,8 @@
       ],
       "en": [
         [
-          "At night she does not let him look at the moon,",
-          "By day she does not let him look at the sun,",
+          "At night she does not let her look at the moon,",
+          "By day she does not let her look at the sun,",
           "Saying that the neighbor's son is coming, they say,",
           "She does not let her go out to the neighbors."
         ],
@@ -2293,32 +2293,32 @@
       "ru": [
         [
           "Утренняя звезда начинает сиять,",
-          "Полдень приближается из ущелья.",
+          "И Малая Медведица клонится к полудню,",
           "Подумай, моя дорогая,",
           "Нам с тобой суждено быть вместе."
         ],
         [
-          "Вода, стекающая с высоты, боится высоты,",
-          "Боится, что камни в ней растают.",
+          "Боюсь, что иссякнет текущая с высоты вода,",
+          "Боюсь, что растают в ней камни,",
           "Я боюсь, что мы с тобой расстанемся,",
           "Боюсь погибнуть, если откажусь от тебя."
         ],
         [
           "Он смотрел на луну,",
           "Он смотрел на солнце.",
-          "Мать юноши, которого ты родила,",
+          "Мать, родившая тебя, юноша,",
           "Ты словно заглянула мне в самое сердце."
         ]
       ],
       "en": [
         [
           "The morning star begins to shine,",
-          "The midday approaches from that ravine, they say,",
+          "And Ursa Minor moves toward midday,",
           "If you reflect, my beloved one,",
           "The two of us shall surely be together."
         ],
         [
-          "I fear the water flowing down from the height,",
+          "I fear the water flowing from the heights will run dry,",
           "I fear the stones within it melting away,",
           "I fear us two being separated from each other,",
           "I fear, if I part from you, perishing entirely."
@@ -2326,7 +2326,7 @@
         [
           "Having looked into the eyes of the Moon, it is told,",
           "Having looked into the eyes of the Sun, it is told,",
-          "You, the mother of the born qonakh son,",
+          "The mother who bore you, young man,",
           "How you have peered into my heart, it is told."
         ]
       ],
@@ -2362,7 +2362,7 @@
           "Твоим родным понадобится невестка,",
           "Моим родным понадобится зять.",
           "О Аллах, малыш, сказать ли нам о том, что у нас на сердце?",
-          "Соединит ли нас Аллах друг с другом?"
+          "Дело идёт к нашему расставанию."
         ],
         [
           "Поднимитесь вверх, плачьте, мои глаза,",
@@ -2382,7 +2382,7 @@
           "To your family a bride will be needed,",
           "To my family a groom will be needed,",
           "O God, my chick, shall we voice what is intended,",
-          "Will the Almighty bring the two of us together?"
+          "We are heading toward our parting."
         ],
         [
           "Look up, weep, two eyes,",
@@ -2450,8 +2450,8 @@
           "Показать тебе сердце, которое любит тебя."
         ],
         [
-          "Словами и рассказами ты обманула меня.",
-          "Что поделаешь, дорогая, время всё расставляет по местам.",
+          "Словами и рассказами ты обманул меня.",
+          "Что поделаешь, дорогой, время всё расставляет по местам.",
           "Время уходит, течёт, словно вода.",
           "Всё это исправит сотворивший нас Аллах."
         ],
@@ -2574,12 +2574,12 @@
           "Не отпуская нас этим утром,",
           "Не возвращая нас этим вечером,",
           "Тот, кто взрастил этих живых существ,",
-          "Не позволит ли нам разминуться друг с другом?"
+          "Я надеюсь, что судьба сведёт нас вместе."
         ],
         [
           "Пока небо остаётся синим,",
           "Пока чёрная земля остаётся чёрной,",
-          "Сколько бы я ни прожил на свете,",
+          "Сколько бы я ни прожила на свете,",
           "Увы, моя доля оказалась несчастливой."
         ],
         [
@@ -2606,7 +2606,7 @@
           "This morning without letting go,",
           "This evening without turning back,",
           "O Lord who feeds these wild beasts,",
-          "Shall we not strike against each other, they say."
+          "I hope that fate will bring us together."
         ],
         [
           "As long as the blue sky is blue,",
@@ -2694,14 +2694,14 @@
         [
           "Пусть вода и впрямь велика,",
           "Пусть меня уносит потоком.",
-          "Передайте, мои ровесники,",
-          "Что ведут девушку, лишившуюся счастья."
+          "Дайте воде унести меня, мои ровесницы,",
+          "Сказав: уносит девушку, лишившуюся счастья."
         ],
         [
-          "Пусть даже я — летящий огонь,",
+          "Хоть пылающий огонь горит,",
           "Пусть даже я сама горю в огне.",
           "Сожгите меня, мои ровесники,",
-          "Скажите, что идёт несчастная девушка."
+          "Скажите: горит несчастная девушка."
         ]
       ],
       "en": [
@@ -2712,8 +2712,8 @@
           "The grief that you inflicted upon my heart."
         ],
         [
-          "To the one you love, the body has melted,",
-          "The one loved beyond measure has broken the heart,",
+          "Love for you has melted my body,",
+          "Boundless love has broken my heart,",
           "You have destroyed my thoughts and heart",
           "And you do not allow them to brighten at all."
         ],
@@ -2732,14 +2732,14 @@
         [
           "Although the coming water is great,",
           "Although I am the one carried away by the water,",
-          "Let them pass word, my peers,",
+          "Let the water carry me, my peers,",
           "Saying that they are leading a girl who has lost her happiness."
         ],
         [
-          "Though it be a flying fire,",
+          "Though it be a blazing fire,",
           "Though it be I burning in the fire,",
           "Let me burn, my peers,",
-          "Say that a wretched girl is walking."
+          "Say that a wretched girl is burning."
         ]
       ],
       "note": {
@@ -2776,13 +2776,13 @@
         ],
         [
           "Если утром я тебя не увижу,",
-          "Мне казалось, что у меня не хватит духу даже ударить себя.",
+          "Мне казалось, что и вздохнуть я не смогу,",
           "Если вечером я тебя не увижу,",
-          "Мне казалось, что у меня не хватит духу даже ударить себя."
+          "Мне казалось, что и вздохнуть я не смогу."
         ],
         [
-          "Выходит, мне-то следовало ударить себя,",
-          "Выходит, время проходило без встречи с тобой."
+          "А оказалось — дышать я могу,",
+          "Оказалось — время проходит и без тебя."
         ]
       ],
       "en": [
@@ -2794,13 +2794,13 @@
         ],
         [
           "If in the morning I did not see you,",
-          "I thought I would have no soul left to strike myself,",
+          "I thought I would not be able to draw breath,",
           "If in the evening I did not see you,",
-          "I thought I would have no soul left to strike myself."
+          "I thought I would not be able to draw breath."
         ],
         [
-          "Mine, they say, was to strike, it turned out,",
-          "Time, they say, was passing without seeing you."
+          "Yet I could still breathe, it turned out,",
+          "Time, it turned out, could pass without seeing you."
         ]
       ],
       "note": {
@@ -2840,7 +2840,7 @@
         [
           "Я дала клятву своему сердцу:",
           "Не подпускать к себе женатого мужчину.",
-          "Эту мою клятву ты нарушил, мама:",
+          "Эта моя клятва нарушена, мама:",
           "Женатый мужчина оказался красивым."
         ],
         [
@@ -2866,7 +2866,7 @@
         [
           "A sworn promise made with the heart was mine,",
           "Not to let a married youth approach me,",
-          "This promise of mine you broke, mother,",
+          "This promise of mine is broken, mother,",
           "The married youth turned out to be handsome."
         ],
         [
@@ -2923,8 +2923,8 @@
       ],
       "ru": [
         [
-          "Малыш, говорят, наступает полночь,",
-          "Говорят, если пойти к тебе, она не твоя.",
+          "Любимый, говорят, что меня убьют,",
+          "Говорят, если уйду к тебе, я им уже не своя.",
           "Мои родные губят меня,",
           "Разрушают наше счастье."
         ],
@@ -2949,8 +2949,8 @@
       ],
       "en": [
         [
-          "Oh child, they say midnight is coming,",
-          "If one goes to you, they say it is not yours.",
+          "My beloved, they say I will be killed,",
+          "They say that if I go to you, I am no longer theirs.",
           "My people are destroying me,",
           "They are breaking our happiness."
         ],
@@ -3005,7 +3005,7 @@
           "Ты сказал, что идёшь на работу,",
           "Ты велел мне беречь тебя.",
           "Я проводила тебя до места, куда ты направлялся.",
-          "Омой глаза, малыш, этой ночью."
+          "Затуманились глаза, любимый, этой ночью."
         ],
         [
           "Я плачу не потому, что ты не пришёл,",
@@ -3025,7 +3025,7 @@
           "You said that you would come to work,",
           "You told me to keep watch for you,",
           "I sent you off to reach your destination,",
-          "Wash your eyes, my fledgling, tonight."
+          "My eyes grew dim tonight, my fledgling."
         ],
         [
           "Not because you did not return do I weep,",
@@ -3080,7 +3080,7 @@
           "Neither the Moon says that I am not yours,",
           "Nor the Sun says that I am not yours,",
           "Do not listen to other people's people,",
-          "We two are those who could give birth to each other's father and mother."
+          "We are as dear to each other as father and mother."
         ],
         [
           "More beautiful than all you seemed to me,",
@@ -3150,7 +3150,7 @@
       ],
       "en": [
         [
-          "The blue sky grew dark,",
+          "The blue sky grew bluer,",
           "The black earth grew blacker,",
           "O beloved of my heart, as they are leading you away,",
           "The stones in the water grew faint."
