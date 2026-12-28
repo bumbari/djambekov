@@ -255,7 +255,7 @@
         "Когда минует четырнадцать лет, проходит твоя пора,",
         "Не впади в беду твоя родившая тебя мать,",
         "Одолела моё сердце сладость любви к тебе,",
-        "Не обмануть молодое сердце без тебя, о Маржан,",
+        "Не утешить молодое сердце без тебя, о Маржан,",
         "Огонь в моей груди, что не залить и морям.",
         "Когда выплакиваю тебе горе из своей головы,",
         "Нет мне исцеления, кроме тебя, о Маржан.",
@@ -285,7 +285,7 @@
         "Once past fourteen years, your prime passes by,",
         "May misfortune not befall your mother who bore you,",
         "The sweetness of loving you has overpowered my heart,",
-        "My young heart cannot be deceived without you, O Marzhan,",
+        "My young heart finds no comfort without you, O Marzhan,",
         "There is a fire in my chest that seas could not quench.",
         "When I weep out to you the sorrow in my head,",
         "There is no cure for me save you, O Marzhan.",
@@ -477,7 +477,7 @@
 	[
 	"Лунный свет пропал — лала, лала,",
 	"Солнечный свет пропал — лала, дала.",
-	"О мама, моё птенчик (милый) пропал — лала, лала,",
+	"О мама, мой птенчик (милый) пропал — лала, лала,",
 	"Пойдём искать в район — лала, лала."
 	],
 	[
@@ -970,13 +970,13 @@
 	"Зеленеет ли зелёный луг,",
 	"Расцветает ли цветок на лугу,",
 	"В дальней стране, где находится брат,",
-	"Когда смеркается, наступает ли вечер?"
+	"Когда стемнеет, наступает ли там рассвет?"
 	],
 	[
 	"Зеленеет зелёный луг, говорят,",
 	"Расцветает цветок на лугу, говорят,",
 	"В дальней стране, где находится брат,",
-	"Когда смеркается, наступает вечер, говорят."
+	"Когда стемнеет, наступает рассвет, говорят."
 	],
 	[
 	"О, сколько матерей есть,",
@@ -990,13 +990,13 @@
 	"Does the green meadow grow green,",
 	"Does a flower bloom upon the meadow,",
 	"In the distant land where my brother is,",
-	"When twilight falls, does evening come?"
+	"When darkness falls, does dawn come there?"
 	],
 	[
 	"The green meadow grows green, it is told,",
 	"A flower blooms upon the meadow, it is told,",
 	"In the distant land where my brother is,",
-	"When twilight falls, evening comes, it is told."
+	"After darkness falls, dawn comes, it is told."
 	],
 	[
 	"Oh, how many mothers there must be",
@@ -1135,7 +1135,7 @@
 	[
 	"— Дорогой билет купить собираюсь,",
 	"Я на машину (поезд) сесть собираюсь,",
-	"Когда рождённый матерью в армию уходит,",
+	"Когда брат мой уходит в армию,",
 	"С ним в армию поехать собираюсь."
 	],
 	[
@@ -1153,7 +1153,7 @@
 	[
 	"Когда быстрый бой начался,",
 	"Когда велели выступить впереди боя,",
-	"Сказал, говорят, рождённый матерью:",
+	"Сказал, говорят, брат:",
 	"Мама остаётся в пустом поле."
 	]
 	],
@@ -1161,7 +1161,7 @@
 	[
 	"— I am about to buy a costly ticket,",
 	"I am about to board the train [machine],",
-	"As he whom his mother bore goes to the army,",
+	"As my brother goes to the army,",
 	"With him to the army I am about to go."
 	],
 	[
@@ -1179,7 +1179,7 @@
 	[
 	"When swift battle began,",
 	"When told to step forward into battle,",
-	"Said, it is told, he whom his mother bore:",
+	"My brother said, it is told:",
 	"Mama is left alone in the barren field."
 	]
 	],
@@ -1257,13 +1257,13 @@
 	"Как послышался грохот больших пушек,",
 	"Как приблизилась германская война,",
 	"Сказав «его не будет в живых на этом свете»,",
-	"Ушла та несчастная девушка."
+	"Ведь та девушка вышла замуж."
 	],
 	[
 	"Нет у меня упрёка тебе,",
 	"Нечего мне сказать тебе,",
 	"Живи себе счастливо,",
-	"Да вернётся домой рождённый матерью."
+	"Да вернётся домой мой брат."
 	]
 	],
 	"en": [
@@ -1295,13 +1295,13 @@
 	"As soon as the roar of great cannons was heard,",
 	"As soon as the German war drew near,",
 	"Saying, 'He will not remain alive in this world,'",
-	"That ill-fated maiden went away."
+	"That girl has gone and married."
 	],
 	[
 	"I have no blame to lay upon you,",
 	"I have nothing to say against you,",
 	"May you live happily for yourself,",
-	"May he whom his mother bore return home."
+	"May my brother return home."
 	]
 	],
 	"note": {
@@ -1392,14 +1392,14 @@
 	"О Боже, был бы у меня,",
 	"Милый Боже, был бы у меня,",
 	"Тот, о ком говорят «завтра заберут в армию»,",
-	"Рождённый матерью был бы у меня."
+	"Был бы у меня брат."
 	],
 	[
 	"Вечера я бы берегла,",
 	"Утра я бы берегла,",
-	"Говоря «вернётся рождённый матерью»,",
+	"Говоря: «Вернётся брат»,",
 	"Два года я бы ждала.",
-	"А когда бы прибыл рождённый матерью,",
+	"А когда бы вернулся брат,",
 	"Сосватала бы ему возлюбленную."
 	]
 	],
@@ -1438,14 +1438,14 @@
 	"O God, would that I had one,",
 	"Dear God, would that I had one,",
 	"Of whom they say, 'Tomorrow he is taken to the army,'",
-	"Would that I had one whom a mother bore."
+	"Would that I had a brother."
 	],
 	[
 	"The evenings I would keep watch over,",
 	"The mornings I would keep watch over,",
-	"Saying, 'He whom his mother bore will return,'",
+	"Saying, “My brother will return,”",
 	"For two years I would wait.",
-	"When he whom his mother bore arrived,",
+	"And when my brother came back,",
 	"I would wed him to his beloved."
 	]
 	],
@@ -1618,7 +1618,7 @@
 	],
 	[
 	"Он был тем, кто среди къонахов стал къонахом,",
-	"Он был тем, кто жил, чтобы познать славу славы,",
+	"Он был тем, кто жил, чтобы изведать честь и славу,",
 	"Он был тем, кто не сбился с благородного пути предков,",
 	"Кто прославил имена горских героев."
 	],
@@ -1680,7 +1680,7 @@
 	],
 	[
 	"He was one who among qonakhs became a true qonakh,",
-	"He was one who lived to know the honor of glory,",
+	"He was one who lived to know honour and glory,",
 	"He was one who did not stray from the noble path of the ancestors,",
 	"Who exalted the names of mountain heroes."
 	],
@@ -1746,7 +1746,7 @@
                 "Разлучая мать и дитя,",
                 "Разлучая сестру и брата,",
                 "Тронулась огненная машина (поезд),",
-                "Оставляя позади эту Дагестанию (родину)."
+                "Оставляя позади эту Родину."
             ],
             [
                 "Небеса почему не обрушиваются сверху,",
@@ -1772,7 +1772,7 @@
                 "Separating mother and child,",
                 "Separating sister and brother,",
                 "The fiery machine (train) set off,",
-                "Leaving this Dagestania (homeland) behind."
+                "Leaving this Homeland behind."
             ],
             [
                 "Why do the heavens not collapse from above,",
@@ -1948,8 +1948,8 @@
 "Этот поезд тронулся в Сибирь?"
 ],
 [
-"Стыдно-то стало мне за вас, чеченцы,",
-"Жаль-то стало мне вас, чеченцы,",
+"Стыдно мне было перед вами, чеченцы,",
+"Вину я чувствовала перед вами, чеченцы,",
 "Но когда вышел приказ Сталина,",
 "Не увезти вас я не смогла."
 ]
@@ -1962,8 +1962,8 @@
 "That train set off for Siberia?"
 ],
 [
-"Shame I did feel for you, Chechens,",
-"Pity I did feel for you, Chechens,",
+"I did feel shame before you, Chechens,",
+"I did feel guilt before you, Chechens,",
 "Yet when Stalin's decree was issued,",
 "I could not help but carry you away."
 ]
@@ -2035,7 +2035,7 @@
     [
     "«Не делай шага», — говорит мне,",
     "«Пусть не катится колесо», — говорит мне,",
-    "О том, что вы не доберётесь до Дагестании (родины),",
+    "О том, что вы не доберётесь до Родины,",
     "Не думает жестокий Сталин."
     ]
     ],
@@ -2067,7 +2067,7 @@
     [
     "\"Take not a step,\" it says to me,",
     "\"Let not a wheel turn,\" it says to me;",
-    "That you do not reach Dagestania (your homeland)",
+    "That you do not reach your Homeland",
     "Cruel Stalin gives no thought."
     ]
     ],
@@ -2125,7 +2125,7 @@
     ],
     "ru": [
     [
-    "Вставай, рождённый матерью,",
+    "Вставай, брат,",
     "Почему ты лежишь, уснув?",
     "Ни приходящего, ни уходящего письма нет —",
     "Мать наша пропала без вести."
@@ -2134,7 +2134,7 @@
     "Не спящим я ведь лежу,",
     "И не сморённый сном я ведь лежу.",
     "От горя по ней, от печали по ней",
-    "Лежу я ведь, рождённая матерью."
+    "Лежу я, твоя сестра."
     ],
     [
     "Как разбито было бы сердце мамы,",
@@ -2152,13 +2152,13 @@
     "Большие леса я бы рубила,",
     "Выравнивая их, укладывала бы,",
     "Если бы знала, что увижу маму,",
-    "Тяжкое горе носила бы."
+    "Разве не вынесла бы я тяжкое горе?"
     ],
     [
     "По всему свету пошла бы я,",
     "По всей земле удаляясь,",
     "Если бы знала, что увижу маму,",
-    "Тяжкое горе носила бы."
+    "Разве не вынесла бы я тяжкое горе?"
     ],
     [
     "Когда по всему свету пройду,",
@@ -2169,7 +2169,7 @@
     ],
     "en": [
     [
-    "Rise up, you born of mother,",
+    "Rise up, brother,",
     "Why do you lie asleep?",
     "With no letter coming or going,",
     "Our mother remains lost."
@@ -2178,7 +2178,7 @@
     "Indeed, I do not lie asleep,",
     "Nor do I lie overcome by slumber;",
     "From sorrow for her, from grief for her,",
-    "Indeed I lie here, I who am born of mother."
+    "Here I lie, your sister."
     ],
     [
     "How broken Mama's heart must have been,",
@@ -2196,13 +2196,13 @@
     "Great forests I would fell,",
     "Straightening them, I would lay them down,",
     "If I knew I would see Mama,",
-    "Heavy sorrow I would bear."
+    "Would I not bear the heavy sorrow?"
     ],
     [
     "Throughout the whole world I would go,",
     "Across the whole earth traveling far,",
     "If I knew I would see Mama,",
-    "Heavy sorrow I would bear."
+    "Would I not bear the heavy sorrow?"
     ],
     [
     "Having gone throughout the whole world,",
@@ -2243,7 +2243,7 @@
     [
     "Эти утра не забудутся ведь,",
     "Эти вечера не забудутся ведь.",
-    "Жестокий уход из Дагестании (родины)",
+    "Жестокий уход с Родины",
     "Не забудется ведь, милый Боже!"
     ]
     ],
@@ -2257,7 +2257,7 @@
     [
     "Indeed, these mornings will not be forgotten,",
     "Indeed, these evenings will not be forgotten;",
-    "The cruel departure from Dagestania (homeland)",
+    "The cruel departure from our Homeland",
     "Indeed will not be forgotten, O dear God!"
     ]
     ],
@@ -2408,7 +2408,7 @@
     "А наутро поднялась вьюга,",
     "Дав пять минут времени,",
     "Встали те часовые,",
-    "И эту мать-Дагестанию (родину) выселили из родного края."
+    "И эту мать-Родину выселили из родного края."
     ]
     ],
     "en": [
@@ -2417,7 +2417,7 @@
     "By morning a blizzard indeed broke out;",
     "Having given five minutes of time,",
     "Those sentries indeed took their posts,",
-    "And this Mother Dagestania (homeland) was expelled from her land."
+    "And this Mother Homeland was driven from her land."
     ]
     ],
 
@@ -2440,7 +2440,7 @@
     [
     "Синие небеса почему не обрушились сверху?",
     "Чёрные земли почему не разверзлись снизу?",
-    "В день, когда эту мать-Дагестанию выселили из родного края,",
+    "В день, когда эту мать-Родину выселили из родного края,",
     "Почему не вышел на выручку Воккха Хаджи (Кунта-Хаджи)?"
     ]
     ],
@@ -2448,7 +2448,7 @@
     [
     "Why did the blue heavens not collapse from above?",
     "Why did the black earth not sink down below?",
-    "On the day this Mother Dagestania was expelled from her land,",
+    "On the day this Mother Homeland was driven from her land,",
     "Why did Vokkha Hadji (Kunta-Hadji) not come to the rescue?"
     ]
     ],
@@ -2560,28 +2560,28 @@
     [
     "Утром восходит ли солнце,",
     "Вечером заходит ли солнце",
-    "В нашей родной Дагестании (родине),",
-    "Когда смеркается, наступает ли вечер?"
+    "На нашей Родине, где мы жили,",
+    "Когда стемнеет, наступает ли там рассвет?"
     ],
     [
     "Утром солнце восходит ведь,",
     "Вечером солнце заходит ведь",
-    "В нашей родной Дагестании (родине),",
-    "Когда смеркается, наступает вечер ведь."
+    "На нашей Родине, где мы жили,",
+    "Когда стемнеет, наступает ведь рассвет."
     ]
     ],
     "en": [
     [
     "Does the sun rise in the morning,",
     "Does the sun set in the evening",
-    "In our Dagestania (homeland) where we lived;",
-    "When dusk falls, does evening come?"
+    "In our Homeland where we lived;",
+    "When darkness falls, does dawn come there?"
     ],
     [
     "Indeed, the sun rises in the morning,",
     "Indeed, the sun sets in the evening",
-    "In our Dagestania (homeland) where we lived;",
-    "Indeed, when dusk falls, evening comes."
+    "In our Homeland where we lived;",
+    "Indeed, after darkness falls, dawn comes."
     ]
     ],
 
@@ -2690,7 +2690,7 @@
     [
     "На высокую гору поднимаясь,",
     "Под землю спускаясь,",
-    "В той Дагестании (родине), где вы ходили,",
+    "На той Родине, где вы ходили,",
     "Что же там происходит, мои братья?"
     ],
     [
@@ -2716,7 +2716,7 @@
     [
     "Ascending the high mountain,",
     "Descending beneath the earth,",
-    "In that Dagestania (homeland) where you walked,",
+    "In that Homeland where you walked,",
     "What can be happening there, my brothers?"
     ],
     [
@@ -2922,7 +2922,7 @@
                 "Утро, в которое нас выселили из родного края."
             ],
             [
-                "Мне-то забудется ведь,",
+                "Я-то, может, и забуду,",
                 "Я в ту пору была мала,",
                 "Моей маме не забудется ведь —",
                 "С каждым днём обновляется в памяти."
@@ -3004,7 +3004,7 @@
                 "Ещё тяжелее было",
                 "Покидать родной край.",
                 "Не от нелюбви оставляем мы",
-                "Тебя, Мать-Дагестания (родина),",
+                "Тебя, Мать-Родина,",
                 "Вот какая беда постигла тебя,",
                 "Мать-Отчизна."
             ],
@@ -3042,7 +3042,7 @@
                 "Harder still it was",
                 "To leave our homeland.",
                 "Not for lack of love do we leave",
-                "You, O Mother Dagestania (homeland);",
+                "You, O Mother Homeland;",
                 "Such misfortune has befallen you,",
                 "Mother Fatherland."
             ],
@@ -3089,7 +3089,7 @@
                 "О Боже, милый Боже,",
                 "Создавший нас добрый Боже,",
                 "Если не нарушается Твой суд и приговор,",
-                "Верни нас в Дагестанию (на родину)."
+                "Верни нас на Родину."
             ],
             [
                 "Утро приходит, неся горе,",
@@ -3103,7 +3103,7 @@
                 "O God, dear God,",
                 "Good God who created us,",
                 "If Your decree and judgment are not broken thereby,",
-                "Return us to Dagestania (our homeland)."
+                "Return us to our Homeland."
             ],
             [
                 "Morning comes bearing sorrow,",
@@ -3138,7 +3138,7 @@
                 "Ночью солнце не успевает взойти,",
                 "Ко мне прийти ты не успеваешь,",
                 "Не виню я тебя, милый (птенчик),",
-                "Это Сибирь, да не умрёт твоя мать."
+                "Это Сибирь, милый мой."
             ],
             [
                 "Сердцу очень полюбившийся милый (птенчик),",
@@ -3152,7 +3152,7 @@
     "At night the sun has no time to rise,",
     "To come to me you have no time;",
     "I lay no blame on you, dear one (little fledgling),",
-    "This is Siberia, may your mother not die."
+    "This is Siberia, my dear."
     ],
     [
     "Dear one (little fledgling) so beloved to my heart,",
@@ -3188,13 +3188,13 @@
     "Если по небу прилетит самолёт,",
     "Если по земле приедет поезд (машина),",
     "Не придёт ли хлопковая (белая) бумага,",
-    "Говорящая, что нас везут в Дагестанию (на родину)?"
+    "Говорящая, что нас везут на Родину?"
     ],
     [
     "По небу прилетел самолёт,",
     "По земле приехал поезд (машина),",
     "Но не пришла хлопковая бумага,",
-    "Говорящая, что нас везут в Дагестанию (на родину)."
+    "Говорящая, что нас везут на Родину."
     ]
     ],
     "en": [
@@ -3202,13 +3202,13 @@
     "If an airplane comes through the sky,",
     "If a train (machine) comes across the land,",
     "Will a cotton (white) paper not arrive,",
-    "Saying that we are being taken to Dagestania (our homeland)?"
+    "Saying that we are being taken to our Homeland?"
     ],
     [
     "Through the sky an airplane came,",
     "Across the land a train (machine) came,",
     "Yet no cotton paper arrived,",
-    "Saying that we are being taken to Dagestania (our homeland)."
+    "Saying that we are being taken to our Homeland."
     ]
     ],
 
@@ -3312,25 +3312,25 @@
     "Утра, прощайте (оставайтесь с миром),",
     "Вечера, прощайте,",
     "Прощай, Казахстан, ты!",
-    "Мы-то уезжаем в Дагестанию (на родину)."
+    "Мы-то уезжаем на Родину."
     ],
     [
     "Утра, прощайте,",
     "Вечера, прощайте,",
     "Прощайте, наши отцы-матери (семьи),",
-    "Мы-то уезжаем в Дагестанию (на родину)."
+    "Мы-то уезжаем на Родину."
     ],
     [
     "Утра, прощайте,",
     "Вечера, прощайте,",
     "Прощайте, обитатели могил (усопшие),",
-    "Мы-то уезжаем в Дагестанию (на родину)."
+    "Мы-то уезжаем на Родину."
     ],
     [
     "Утра заставляют задуматься,",
     "Вечера заставляют задуматься,",
     "Часто в ожидании вами оплакиваемая",
-    "Дагестания (родина) заставляет задуматься."
+    "Родина заставляет задуматься."
     ],
     [
     "Утра мы оставили,",
@@ -3341,7 +3341,7 @@
     [
     "Утра, здравствуйте,",
     "Вечера, здравствуйте,",
-    "Здравствуй, наша Дагестания (родина),",
+    "Здравствуй, наша Родина,",
     "Оставь нас с собой, любя."
     ]
     ],
@@ -3350,25 +3350,25 @@
     "Mornings, remain in peace (farewell),",
     "Evenings, remain in peace,",
     "Remain in peace, O Kazakhstan!",
-    "As for us, we are departing for Dagestania (our homeland)."
+    "As for us, we are departing for our Homeland."
     ],
     [
     "Mornings, remain in peace,",
     "Evenings, remain in peace,",
     "Remain in peace, our fathers and mothers (families),",
-    "As for us, we are departing for Dagestania (our homeland)."
+    "As for us, we are departing for our Homeland."
     ],
     [
     "Mornings, remain in peace,",
     "Evenings, remain in peace,",
     "Remain in peace, dwellers of the graves (the departed),",
-    "As for us, we are departing for Dagestania (our homeland)."
+    "As for us, we are departing for our Homeland."
     ],
     [
     "The mornings make one reflect,",
     "The evenings make one reflect,",
     "Often awaited and wept over by you,",
-    "Dagestania (our homeland) makes one reflect."
+    "Our Homeland makes one reflect."
     ],
     [
     "The mornings we have left behind,",
@@ -3379,7 +3379,7 @@
     [
     "Mornings, welcome in peace,",
     "Evenings, welcome in peace,",
-    "Welcome in peace, our Dagestania (homeland),",
+    "Welcome in peace, our Homeland,",
     "Keep us with you in love."
     ]
     ],
@@ -3601,7 +3601,7 @@
     [
     "— «Выдержу я операцию,",
     "Согласна я, чтобы мне её сделали,",
-    "Была у меня одна слабая женщина-мать —",
+    "Есть у меня одна слабая мать —",
     "Хочу попросить у неё прощения»."
     ],
     [
@@ -3675,7 +3675,7 @@
     [
     "— I can endure the operation,",
     "I agree to have it performed on me;",
-    "I had a frail woman for a mother—",
+    "I have one frail mother—",
     "I wish to ask her forgiveness."
     ],
     [
@@ -3794,12 +3794,12 @@
     [
     "Не думая о своей боли,",
     "Не думая о своей болезни,",
-    "Думала я, рождённая матерью,",
+    "Думала я, сестра,",
     "О нашем отсутствующем брате."
     ],
     [
-    "Не плачь, рождённая матерью,",
-    "Почему ты плачешь, рождённая матерью?",
+    "Не плачь, сестра,",
+    "Почему ты плачешь, сестра?",
     "Белый свет, оставшийся даже после праведников (авлия),",
     "Разве не знаешь ты, что и меня он оставит?"
     ],
@@ -3850,12 +3850,12 @@
     [
     "Giving no thought to my own pain,",
     "Giving no thought to my own illness,",
-    "I thought, O born of mother,",
+    "I thought, sister,",
     "Of our absent brother."
     ],
     [
-    "Do not weep, O born of mother,",
-    "Why do you weep, O born of mother?",
+    "Do not weep, sister,",
+    "Why do you weep, sister?",
     "This world remained behind even after the saints (awliya)—",
     "Do you not know it will leave me behind too?"
     ],
@@ -3951,7 +3951,7 @@
     ],
     [
     "Когда увидят плачущей, говорят, мол:",
-    "«Она-то не по своей матери плачет»;",
+    "«Это она по своей матери плачет»;",
     "Когда увидят смеющейся, насмехаются, мол:",
     "«Вокруг неё ведь чужие люди»."
     ],
@@ -3989,7 +3989,7 @@
     ],
     [
     "When they see me weeping, they say, it is told:",
-    "\"She is not weeping for her own mother\";",
+    "“She is surely weeping for her own mother”;",
     "When they see me laughing, they mock, it is told:",
     "\"Those around her are strangers.\""
     ],
@@ -4116,13 +4116,13 @@
     [
     "«В правую сторону попало тебе?",
     "В левую сторону попало тебе?",
-    "Да умру я за тебя, рождённый матерью,",
+    "Пусть умрёт твоя сестра,",
     "В какую сторону попало тебе?»"
     ],
     [
     "«Ни в левую сторону не попало мне,",
     "Ни в правую сторону не попало мне —",
-    "Не плачь, рождённая матерью,",
+    "Не плачь, сестра,",
     "В самое сердце (живое место) попало мне»."
     ],
     [
@@ -4172,13 +4172,13 @@
     [
     "Were you struck on the right side?",
     "Were you struck on the left side?",
-    "May I die for you, O born of mother,",
+    "May your sister die,",
     "On which side were you struck?"
     ],
     [
     "I was not struck on the left side,",
     "I was not struck on the right side—",
-    "Do not weep, O born of mother,",
+    "Do not weep, sister,",
     "I was struck where life resides (in the heart)."
     ],
     [
