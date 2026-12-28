@@ -55,14 +55,14 @@
      "Провозглашаемых не были.",
      "Теперь видными людьми (сделались)",
      "Булкагов Али,",
-     "С людьми жена (которого) шляется,",
+     "Тот, чья жена гуляет с чужими,",
      "Сулбанов Точу,",
      "Села (близ) лопухи едящий,**",
      "Мииев Лабаза."
     ],
     [
-     "Мельницы работой занялись***",
-     "Исуповы дети.",
+     "Завладевшие мельницей",
+     "Дети Юсупа,",
      "Сверху богом сделавшись,",
      "Ругаться (когда) начинают,",
      "Бежать бы надо",
@@ -85,14 +85,14 @@
      "Were not being proclaimed,",
      "Now visible have become",
      "Bilkagan's Ali,",
-     "With men his wife goes around,",
+     "He whose wife goes around with others,",
      "Sulban's Toachu,",
      "The village's weed-eater",
      "Miin Labaza."
     ],
     [
-     "The mills went to work",
-     "The children of Isup,",
+     "Who took over the mill,",
+     "Yusup’s children,",
      "Having become [as] gods from above",
      "When they begin to abuse,",
      "One would have to flee",
@@ -101,8 +101,8 @@
      "In that black grave,",
      "So that enough food for oneself",
      "Taking it into one's hands,",
-     "Those Lezgin mullahs",
-     "Do not hear them calling."
+     "Those Dagestani mullahs",
+     "Where their call is not heard."
     ]
    ],
    "note": {
@@ -198,16 +198,16 @@
      "Я-то, оказывается, бедной создана была."
     ],
     [
-     "Пусть твоя мать лишится тебя",
-     "Твоего пригодного тела,",
+     "Пусть мать твоя умрёт",
+     "За твой пригожий стан,",
      "Как жалко бросил ты нас,",
      "Та, что дана тебе твоим отцом."
     ],
     [
-     "Этого утра матерью пусть будет,",
-     "Этого вечера матерью пусть будет,",
-     "Брата не имеющая сестрой пусть будет,",
-     "Выйти замуж желающая сестрой пусть будет."
+     "Пусть умрёт мать этого утра,",
+     "Пусть умрёт мать этого вечера,",
+     "Пусть умрёт сестра, не имеющая брата,",
+     "Пусть умрёт сестра, что хочет умереть."
     ],
     [
      "То, что родила твоя мать,",
@@ -224,16 +224,16 @@
      "I, it seems, was created poor."
     ],
     [
-     "May your mother lose",
-     "Your well-built body,",
+     "May your mother die",
+     "For your comely form,",
      "How pitifully you abandoned us,",
      "She who was given to your father."
     ],
     [
-     "Of this morning let her be the mother,",
-     "Of this evening let her be the mother,",
-     "A sister without a brother let her be,",
-     "A sister wishing to marry let her be."
+     "May the mother of this morning die,",
+     "May the mother of this evening die,",
+     "May the sister without a brother die,",
+     "May the sister who longs to die, die."
     ],
     [
      "What your mother bore",
@@ -266,14 +266,14 @@
    ],
    "ru": [
     [
-     "Моя бедная доля, мать родившая тебя, не пропади в беду,",
+     "Бедная моя доля, да умрёт родившая тебя мать,",
      "Из сельского гостевого дома вывела ты меня,",
      "С народного долга увела ты меня",
      "В то время, как надевали белый капюшон высокого леса,"
     ],
     [
      "Что ты со мной сделал, породившая меня мать.",
-     "Когда черная земля надевает зеленую шелковую одежду,",
+     "Когда чёрная земля надевает зелёное сукно,",
      "Что ты со мной сделал, породившая меня мать.",
      "Когда прекрасной весной ступают по кончикам травы,",
      "Что ты со мной сделал, породившая меня мать."
@@ -288,7 +288,7 @@
     ],
     [
      "What didst thou do to me, oh mother who gave me birth,",
-     "When the black earth puts on its green silk attire,",
+     "When the black earth puts on its green cloth,",
      "What didst thou do to me, oh mother who gave me birth,",
      "In the beautiful spring when they walk upon the tips of the grass,",
      "What didst thou do to me, oh mother who gave me birth."
@@ -328,19 +328,31 @@
     ]
    ],
    "ru": [
-    [
-     "Вечером не плачь, меня родившая мать,",
-     "Утром не плачь, меня родившая мать!",
-     "Свои богатырские плечи о косяк (веранды) уперев,",
-     "По поводу, оставленного мною, любя, белого света, плачь..."
-    ],
-    [
-     "Вечером будет плакать тебя родившая мать,",
-     "Утром будет плакать тебя родившая мать!",
-     "Свои богатырские плечи о косяк (веранды) уперев,",
-     "По поводу оставленного тобою, любя, белого света, будет плакать твоя мать..."
-    ]
+   [
+    "Вечером не плачь, меня родившая мать,",
+    "Утром не плачь, меня родившая мать!",
+    "Свои богатырские плечи о косяк (веранды) уперев,",
+    "По поводу, оставленного мною, любя, белого света, плачь..."
    ],
+   [
+    "Вечером будет плакать тебя родившая мать,",
+    "Утром будет плакать тебя родившая мать!",
+    "Свои богатырские плечи о косяк (веранды) уперев,",
+    "По поводу оставленного тобою, любя, белого света, будет плакать твоя мать..."
+   ],
+   [
+    "Как нежно качаются цветы в траве,",
+    "Как стоят вечерами девушки у реки,",
+    "Но ту красивую, благородную девушку, что выбрал ты,",
+    "Тебе уже никогда не увидеть у родника."
+   ],
+   [
+    "О, если бы не настали дни после твоей кончины,",
+    "Если бы не настал день, когда уходит друг,",
+    "Твой друг, что клянётся в сердечной дружбе,",
+    "Меня от тебя совсем отвадил."
+   ]
+  ],
    "en": [
     [
      "Do not weep in the evening, oh mother who bore me,",
@@ -413,18 +425,18 @@
     [
      "Если мы узнаем, что ты болен,",
      "Если мы узнаем, что ты ослабел,",
-     "К твоему окну шелк протянется,",
-     "Ты будешь прощен."
+     "Разве не пришли бы мы к твоему окну,",
+     "Разве не простили бы тебя?"
     ],
     [
-     "Ты забросил утренний час,",
-     "Ты забросил вечерний час,",
-     "Ты забросил своего сына,",
-     "Долгая песнь-туйсур не должна была быть."
+     "Надежды, что возлагал ты на утро,",
+     "Надежды, что возлагал ты на вечер,",
+     "Надежды, что возлагал ты на сына, —",
+     "Долгими им быть не довелось."
     ],
     [
-     "Ты поднял вверх эту длинную дорогу,",
-     "Ты опустил вниз эту длинную дорогу,",
+     "Тот долгий путь, что ты проделал вверх,",
+     "Тот долгий путь, что ты проделал вниз,",
      "Ты, что сам водил свой трактор,",
      "Кому сиротой оставил ты [его]?"
     ],
@@ -445,18 +457,18 @@
     [
      "If we knew that you were sick,",
      "If we knew that you had grown weak,",
-     "Silk would reach your window,",
-     "You would be forgiven."
+     "Would we not have come to your window,",
+     "Would we not have forgiven you?"
     ],
     [
-     "You have cast away the morning, they say,",
-     "You have cast away the evening, they say,",
-     "You have cast away your son, they say,",
-     "A long tuy-song was not to be."
+     "The hopes you set on the morning,",
+     "The hopes you set on the evening,",
+     "The hopes you set on your son —",
+     "They were not to last long."
     ],
     [
-     "You raised up that long road,",
-     "You laid down that long road,",
+     "That long road you travelled up,",
+     "That long road you travelled down,",
      "You, who drove your own tractor,",
      "To whom did you leave an orphan?"
     ],

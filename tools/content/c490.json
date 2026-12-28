@@ -148,10 +148,10 @@
    ],
    "ru": [
     [
-     "В окне окно разве не нужно,",
-     "У двери дверь разве не нужна,",
+     "В окне окно вовсе не нужно,",
+     "У двери дверь вовсе не нужна,",
      "Во дворе парня, у которого две жены,",
-     "Лающая собака разве не нужна."
+     "Лающая собака вовсе не нужна."
     ],
     [
      "Одна пожилая жена у тебя,",
@@ -215,7 +215,7 @@
      "В те часы, когда мне радостно,",
      "В те часы, когда я стою у родника,",
      "Приходит муж чужой жены,",
-     "Будто несомый ветром пух."
+     "Будто копна, несомая ветром."
     ],
     [
      "Твой путь пролегает не по тропам энгалинских садов,",
@@ -232,7 +232,7 @@
      "In the time when my soul rejoices,",
      "In the time when I stand by the spring,",
      "There comes another man's husband,",
-     "Like down carried away by the wind."
+     "Like a haystack carried by the wind."
     ],
     [
      "You walk not upon the paths of the Engalin gardens,",
@@ -419,7 +419,7 @@
      "Ты уходишь, вино выпивая.",
      "Если бы не твой отец, славный молодец был бы ты,",
      "Если бы не твоя мать, славный молодец был бы ты,",
-     "Пусть земля будет пухом твоему прекрасному телу,",
+     "Пусть мать твоя умрёт за твой прекрасный стан,",
      "Кулацкий ты щенок оказался бы."
     ]
    ],
@@ -431,7 +431,7 @@
      "You go away, drinking wine.",
      "If not for that father, a fine qonakh you were,",
      "If not for that mother, a fine qonakh you were,",
-     "May earth be to your beautiful body,",
+     "May your mother die for your fair form,",
      "A kulak's whelp you turned out to be."
     ]
    ],
@@ -458,9 +458,9 @@
      "Песни, спетые для гостя"
     ],
     [
-     "Спасительный бешмет ценой в один год,",
-     "Верхушка папахи ценой в два года,",
-     "Крепкая как аркан уздечка,",
+     "Ворот бешмета высотою в пядь,",
+     "Верхушка папахи в две пяди,",
+     "Тесьма крепче верёвки,",
      "Больше не приходи к нам..."
     ]
    ],
@@ -469,9 +469,9 @@
      "Songs sung for the guest"
     ],
     [
-     "A beshmet worth one year,",
-     "A papakha top worth two years,",
-     "A halter as strong as a rope,",
+     "A beshmet collar a span high,",
+     "A papakha top two spans high,",
+     "A braid stronger than a rope,",
      "Come to us no more..."
     ]
    ],
@@ -492,7 +492,7 @@
    ],
    "ru": [
     [
-     "С одну шапку углом её было,",
+     "Угол шапки шириной в пядь,",
      "Больше не приходи,",
      "Меня ты не увидишь, мол,",
      "Бабу увидишь ты, мол."
@@ -500,7 +500,7 @@
    ],
    "en": [
     [
-     "A hat's corner it was,",
+     "A hat’s corner a span wide,",
      "Come no further,",
      "Me you will not see, they say,",
      "A grandmother you will see, they say."
@@ -527,11 +527,11 @@
    ],
    "ru": [
     [
-     "С соломинку длинная ласточка,",
+     "Тесьма длиннее верёвки,",
      "Больше не приставай к нам;",
      "Выше тебя верхушка папахи,",
      "Больше не приставай к нам;",
-     "Чуть выше него пола твоего пальто,",
+     "Ворот пальто на пядь выше,",
      "Больше не приставай к нам.",
      "Меня ты не увидишь,",
      "Старуху ты увидишь."
@@ -539,11 +539,11 @@
    ],
    "en": [
     [
-     "Longer than a straw, swallow,",
+     "A braid longer than a rope,",
      "Do not come to us anymore;",
      "Higher than you is the papakha peak,",
      "Do not come to us anymore;",
-     "A bit higher than it is the hem of your coat,",
+     "A coat collar a span higher,",
      "Do not come to us anymore.",
      "Me you will not see,",
      "The old woman you will see."
