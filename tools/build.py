@@ -119,6 +119,8 @@ def prose_panel(p, l, ents, G, used):
         else:
             h = fmt(para)
         out.append(f'<p>{h}</p>')
+    if p.get('foot', {}).get(l):
+        out.append(f'<p class="foot">{fmt(p["foot"][l])}</p>')
     if l == 'ce':
         out.append(note_html(p.get('note')))
     if p.get('sign', {}).get(l):
