@@ -74,8 +74,6 @@ def vocab(ids, G):
 
 def songs_panel(p, l, ents, G, used):
     out = []
-    if l == 'en' and p.get('en_from_ru'):
-        out.append('<p class="sub">English translation made from the Russian text.</p>')
     label = p.get('item_label', {}).get(l, 'Variant' if l == 'en' else 'Вариант')
     nums = [v['n'] for v in p['variants'] if v['n']]
     long = len(nums) > 5
@@ -114,8 +112,6 @@ def songs_panel(p, l, ents, G, used):
 def prose_panel(p, l, ents, G, used):
     out, ids = [], []
     paras = p['paras'][l]
-    if l == 'en' and p.get('en_from_ru'):
-        out.append('<p class="sub">English translation made from the Russian text.</p>')
     for para in paras:
         if l == 'ce':
             h, i = mark(para, ents)
