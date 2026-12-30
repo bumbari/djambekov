@@ -3,7 +3,6 @@
  "kind": "prose",
  "parent": "c190",
   "ru_full": true,
- "en_full": true,
  "title": {
   "ce": "ОСАЛАЛЛА",
   "ru": "Низость, недостойное поведение",
@@ -40,6 +39,5 @@
    "7. He who did not respond to another's grief is left alone in his own.",
    "8. Do not bandage a head that does not ache."
   ]
- },
- "en_from_ru": true
+ }
 }

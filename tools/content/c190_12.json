@@ -3,7 +3,6 @@
  "kind": "prose",
  "parent": "c190",
   "ru_full": true,
- "en_full": true,
  "title": {
   "ce": "ДОВ, ТӀОМ",
   "ru": "Ссора, война",
@@ -28,6 +27,5 @@
    "3. He who seeks evil does not escape misfortune.",
    "4. War did not give birth to man; war killed man."
   ]
- },
- "en_from_ru": true
+ }
 }

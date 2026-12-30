@@ -3,7 +3,6 @@
  "kind": "prose",
  "parent": "c141",
   "ru_full": true,
- "en_full": true,
  "title": {
   "ce": "БӀАЬСТЕНАН ЮЬХХЬЕХЬ ПОЛЛА БАЙЧА, ОЛУШ ДОЛУ ДЕШНАШ",
   "ru": "Слова, произносимые при виде бабочки в начале весны",
@@ -22,6 +21,5 @@
    "Light butterfly, my body will be light,",
    "Light butterfly, my body will be light."
   ]
- },
- "en_from_ru": true
+ }
 }

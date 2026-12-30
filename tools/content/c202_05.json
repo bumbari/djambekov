@@ -3,7 +3,6 @@
  "kind": "prose",
  "parent": "c202",
   "ru_full": true,
- "en_full": true,
  "title": {
   "ce": "АДАМАША ЛЕЛОШ ЙОЛЧУ ХӀУМАНЕХ ЛАЬЦНА ДЕРШ",
   "ru": "О вещах, которыми пользуются люди",
@@ -28,6 +27,5 @@
    "37. Guess the riddle: two legs on the ears, but she herself lives on the nose?",
    "(spectacles)"
   ]
- },
- "en_from_ru": true
+ }
 }

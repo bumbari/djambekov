@@ -3,7 +3,6 @@
  "kind": "prose",
  "parent": "c141",
   "ru_full": true,
- "en_full": true,
  "title": {
   "ce": "БЕРАША, ЦӀЕРАНА ГОНДХЬА ХЕВШИЧА ЛОКХУШ ЙОЛУ ЙИШ",
   "ru": "Песня, которую поют детьми, когда они сидят вокруг огня",
@@ -22,6 +21,5 @@
    "Smoke, smoke, go over there,",
    "Fiery hen, come over here."
   ]
- },
- "en_from_ru": true
+ }
 }

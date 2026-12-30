@@ -3,7 +3,6 @@
  "kind": "prose",
  "parent": "c190",
  "ru_full": true,
- "en_full": true,
  "title": {
   "ce": "ЭРНА ЛЕР",
   "ru": "Пустословие",
@@ -55,6 +54,5 @@
    "12. A tooth is gold, and a tongue is trouble.",
    "13. An empty vessel rings loudly."
   ]
- },
- "en_from_ru": true
+ }
 }

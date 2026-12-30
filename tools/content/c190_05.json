@@ -3,7 +3,6 @@
  "kind": "prose",
  "parent": "c190",
   "ru_full": true,
- "en_full": true,
  "title": {
   "ce": "ДОЬЗАЛ, ГЕРГАРЧУ НЕХАН ЮКЪАМЕТТИГАШ",
   "ru": "Семья, родственные отношения",
@@ -53,6 +52,5 @@
    "11. He who does not respect his wife's relatives and his mother's relatives is regarded as a slave.",
    "12. The respect that is lacking at home will not be found in the street either."
   ]
- },
- "en_from_ru": true
+ }
 }

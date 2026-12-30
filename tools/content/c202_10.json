@@ -3,7 +3,6 @@
  "kind": "prose",
  "parent": "c202",
  "ru_full": true,
- "en_full": true,
  "title": {
   "ce": "ХЬАЙБАНЕХ, ДИЙНАТЕХ ЛАЬЦНА ДЕРШ",
   "ru": "О животных и птицах",
@@ -58,6 +57,5 @@
    "71. Guess the riddle: water is this world, and the world is the next?",
    "(a fish)"
   ]
- },
- "en_from_ru": true
+ }
 }

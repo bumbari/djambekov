@@ -3,7 +3,6 @@
  "kind": "prose",
  "parent": "c202",
   "ru_full": true,
- "en_full": true,
  "title": {
   "ce": "АДАМАН ТӀЕ-КОГА ЮХУЧУ ХӀУМАНЕХ ЛАЬЦНА ДЕРШ",
   "ru": "Об одежде и обуви",
@@ -28,6 +27,5 @@
    "35. Guess the riddle: full from morning till evening, and hungry until dawn?",
    "(shoes)"
   ]
- },
- "en_from_ru": true
+ }
 }

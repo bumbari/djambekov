@@ -3,7 +3,6 @@
  "kind": "prose",
  "parent": "c190",
   "ru_full": true,
- "en_full": true,
  "title": {
   "ce": "КЪИНХЬЕГАМ",
   "ru": "Труд",
@@ -61,6 +60,5 @@
    "14. The sheep of the shepherd who rose early bore twins.",
    "15. Water does not flow under a lying stone."
   ]
- },
- "en_from_ru": true
+ }
 }

@@ -3,7 +3,6 @@
  "kind": "prose",
  "parent": "c162",
   "ru_full": true,
- "en_full": true,
  "title": {
   "ce": "ЖИМА КАЛАКО",
   "ru": "Малый калако",
@@ -58,6 +57,5 @@
    "\"May the one who gave you this advice turn to hard stone,\" said the father and gave his daughter Little Kalako.",
    "They say Little Kalako means \"Little Paradise.\" It is also called \"Little Garden.\""
   ]
- },
- "en_from_ru": true
+ }
 }

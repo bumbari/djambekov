@@ -3,7 +3,6 @@
  "kind": "prose",
  "parent": "c190",
   "ru_full": true,
- "en_full": true,
  "title": {
   "ce": "ДОГЦӀЕНАЛЛА",
   "ru": "Искренность",
@@ -19,6 +18,5 @@
   "en": [
    "1. Blood came from the eyes that wept with all their heart."
   ]
- },
- "en_from_ru": true
+ }
 }

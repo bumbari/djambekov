@@ -3,7 +3,6 @@
  "kind": "prose",
  "parent": "c162",
   "ru_full": true,
- "en_full": true,
  "title": {
   "ce": "КЪИЗА ӀАДАТ",
   "ru": "Жестокий обычай",
@@ -55,6 +54,5 @@
    "Then the little son said to his father:",
    "\"After you went off with Grandfather, I was left in turmoil, thinking that some day I too would have to do to my father what my father did to his father. How good it is that you brought Grandfather home and set my soul at rest.\""
   ]
- },
- "en_from_ru": true
+ }
 }

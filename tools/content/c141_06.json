@@ -3,7 +3,6 @@
  "kind": "prose",
  "parent": "c141",
   "ru_full": true,
- "en_full": true,
  "title": {
   "ce": "БЕРАША, ШАЙНА ЦХЬАЪ ЙИСТБАЬРГ* ИККХИЧА, ОЛУ ДЕШНАШ",
   "ru": "Слова, произносимые детьми, когда кто-то из них скорчит гримасу",
@@ -21,6 +20,5 @@
   "en": [
    "The one who repeats my words is the kite that I feed."
   ]
- },
- "en_from_ru": true
+ }
 }

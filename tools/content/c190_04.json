@@ -3,7 +3,6 @@
  "kind": "prose",
  "parent": "c190",
   "ru_full": true,
- "en_full": true,
  "title": {
   "ce": "ДЕШАР, ХЬЕКЪАЛ, КХЕТОШ-КХИОР",
   "ru": "Учение, ум, воспитание",
@@ -49,6 +48,5 @@
    "10. They asked, \"Who is wise?\" They answered, \"The one who asks other people.\"",
    "11. To know something means to listen to people."
   ]
- },
- "en_from_ru": true
+ }
 }

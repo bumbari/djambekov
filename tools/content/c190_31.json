@@ -3,7 +3,6 @@
  "kind": "prose",
  "parent": "c190",
  "ru_full": true,
- "en_full": true,
  "title": {
   "ce": "ӀАЛАМ",
   "ru": "Природа",
@@ -40,6 +39,5 @@
    "7. There is no winter without snow, and no summer without warmth.",
    "8. Water does not always flow in one channel."
   ]
- },
- "en_from_ru": true
+ }
 }

@@ -3,7 +3,6 @@
  "kind": "prose",
  "parent": "c202",
   "ru_full": true,
- "en_full": true,
  "title": {
   "ce": "СТОЬМЕХ, ХАССТОЬМЕХ, ДУУШ-МОЛУШ ДОЛЧУ СУРСАТЕХ ЛАЬЦНА ДЕРШ",
   "ru": "О фруктах, овощах и продуктах питания",
@@ -70,6 +69,5 @@
    "64. Guess the riddle: it lies down in the earth and rises toward the sky until its body withers?",
    "(maize)"
   ]
- },
- "en_from_ru": true
+ }
 }

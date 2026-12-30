@@ -3,7 +3,6 @@
  "kind": "prose",
  "parent": "c190",
   "ru_full": true,
- "en_full": true,
  "title": {
   "ce": "ЙОӀ",
   "ru": "Девушка / дочь",
@@ -31,6 +30,5 @@
    "4. A father who has raised a worthy daughter gains in honour.",
    "5. An old dress suits a beautiful girl too."
   ]
- },
- "en_from_ru": true
+ }
 }

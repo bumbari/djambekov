@@ -3,7 +3,6 @@
  "kind": "prose",
  "parent": "c190",
  "ru_full": true,
- "en_full": true,
  "title": {
   "ce": "ӀОВДАЛАЛЛА",
   "ru": "Глупость",
@@ -25,6 +24,5 @@
    "2. \"You have shown that you are a fool,\" someone was told. \"I did not show it; they found out for themselves,\" he answered.",
    "3. The more you argue with a fool, the more foolish he becomes."
   ]
- },
- "en_from_ru": true
+ }
 }

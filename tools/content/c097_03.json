@@ -3,7 +3,6 @@
  "kind": "prose",
  "parent": "c097_00",
  "ru_full": true,
- "en_full": true,
  "title": {
   "ce": "ЦКЪА КАТОЬХЧИ, КХО ЛОМ ЛОЦУ БЕКСОЛТА",
   "ru": "Бексолта, который одним махом ловит трех львов",
@@ -79,6 +78,5 @@
  "sign": {
   "ru": "(Перевод Шамиля Асталова)",
   "en": "(Russian translation by Shamil Astalov)"
- },
- "en_from_ru": true
+ }
 }

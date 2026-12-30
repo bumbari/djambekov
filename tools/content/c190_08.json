@@ -3,7 +3,6 @@
  "kind": "prose",
  "parent": "c190",
  "ru_full": true,
- "en_full": true,
  "title": {
   "ce": "ЗУДА",
   "ru": "Женщина / жена",
@@ -40,6 +39,5 @@
    "7. He married off his son, and another jug was added to his mother's jug.",
    "8. He who falls from a roof gets away with a wound; he who falls out of a woman's heart vanishes without trace."
   ]
- },
- "en_from_ru": true
+ }
 }

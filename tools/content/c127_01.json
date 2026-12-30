@@ -3,7 +3,6 @@
  "kind": "prose",
  "parent": "c127",
  "ru_full": true,
- "en_full": true,
  "title": {
   "ce": "ЭЛАН ЙОӀ",
   "ru": "Дочь князя",
@@ -66,6 +65,5 @@
    "Saying farewell, the daughter said to her father:",
    "\"Now you have understood that only when a woman puts her hand to it does a house become a real home.\""
   ]
- },
- "en_from_ru": true
+ }
 }

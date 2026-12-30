@@ -3,7 +3,6 @@
  "kind": "prose",
  "parent": "c097_00",
  "ru_full": true,
- "en_full": true,
  "title": {
   "ce": "ЭЛА ТЕПСАРКЪИЙ, ЖОЬРА-БАБИН ЖОНСАРКЪИЙ",
   "ru": "Князь Тепсарка и сын вдовы Жонсарка",
@@ -195,6 +194,5 @@
  "sign": {
   "ru": "(Зулай Хамидова)",
   "en": "(Russian translation by Zulay Khamidova)"
- },
- "en_from_ru": true
+ }
 }

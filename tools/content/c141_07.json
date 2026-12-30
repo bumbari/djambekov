@@ -3,7 +3,6 @@
  "kind": "prose",
  "parent": "c141",
   "ru_full": true,
- "en_full": true,
  "title": {
   "ce": "БЕРАША, БИРДОЛГ ГИЧА, ОЛУШ ДОЛУ ДЕШНАШ",
   "ru": "Слова, произносимые детьми при виде летучей мыши",
@@ -28,6 +27,5 @@
    "They say a sister and brother are left,",
    "They say you carry a sack of eggs on your back."
   ]
- },
- "en_from_ru": true
+ }
 }

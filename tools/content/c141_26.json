@@ -3,7 +3,6 @@
  "kind": "prose",
  "parent": "c141",
   "ru_full": true,
- "en_full": true,
  "title": {
   "ce": "ЛАЬХЬА ГИЧА, ОЛУШ ДОЛУ ДЕШНАШ",
   "ru": "Слова, произносимые при виде змеи",
@@ -22,6 +21,5 @@
    "Your colour and mine are not the same!",
    "Your colour and mine are not the same!"
   ]
- },
- "en_from_ru": true
+ }
 }

@@ -3,7 +3,6 @@
  "kind": "prose",
  "parent": "c190",
   "ru_full": true,
- "en_full": true,
  "title": {
   "ce": "ЯХЬ",
   "ru": "Честь (благородное соперничество)",
@@ -22,6 +21,5 @@
    "1. A twenty-kopeck piece that began to compete turned into a gold coin.",
    "2. In a heart where there is noble rivalry, there will be no envy."
   ]
- },
- "en_from_ru": true
+ }
 }

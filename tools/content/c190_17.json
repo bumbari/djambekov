@@ -3,7 +3,6 @@
  "kind": "prose",
  "parent": "c190",
   "ru_full": true,
- "en_full": true,
  "title": {
   "ce": "МАЛО",
   "ru": "Лень",
@@ -31,6 +30,5 @@
    "4. He who was afraid of hardship never reached anything good.",
    "5. He who is too lazy to do anything washes his face without hurry as well."
   ]
- },
- "en_from_ru": true
+ }
 }

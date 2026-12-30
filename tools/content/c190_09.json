@@ -3,7 +3,6 @@
  "kind": "prose",
  "parent": "c190",
   "ru_full": true,
- "en_full": true,
  "title": {
   "ce": "ДИН",
   "ru": "Религия",
@@ -58,6 +57,5 @@
    "13. When he was given a present, the mullah wrote an amulet even for the dog.",
    "14. The mullah who chased two alms was left with nothing."
   ]
- },
- "en_from_ru": true
+ }
 }

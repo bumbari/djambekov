@@ -3,7 +3,6 @@
  "kind": "prose",
  "parent": "c162",
   "ru_full": true,
- "en_full": true,
  "title": {
   "ce": "ОЬЗДАНГАЛЛА",
   "ru": "Благородство",
@@ -28,6 +27,5 @@
    "Akhmad of Avtury answered:",
    "\"We did not come to your table to taste your dishes. At another's table a good lad does not grow fat, and on another's feed a horse does not grow plump.\""
   ]
- },
- "en_from_ru": true
+ }
 }

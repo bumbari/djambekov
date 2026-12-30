@@ -3,7 +3,6 @@
  "kind": "prose",
  "parent": "c127",
  "ru_full": true,
- "en_full": true,
  "title": {
   "ce": "ЯЙ КХАЛХАР",
   "ru": "Смерть котла",
@@ -45,6 +44,5 @@
    "\"Why should it not die, if it is so good at giving birth,\" answered Nasreddin.",
    "The neighbour had nothing to say in reply, and he went home, leaving his cauldron with Nasreddin."
   ]
- },
- "en_from_ru": true
+ }
 }

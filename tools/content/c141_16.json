@@ -3,7 +3,6 @@
  "kind": "prose",
  "parent": "c141",
   "ru_full": true,
- "en_full": true,
  "title": {
   "ce": "ЛУЬЙЧУЧУ ХЕНАХЬ МАЛХ МАРХАШНА ЮККЪЕХЬ КЪАЙЛАБАЬЛЧА, ОЛУШ ДОЛУ ДЕШНАШ",
   "ru": "Слова, произносимые во время купания, когда солнце скрывается за облаками",
@@ -28,6 +27,5 @@
    "Make the crow's eye pop out,",
    "Let God come out in peace."
   ]
- },
- "en_from_ru": true
+ }
 }

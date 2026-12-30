@@ -3,7 +3,6 @@
  "kind": "prose",
  "parent": "c190",
  "ru_full": true,
- "en_full": true,
  "title": {
   "ce": "ДИН (ГОВР)",
   "ru": "Конь",
@@ -37,6 +36,5 @@
    "6. A horse is known on the road, a horseman in the field.",
    "7. The horse comforted the heart of the grieving horseman."
   ]
- },
- "en_from_ru": true
+ }
 }

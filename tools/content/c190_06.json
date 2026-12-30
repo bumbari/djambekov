@@ -3,7 +3,6 @@
  "kind": "prose",
  "parent": "c190",
   "ru_full": true,
- "en_full": true,
  "title": {
   "ce": "НАНА",
   "ru": "Мать",
@@ -29,6 +28,5 @@
    "3. A mother's anger is like snow: it falls heavily, but melts quickly.",
    "4. He who has honoured his mother is respected by the whole country."
   ]
- },
- "en_from_ru": true
+ }
 }

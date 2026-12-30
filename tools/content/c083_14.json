@@ -3,7 +3,6 @@
  "kind": "prose",
  "parent": "c083",
   "ru_full": true,
- "en_full": true,
  "title": {
   "ce": "ЗУ",
   "ru": "Ёж",
@@ -31,6 +30,5 @@
    "\"Shall I drink this water of immortality or not?\" asked King Suleiman.",
    "\"Do not drink this water, for it gives only immortality of the body, not eternal youth. When you grow old, your great victories will be forgotten and your beauty will fade. Your descendants will put you in a basket like an infant, will call you 'old Suleiman,' and will wait wearily for your end. If you ask me, it is better for you to die now, while you are strong and young. Then people will mourn you sincerely, your deeds will remain forever in the people's memory, and your departure will wound their hearts. Do not drink this water,\" the hedgehog concluded."
   ]
- },
- "en_from_ru": true
+ }
 }

@@ -3,7 +3,6 @@
  "kind": "prose",
  "parent": "c190",
  "ru_full": true,
- "en_full": true,
  "title": {
   "ce": "СОНТАЛЛА",
   "ru": "Глупость, безрассудство, спесь",
@@ -40,6 +39,5 @@
    "7. A fool's wisdom lies in his silence.",
    "8. He who arched too far back with pride ended up with a broken back."
   ]
- },
- "en_from_ru": true
+ }
 }

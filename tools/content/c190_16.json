@@ -3,7 +3,6 @@
  "kind": "prose",
  "parent": "c190",
   "ru_full": true,
- "en_full": true,
  "title": {
   "ce": "ДОТТАГӀАЛЛА",
   "ru": "Дружба",
@@ -46,6 +45,5 @@
    "9. If you look for a friend without a flaw, you will be left without a friend.",
    "10. He who has a thousand friends was saved; he who had a thousand oxen and cows perished."
   ]
- },
- "en_from_ru": true
+ }
 }

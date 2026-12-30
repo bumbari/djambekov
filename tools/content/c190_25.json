@@ -3,7 +3,6 @@
  "kind": "prose",
  "parent": "c190",
  "ru_full": true,
- "en_full": true,
  "title": {
   "ce": "ТЕШНАБЕХК, ХЬАРАМЛО, АЬШПАШ",
   "ru": "Предательство, обман, ложь",
@@ -40,6 +39,5 @@
    "7. He who ate what was unjust spat it out bitter.",
    "8. To the one who pretends, something he did not expect happens."
   ]
- },
- "en_from_ru": true
+ }
 }

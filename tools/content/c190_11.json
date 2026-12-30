@@ -3,7 +3,6 @@
  "kind": "prose",
  "parent": "c190",
  "ru_full": true,
- "en_full": true,
  "title": {
   "ce": "ДИКАЛЛА, ВОЛЛА",
   "ru": "Доброта, зло",
@@ -52,6 +51,5 @@
    "11. Even the most handsome man was told that his neck was long.",
    "12. Do not entrust to others what you can do yourself."
   ]
- },
- "en_from_ru": true
+ }
 }

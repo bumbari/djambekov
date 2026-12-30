@@ -3,7 +3,6 @@
  "kind": "prose",
  "parent": "c190",
  "ru_full": true,
- "en_full": true,
  "title": {
   "ce": "ДАЙМОХК",
   "ru": "Родина",
@@ -40,6 +39,5 @@
    "7. He who guards his mother's honour will guard the honour of his homeland.",
    "8. Your own home is a beautiful home."
   ]
- },
- "en_from_ru": true
+ }
 }
