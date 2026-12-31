@@ -245,9 +245,11 @@ def build_index(book, pages):
                     f'<span class="t-tr">{esc(p["title"]["ru"])} / {esc(p["title"]["en"])}</span></a></li>' for k, p in pages.items())
     body = ('<h1 class="title" lang="ce">Нохчийн фольклор</h1>'
             '<p class="sub">Сборник Ш.А. Джамбекова. Оригинал, переводы на русский и английский, слова для запоминания.</p>'
-            f'<p><a href="./words.html">Все слова / All words</a></p>{SEARCH}<ol class="toc found" data-filter>{found}</ol>'
+            f'{SEARCH}<ol class="toc found" data-filter>{found}</ol>'
             f'<ul class="toc book">{"".join(lis)}</ul>'
-            f'<details class="note"><summary>Выходные данные книги</summary><div class="colophon">{col}</div></details>')
+            f'<details class="note"><summary>Выходные данные книги</summary><div class="colophon">{col}</div></details>'
+            '<p><a href="./words.html">Редкие и диалектные слова / Rare and dialect words</a></p>'
+            )
     desc = ('Чеченский фольклор: сборник Ш.А. Джамбекова (Грозный, 1990). '
             'Оригинал, переводы на русский и английский, слова для запоминания.')
     (OUT / 'index.html').write_text(head('Нохчийн фольклор', desc, '') + chrome([], body, ''), encoding='utf-8')
