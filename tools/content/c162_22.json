@@ -1,26 +1,27 @@
 {
-  "id": "c162_22",
-  "kind": "prose",
-  "parent": "c162",
-  "title": {
-    "ce": "НЕӀ",
-    "ru": "Дверь",
-    "en": "The Door"
-  },
-  "paras": {
-    "ce": [
-      "Хьалхалера заманчохь нах гӀо* Ӏаш хилла: корехь бӀаьрг боцуш, цӀийнан туьнталг а йоцуш. НеӀаре, чохь шийла ца хилийта, бежанан неӀ тухаш хилла.",
-      "Цундела хӀинца а неӀарех неӀ олу.",
-      "_____________________________",
-      "*Вон (диал.)"
-    ],
-    "ru": [
-      "В прежние времена люди жили в бедности: в домах не было окон и дверных коробок. Чтобы в доме не было холодно, дверной проем завешивали шкурой животного.",
-      "Поэтому и сейчас дверь называют «неӀ» — «кожа, шкура»."
-    ],
-    "en": [
-      "In former times people lived poorly: without windows and without a door frame in the house. On the door, to keep the house from being cold, they nailed an animal's skin.",
-      "That is why even now the door is called \"neӀ\" (skin/hide)."
-    ]
-  }
+ "id": "c162_22",
+ "kind": "prose",
+ "parent": "c162",
+ "title": {
+  "ce": "НЕӀ",
+  "ru": "Дверь",
+  "en": "The Door"
+ },
+ "paras": {
+  "ce": [
+   "Хьалхалера заманчохь нах гӀо* Ӏаш хилла: корехь бӀаьрг боцуш, цӀийнан туьнталг а йоцуш. НеӀаре, чохь шийла ца хилийта, бежанан неӀ тухаш хилла.",
+   "Цундела хӀинца а неӀарех неӀ олу."
+  ],
+  "ru": [
+   "В прежние времена люди жили в бедности: в домах не было окон и дверных коробок. Чтобы в доме не было холодно, дверной проем завешивали шкурой животного.",
+   "Поэтому и сейчас дверь называют «неӀ» — «кожа, шкура»."
+  ],
+  "en": [
+   "In former times people lived poorly: without windows and without a door frame in the house. On the door, to keep the house from being cold, they nailed an animal's skin.",
+   "That is why even now the door is called \"neӀ\" (skin/hide)."
+  ]
+ },
+ "foot": {
+  "ce": "*Вон (диал.)"
+ }
 }
