@@ -123,10 +123,17 @@ def collect(pages):
         p = pages[pid]
         if p['kind'] == 'toc':
             continue
-        have = {x['n'] for x in p.get('variants', []) if x['n']}
+        have = {int(x['n']) for x in p.get('variants', []) if x['n']}
+        cur = set()  # строка без номера продолжает предыдущую запись
         for line in lines:
+            nums = sources.numbers(line)
+            if line.startswith('*'):
+                cur = set()
+            elif nums and max(nums) < 200:  # не год
+                cur = nums & have
             for name in places(line):
-                found.setdefault(name, {}).setdefault(pid, set()).update(sources.numbers(line) & have or {0})
+                v = cur or (have if len(have) == 1 else {0})
+                found.setdefault(name, {}).setdefault(pid, set()).update(v)
     return found
 
 def body(pages, esc):
@@ -138,9 +145,13 @@ def body(pages, esc):
         for pid, ns in sorted(found[name].items()):
             t = pages[pid]['title']
             nums = sorted(n for n in ns if n)
+            anchor = f'ce-v{nums[0]}' if nums else 'ce'
             links = ' '.join(f'<a href="./{pid}.html#ce-v{n}">{n}</a>' for n in nums)
-            links = f' <span class="vv">варианты: {links}</span>' if nums else ''
-            rows.append(f'<li><a href="./{pid}.html#ce" lang="ce">{esc(t["ce"])}</a> '
+            if len(nums) > 1:
+                links = f' <span class="vv">варианты: {links}</span>'
+            elif nums:
+                links = f' <span class="vv">вариант {nums[0]}</span>'
+            rows.append(f'<li><a href="./{pid}.html#{anchor}" lang="ce">{esc(t["ce"])}</a> '
                         f'<small lang="ru">{esc(t["ru"])}</small>{links}</li>')
         total = sum(len(ns) for ns in found[name].values())
         sub = f' <small lang="ru">{esc(ru[name])}</small>' if ru[name] else ''
