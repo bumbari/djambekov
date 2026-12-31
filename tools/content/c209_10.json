@@ -1,21 +1,35 @@
 {
  "id": "c209_10",
- "kind": "prose",
+ "kind": "songs",
  "parent": "c209",
  "title": {
   "ce": "АМАЛ",
   "ru": "Характер",
   "en": "Character"
  },
- "paras": {
-  "ce": [
-   "1. Маха боккхуш тайна шеднаш хуьлуш делахь, и бедар йолу да сийдоцуш ву олу."
-  ],
-  "ru": [
-   "1. Если при вдевании нити в иголку на нитке завязываются узелки — говорят, хозяин этой одежды бесчестен."
-  ],
-  "en": [
-   "1. If knots form in the thread when sewing with a needle, they say the owner of that garment is dishonourable."
-  ]
- }
+ "item_label": {
+  "ce": "№",
+  "ru": "№",
+  "en": "No."
+ },
+ "variants": [
+  {
+   "n": "1",
+   "ce": [
+    [
+     "Маха боккхуш тайна шеднаш хуьлуш делахь, и бедар йолу да сийдоцуш ву олу."
+    ]
+   ],
+   "ru": [
+    [
+     "Если при вдевании нити в иголку на нитке завязываются узелки — говорят, хозяин этой одежды бесчестен."
+    ]
+   ],
+   "en": [
+    [
+     "If knots form in the thread when sewing with a needle, they say the owner of that garment is dishonourable."
+    ]
+   ]
+  }
+ ]
 }

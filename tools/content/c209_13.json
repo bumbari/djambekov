@@ -1,27 +1,71 @@
 {
  "id": "c209_13",
- "kind": "prose",
+ "kind": "songs",
  "parent": "c209",
  "title": {
   "ce": "САРДАМАШ",
   "ru": "Проклятия",
   "en": "Curses"
  },
- "paras": {
-  "ce": [
-   "1. Дечиг хаьрцахьа кхе тиллича, цу дечиго даьгна даллалц сардамаш доьху олу.",
-   "2. Ваша воцчу йишас боьллина сардам боьду олу.",
-   "3. ТӀеюьйхина мачаш а йолуш, хеча тӀеюьйхича, боьллина сардам хуьлу олу."
-  ],
-  "ru": [
-   "1. Если дрова положить не той стороной — говорят, они посылают проклятия, пока не сгорят.",
-   "2. Говорят, сбывается проклятие сестры, у которой нет брата.",
-   "3. Если надеть брюки поверх обуви — говорят, это навлечёт проклятие."
-  ],
-  "en": [
-   "1. If firewood is laid the wrong way round (with the wrong side up), they say the wood is asking for curses until it burns.",
-   "2. A curse sent by a sister who has no brother, they say, comes true.",
-   "3. If you pull your trousers on over your shoes, they say it will become a curse."
-  ]
- }
+ "item_label": {
+  "ce": "№",
+  "ru": "№",
+  "en": "No."
+ },
+ "variants": [
+  {
+   "n": "1",
+   "ce": [
+    [
+     "Дечиг хаьрцахьа кхе тиллича, цу дечиго даьгна даллалц сардамаш доьху олу."
+    ]
+   ],
+   "ru": [
+    [
+     "Если дрова положить не той стороной — говорят, они посылают проклятия, пока не сгорят."
+    ]
+   ],
+   "en": [
+    [
+     "If firewood is laid the wrong way round (with the wrong side up), they say the wood is asking for curses until it burns."
+    ]
+   ]
+  },
+  {
+   "n": "2",
+   "ce": [
+    [
+     "Ваша воцчу йишас боьллина сардам боьду олу."
+    ]
+   ],
+   "ru": [
+    [
+     "Говорят, сбывается проклятие сестры, у которой нет брата."
+    ]
+   ],
+   "en": [
+    [
+     "A curse sent by a sister who has no brother, they say, comes true."
+    ]
+   ]
+  },
+  {
+   "n": "3",
+   "ce": [
+    [
+     "ТӀеюьйхина мачаш а йолуш, хеча тӀеюьйхича, боьллина сардам хуьлу олу."
+    ]
+   ],
+   "ru": [
+    [
+     "Если надеть брюки поверх обуви — говорят, это навлечёт проклятие."
+    ]
+   ],
+   "en": [
+    [
+     "If you pull your trousers on over your shoes, they say it will become a curse."
+    ]
+   ]
+  }
+ ]
 }

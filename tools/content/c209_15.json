@@ -1,24 +1,53 @@
 {
  "id": "c209_15",
- "kind": "prose",
+ "kind": "songs",
  "parent": "c209",
  "title": {
   "ce": "ИРС",
   "ru": "Счастье",
   "en": "Happiness"
  },
- "paras": {
-  "ce": [
-   "1. Бедарна тӀеюьйхина йолуш маха баьккхича, ирс дов олу; бага цӀаза пӀелг биллина тега мега олу.",
-   "2. ЧӀегӀардиго чохь бен бахь ирс (беркат) хир ду олу."
-  ],
-  "ru": [
-   "1. Если зашивать одежду, не снимая её, — говорят, счастье уйдёт; шить можно, зажав мизинец во рту.",
-   "2. Если ласточка свила гнездо в доме — говорят, в доме будет счастье (благодать)."
-  ],
-  "en": [
-   "1. If you mend a garment without taking it off, they say your happiness will go away; you may sew it with your little finger in your mouth.",
-   "2. If a swallow builds its nest in the house, they say there will be happiness (blessing)."
-  ]
- }
+ "item_label": {
+  "ce": "№",
+  "ru": "№",
+  "en": "No."
+ },
+ "variants": [
+  {
+   "n": "1",
+   "ce": [
+    [
+     "Бедарна тӀеюьйхина йолуш маха баьккхича, ирс дов олу; бага цӀаза пӀелг биллина тега мега олу."
+    ]
+   ],
+   "ru": [
+    [
+     "Если зашивать одежду, не снимая её, — говорят, счастье уйдёт; шить можно, зажав мизинец во рту."
+    ]
+   ],
+   "en": [
+    [
+     "If you mend a garment without taking it off, they say your happiness will go away; you may sew it with your little finger in your mouth."
+    ]
+   ]
+  },
+  {
+   "n": "2",
+   "ce": [
+    [
+     "ЧӀегӀардиго чохь бен бахь ирс (беркат) хир ду олу."
+    ]
+   ],
+   "ru": [
+    [
+     "Если ласточка свила гнездо в доме — говорят, в доме будет счастье (благодать)."
+    ]
+   ],
+   "en": [
+    [
+     "If a swallow builds its nest in the house, they say there will be happiness (blessing)."
+    ]
+   ]
+  }
+ ]
 }

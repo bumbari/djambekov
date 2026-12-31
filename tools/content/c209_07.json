@@ -1,27 +1,71 @@
 {
  "id": "c209_07",
- "kind": "prose",
+ "kind": "songs",
  "parent": "c209",
  "title": {
   "ce": "РИЦКЪА",
   "ru": "Пропитание (достаток)",
   "en": "Livelihood and Prosperity"
  },
- "paras": {
-  "ce": [
-   "1. Бутт цӀинлучу хенахь дуьххьара иза гича, карахь ахча я рицкъанах хӀума хилахь, и бутт чекхбаллалц ахча я рицкъа тоъал хир ду олу.",
-   "2. ЦӀерах суйнаш хьуна тӀекхиссалахь - рицкъа догӀу олу.",
-   "3. Харц рицкъа лоьхуш волчунна дуьнено ша бо олу бах, бохам."
-  ],
-  "ru": [
-   "1. Если, впервые увидев молодой месяц, держишь в руках деньги или еду, — говорят, до конца месяца денег и пропитания будет вдоволь.",
-   "2. Если от огня в тебя попадут искры — говорят, прибудет достаток.",
-   "3. Ищущему неправедного достатка сам мир ставит подножку — так говорят."
-  ],
-  "en": [
-   "1. If at the new moon, when you first see the crescent, you happen to hold money or food in your hands, they say there will be enough money or sustenance until the end of that month.",
-   "2. If sparks from the fire fly at you, they say wealth will come.",
-   "3. For one who seeks unrighteous wealth, the world itself sets a snare."
-  ]
- }
+ "item_label": {
+  "ce": "№",
+  "ru": "№",
+  "en": "No."
+ },
+ "variants": [
+  {
+   "n": "1",
+   "ce": [
+    [
+     "Бутт цӀинлучу хенахь дуьххьара иза гича, карахь ахча я рицкъанах хӀума хилахь, и бутт чекхбаллалц ахча я рицкъа тоъал хир ду олу."
+    ]
+   ],
+   "ru": [
+    [
+     "Если, впервые увидев молодой месяц, держишь в руках деньги или еду, — говорят, до конца месяца денег и пропитания будет вдоволь."
+    ]
+   ],
+   "en": [
+    [
+     "If at the new moon, when you first see the crescent, you happen to hold money or food in your hands, they say there will be enough money or sustenance until the end of that month."
+    ]
+   ]
+  },
+  {
+   "n": "2",
+   "ce": [
+    [
+     "ЦӀерах суйнаш хьуна тӀекхиссалахь - рицкъа догӀу олу."
+    ]
+   ],
+   "ru": [
+    [
+     "Если от огня в тебя попадут искры — говорят, прибудет достаток."
+    ]
+   ],
+   "en": [
+    [
+     "If sparks from the fire fly at you, they say wealth will come."
+    ]
+   ]
+  },
+  {
+   "n": "3",
+   "ce": [
+    [
+     "Харц рицкъа лоьхуш волчунна дуьнено ша бо олу бах, бохам."
+    ]
+   ],
+   "ru": [
+    [
+     "Ищущему неправедного достатка сам мир ставит подножку — так говорят."
+    ]
+   ],
+   "en": [
+    [
+     "For one who seeks unrighteous wealth, the world itself sets a snare."
+    ]
+   ]
+  }
+ ]
 }

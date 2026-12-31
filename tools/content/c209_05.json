@@ -1,30 +1,89 @@
 {
  "id": "c209_05",
- "kind": "prose",
+ "kind": "songs",
  "parent": "c209",
  "title": {
   "ce": "ХЬАША",
   "ru": "Гость",
   "en": "The Guest"
  },
- "paras": {
-  "ce": [
-   "1. НӀана, чу а йирзина, кхайкхича, хьаша вогӀу олу.",
-   "2. ДӀакхоьссина хӀума йогӀаелча, хьаша вогӀу олу.",
-   "3. Хьешо хӀусам хийцича, хьешо газа яла еза олу.",
-   "4. Сингаттаме хьаша - бала бу олу."
-  ],
-  "ru": [
-   "1. Если петух, повернувшись к дому, прокукарекает — говорят, придёт гость.",
-   "2. Если брошенная вещь встанет вертикально — говорят, придёт гость.",
-   "3. Если гость перейдёт из одного дома в другой — говорят, он должен подарить козу.",
-   "4. Печальный гость — к беде."
-  ],
-  "en": [
-   "1. If a rooster crows facing the house, they say a guest will come.",
-   "2. If a thrown object lands standing upright, they say a guest will come.",
-   "3. If a guest moves from one host's house to another, they say he must give a goat.",
-   "4. A joyless (dull) guest, they say, means trouble."
-  ]
- }
+ "item_label": {
+  "ce": "№",
+  "ru": "№",
+  "en": "No."
+ },
+ "variants": [
+  {
+   "n": "1",
+   "ce": [
+    [
+     "НӀана, чу а йирзина, кхайкхича, хьаша вогӀу олу."
+    ]
+   ],
+   "ru": [
+    [
+     "Если петух, повернувшись к дому, прокукарекает — говорят, придёт гость."
+    ]
+   ],
+   "en": [
+    [
+     "If a rooster crows facing the house, they say a guest will come."
+    ]
+   ]
+  },
+  {
+   "n": "2",
+   "ce": [
+    [
+     "ДӀакхоьссина хӀума йогӀаелча, хьаша вогӀу олу."
+    ]
+   ],
+   "ru": [
+    [
+     "Если брошенная вещь встанет вертикально — говорят, придёт гость."
+    ]
+   ],
+   "en": [
+    [
+     "If a thrown object lands standing upright, they say a guest will come."
+    ]
+   ]
+  },
+  {
+   "n": "3",
+   "ce": [
+    [
+     "Хьешо хӀусам хийцича, хьешо газа яла еза олу."
+    ]
+   ],
+   "ru": [
+    [
+     "Если гость перейдёт из одного дома в другой — говорят, он должен подарить козу."
+    ]
+   ],
+   "en": [
+    [
+     "If a guest moves from one host's house to another, they say he must give a goat."
+    ]
+   ]
+  },
+  {
+   "n": "4",
+   "ce": [
+    [
+     "Сингаттаме хьаша - бала бу олу."
+    ]
+   ],
+   "ru": [
+    [
+     "Печальный гость — к беде."
+    ]
+   ],
+   "en": [
+    [
+     "A joyless (dull) guest, they say, means trouble."
+    ]
+   ]
+  }
+ ]
 }

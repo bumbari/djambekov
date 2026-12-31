@@ -1,24 +1,53 @@
 {
  "id": "c209_06",
- "kind": "prose",
+ "kind": "songs",
  "parent": "c209",
  "title": {
   "ce": "ӀОЖАЛЛА",
   "ru": "Смерть",
   "en": "Death"
  },
- "paras": {
-  "ce": [
-   "1. ЖӀаьла уьгӀача, бежанаш тийжича, юьртахь стаг ле олу.",
-   "2. Юьртахь бухӀа екча, цхьаъ кхелха олу."
-  ],
-  "ru": [
-   "1. Если собака воет, а если коровы мычат — говорят, в селе кто-нибудь умрёт.",
-   "2. Если в селе закричит сова — говорят, кто-то умрёт."
-  ],
-  "en": [
-   "1. If a dog howls and the cattle bellow, they say someone in the village will die.",
-   "2. If an owl screeches in the village, they say someone will die."
-  ]
- }
+ "item_label": {
+  "ce": "№",
+  "ru": "№",
+  "en": "No."
+ },
+ "variants": [
+  {
+   "n": "1",
+   "ce": [
+    [
+     "ЖӀаьла уьгӀача, бежанаш тийжича, юьртахь стаг ле олу."
+    ]
+   ],
+   "ru": [
+    [
+     "Если собака воет, а если коровы мычат — говорят, в селе кто-нибудь умрёт."
+    ]
+   ],
+   "en": [
+    [
+     "If a dog howls and the cattle bellow, they say someone in the village will die."
+    ]
+   ]
+  },
+  {
+   "n": "2",
+   "ce": [
+    [
+     "Юьртахь бухӀа екча, цхьаъ кхелха олу."
+    ]
+   ],
+   "ru": [
+    [
+     "Если в селе закричит сова — говорят, кто-то умрёт."
+    ]
+   ],
+   "en": [
+    [
+     "If an owl screeches in the village, they say someone will die."
+    ]
+   ]
+  }
+ ]
 }
