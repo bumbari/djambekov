@@ -1,7 +1,8 @@
 """Страница folklore/villages.html: что записано в каком селе. Вызывается из build.py.
-Источник: поле note на страницах; для страниц без note — c549.json (по заголовку).
+Источник: content/c549.json (см. sources.py).
 Новое село или форму названия добавляйте в GAZ."""
 import re
+import sources
 
 # название | по-русски | основы (regex) всех встречающихся форм
 GAZ = """Аршты|Аршты|Аршты
@@ -115,41 +116,17 @@ def places(text):
     t = re.sub(r'\w[\w-]* район(?:ерчу|ан|ера)|Шу[ьъ]йтар\w*(?=[^.]{0,20}Ленинхо)|Грозный:', ' ', t)
     return [n for n, _, rx in GAZ if rx.search(t)]
 
-def norm(s):
-    return re.sub(r'\W+', ' ', pal(s).upper().replace('Ӏ', 'I')).strip()
-
-def heading(s):
-    a = [c for c in pal(s) if c.isalpha() and c != 'Ӏ']
-    return len(a) > 1 and sum(c.isupper() for c in a) / len(a) > .8
-
-def sections(paras):
-    """норм. заголовок -> абзацы под ним (соседние заголовки делят записи)."""
-    out, heads, body = {}, [], []
-    for s in paras + ['КОНЕЦ']:
-        if heading(s):
-            if body:
-                for h in heads:
-                    for part in [h] + h.split('. '):
-                        out.setdefault(norm(part), body)
-                heads, body = [], []
-            heads.append(s)
-        elif heads:
-            body.append(s)
-    return out
-
 def collect(pages):
-    sec = sections(pages['c549']['paras']['ce'])
-    found, matched = {}, set()
-    for pid, p in pages.items():
-        if pid == 'c549' or p['kind'] == 'toc':
+    src = sources.parse(pages['c549']['paras']['ce'])
+    found = {}
+    for pid, lines in src.items():
+        p = pages[pid]
+        if p['kind'] == 'toc':
             continue
-        notes = [(0, p['note']['text'])] if p.get('note') else []
-        notes += [(v['n'] or 0, v['note']['text']) for v in p.get('variants', []) if v.get('note')]
-        if not notes:
-            notes = [(0, s) for s in sec.get(norm(p['title']['ce']), [])]
-        for n, text in notes:
-            for v in places(text):
-                found.setdefault(v, {}).setdefault(pid, set()).add(n)
+        have = {x['n'] for x in p.get('variants', []) if x['n']}
+        for line in lines:
+            for name in places(line):
+                found.setdefault(name, {}).setdefault(pid, set()).update(sources.numbers(line) & have or {0})
     return found
 
 def body(pages, esc):

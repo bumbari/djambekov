@@ -1,131 +1,123 @@
 {
-  "id": "c027_01",
-  "kind": "songs",
-  "parent": "c027",
-  "title": {
-    "ce": "ЙОӀ НАННА ТИЙЖАР",
-    "ru": "Причитания дочери по матери",
-    "en": "Lament of a Daughter for Her Mother"
+ "id": "c027_01",
+ "kind": "songs",
+ "parent": "c027",
+ "title": {
+  "ce": "ЙОӀ НАННА ТИЙЖАР",
+  "ru": "Причитания дочери по матери",
+  "en": "Lament of a Daughter for Her Mother"
+ },
+ "variants": [
+  {
+   "n": "1",
+   "ce": [
+    [
+     "ВА, АХЬА йинарг яла хьан, везни дела,",
+     "Дуьненан бӀаьра гӀийла хьежа, аьлла,",
+     "Йити-кха ахьа со, ахьа йинарг хьан яларг!"
+    ],
+    [
+     "Ахьа гӀийла яьккхина хан",
+     "Аса муха йицйийр ю, ахьа йинар яларг!",
+     "Вай дела яла хьан ахь йинар, везин дела!",
+     "Дуьненан марзонах яьккхи-кх",
+     "Ахь со, ахь йинарг яларг."
+    ],
+    [
+     "Эрна арадехи-кха ахь тхо,",
+     "Ахьа йинарг яларг!",
+     "Мама-а олуш кхайкхина",
+     "Ели-кха со хьоьга.",
+     "Ахьа йинарг яларг,",
+     "Везин дела, воккха дела,",
+     "Сан гӀийла нана йогӀу хьуна,",
+     "Гечделахь цунна, везин дела!"
+    ]
+   ],
+   "ru": [
+    [
+     "О, Боже милостивый, лучше бы я, твоя дочь, умерла вместо тебя!",
+     "Мне горестно смотреть в глаза этому миру,",
+     "Когда ты оставила меня одну… Лучше бы я умерла вместо тебя!"
+    ],
+    [
+     "Как же мне забыть тяжёлые годы, которые ты пережила?",
+     "Лучше бы я, твоя дочь, умерла вместо тебя!",
+     "О Боже, лучше бы я умерла вместо тебя!",
+     "Ты оторвала меня от радостей этого мира.",
+     "Лучше бы я умерла вместо тебя!"
+    ],
+    [
+     "Ты напрасно выпустила нас в этот мир,",
+     "Лучше бы я умерла вместо тебя!",
+     "«Мама», — так я звала тебя,",
+     "Но больше не смогу.",
+     "Лучше бы я умерла вместо тебя,",
+     "О милостивый и великий Боже!",
+     "Моя несчастная мать предстаёт перед Тобой,",
+     "Прости ей её грехи, о святой Боже!"
+    ]
+   ],
+   "en": [
+    [
+     "O merciful God, would that I, your daughter, had died in your place!",
+     "It grieves me to look this world in the eyes",
+     "Now that you have left me alone… Would that I had died in your place!"
+    ],
+    [
+     "How can I ever forget the hard years you lived through?",
+     "Would that I, your daughter, had died in your place!",
+     "O God, would that I had died in your place!",
+     "You have torn me from the joys of this world.",
+     "Would that I had died in your place!"
+    ],
+    [
+     "It was in vain that you brought us out into this world,",
+     "Would that I had died in your place!",
+     "\"Mama,\" I used to call to you,",
+     "But I can do so no more.",
+     "Would that I had died in your place,",
+     "O merciful and great God!",
+     "My unhappy mother comes before You,",
+     "Forgive her her sins, O holy God!"
+    ]
+   ]
   },
-  "variants": [
-    {
-      "n": "1",
-      "ce": [
-        [
-          "ВА, АХЬА йинарг яла хьан, везни дела,",
-          "Дуьненан бӀаьра гӀийла хьежа, аьлла,",
-          "Йити-кха ахьа со, ахьа йинарг хьан яларг!"
-        ],
-        [
-          "Ахьа гӀийла яьккхина хан",
-          "Аса муха йицйийр ю, ахьа йинар яларг!",
-          "Вай дела яла хьан ахь йинар, везин дела!",
-          "Дуьненан марзонах яьккхи-кх",
-          "Ахь со, ахь йинарг яларг."
-        ],
-        [
-          "Эрна арадехи-кха ахь тхо,",
-          "Ахьа йинарг яларг!",
-          "Мама-а олуш кхайкхина",
-          "Ели-кха со хьоьга.",
-          "Ахьа йинарг яларг,",
-          "Везин дела, воккха дела,",
-          "Сан гӀийла нана йогӀу хьуна,",
-          "Гечделахь цунна, везин дела!"
-        ]
-      ],
-      "ru": [
-        [
-          "О, Боже милостивый, лучше бы я, твоя дочь, умерла вместо тебя!",
-          "Мне горестно смотреть в глаза этому миру,",
-          "Когда ты оставила меня одну… Лучше бы я умерла вместо тебя!"
-        ],
-        [
-          "Как же мне забыть тяжёлые годы, которые ты пережила?",
-          "Лучше бы я, твоя дочь, умерла вместо тебя!",
-          "О Боже, лучше бы я умерла вместо тебя!",
-          "Ты оторвала меня от радостей этого мира.",
-          "Лучше бы я умерла вместо тебя!"
-        ],
-        [
-          "Ты напрасно выпустила нас в этот мир,",
-          "Лучше бы я умерла вместо тебя!",
-          "«Мама», — так я звала тебя,",
-          "Но больше не смогу.",
-          "Лучше бы я умерла вместо тебя,",
-          "О милостивый и великий Боже!",
-          "Моя несчастная мать предстаёт перед Тобой,",
-          "Прости ей её грехи, о святой Боже!"
-        ]
-      ],
-      "en": [
-        [
-          "O merciful God, would that I, your daughter, had died in your place!",
-          "It grieves me to look this world in the eyes",
-          "Now that you have left me alone… Would that I had died in your place!"
-        ],
-        [
-          "How can I ever forget the hard years you lived through?",
-          "Would that I, your daughter, had died in your place!",
-          "O God, would that I had died in your place!",
-          "You have torn me from the joys of this world.",
-          "Would that I had died in your place!"
-        ],
-        [
-          "It was in vain that you brought us out into this world,",
-          "Would that I had died in your place!",
-          "\"Mama,\" I used to call to you,",
-          "But I can do so no more.",
-          "Would that I had died in your place,",
-          "O merciful and great God!",
-          "My unhappy mother comes before You,",
-          "Forgive her her sins, O holy God!"
-        ]
-      ],
-      "note": {
-        "text": "ДӀаязбина 1988 шеран май баттахь ЧИГПИ-н студенткас Эселаева Ларисас.",
-        "range": null
-      }
-    },
-    {
-      "n": "2",
-      "ce": [
-        [
-          "Айхьа йинарг лойла хьан,",
-          "Хьанах тешна дити ахь тхо;",
-          "Тхан дог хьан оьцур ду?",
-          "Хьайл тӀаьхьа хьайх дисинчу дуьнене",
-          "ГӀийла хьежа дити ахьа тхо,",
-          "Ма дог хьаста таг ца вити ахь,",
-          "Айхьа йинарг лайла хьан!"
-        ]
-      ],
-      "ru": [
-        [
-          "Лучше бы я, твоя дочь, умерла вместо тебя,",
-          "На кого же ты нас оставила?",
-          "Кто успокоит наши сердца?",
-          "В мире, который ты оставила после себя,",
-          "Ты оставила нас смотреть на него с тоской.",
-          "Кто утешит наши сердца?",
-          "Лучше бы я, твоя дочь, умерла вместо тебя!"
-        ]
-      ],
-      "en": [
-        [
-          "Would that I, your daughter, had died in your place,",
-          "To whom have you left us?",
-          "Who will calm our hearts?",
-          "In the world you have left behind you",
-          "You have left us to gaze at it in sorrow.",
-          "Who will comfort our hearts?",
-          "Would that I, your daughter, had died in your place!"
-        ]
-      ],
-      "note": {
-        "text": "ДӀаязбина Джамбеков Ш. A. 1979 шеран 10-чу июлехь Хьалха-МартантӀехь Ахтаева Рахьиматера (1927 шарахь йина).",
-        "range": null
-      }
-    }
-  ]
+  {
+   "n": "2",
+   "ce": [
+    [
+     "Айхьа йинарг лойла хьан,",
+     "Хьанах тешна дити ахь тхо;",
+     "Тхан дог хьан оьцур ду?",
+     "Хьайл тӀаьхьа хьайх дисинчу дуьнене",
+     "ГӀийла хьежа дити ахьа тхо,",
+     "Ма дог хьаста таг ца вити ахь,",
+     "Айхьа йинарг лайла хьан!"
+    ]
+   ],
+   "ru": [
+    [
+     "Лучше бы я, твоя дочь, умерла вместо тебя,",
+     "На кого же ты нас оставила?",
+     "Кто успокоит наши сердца?",
+     "В мире, который ты оставила после себя,",
+     "Ты оставила нас смотреть на него с тоской.",
+     "Кто утешит наши сердца?",
+     "Лучше бы я, твоя дочь, умерла вместо тебя!"
+    ]
+   ],
+   "en": [
+    [
+     "Would that I, your daughter, had died in your place,",
+     "To whom have you left us?",
+     "Who will calm our hearts?",
+     "In the world you have left behind you",
+     "You have left us to gaze at it in sorrow.",
+     "Who will comfort our hearts?",
+     "Would that I, your daughter, had died in your place!"
+    ]
+   ]
+  }
+ ]
 }

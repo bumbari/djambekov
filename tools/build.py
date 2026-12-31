@@ -10,7 +10,7 @@ c003.json for prose), list it in its parent's "children", add glossary entries
 Numbered song collections can set a localized "item_label" to replace "Вариант".
 """
 import json, re, html, pathlib, string
-import villages
+import villages, sources
 
 ROOT = pathlib.Path(__file__).resolve().parent
 OUT = ROOT.parent / 'folklore'
@@ -102,7 +102,6 @@ def songs_panel(p, l, ents, G, used):
         if v.get('foot', {}).get(l):
             out.append(f'<p class="foot">{fmt(v["foot"][l])}</p>')
         if l == 'ce':
-            out.append(note_html(v.get('note')))
             out.append(vocab(ids, G))
             used.update(ids)
         out.append('</article>')
@@ -122,8 +121,6 @@ def prose_panel(p, l, ents, G, used):
         out.append(f'<p>{h}</p>')
     if p.get('foot', {}).get(l):
         out.append(f'<p class="foot">{fmt(p["foot"][l])}</p>')
-    if l == 'ce':
-        out.append(note_html(p.get('note')))
     if p.get('sign', {}).get(l):
         out.append(f'<p class="sign">{fmt(p["sign"][l])}</p>')
     if l == 'ce':
@@ -136,11 +133,29 @@ def head(title, desc, path):
     return tpl.substitute(title=esc(title), qtitle=qa(title), desc=qa(desc), site=SITE,
                           base=BASE, url=f'{BASE}/folklore/{path}')
 
-def note_html(note):
-    if not note:
+def note_html(lines):
+    if not lines:
         return ''
-    lab = f' (варианты {note["range"]})' if note.get('range') else ''
-    return f'<details class="note"><summary>Источник записи / Source{lab}</summary><p>{fmt(note["text"])}</p></details>'
+    body = ''.join(f'<p>{fmt(x)}</p>' for x in lines)
+    return f'<details class="note" lang="ce"><summary>Источник записи / Source</summary>{body}</details>'
+
+def index_panel(p, pages):
+    """Страница c549: вместо id страниц ставит ссылки на них и на их варианты."""
+    out, links = [], []
+    for line in p['paras']['ce'] + ['']:
+        m = sources.MARK.match(line)
+        if m:
+            k = m.group(1)
+            t = pages[k]
+            v = ''.join(f' <a href="./{k}.html#ce-v{x["n"]}">{x["n"]}</a>' for x in t.get('variants', []) if x['n'])
+            links.append(f'<a href="./{k}.html">→ {esc(t["title"]["ce"])}</a>' + (f' <small>варианты:{v}</small>' if v else ''))
+            continue
+        if links:
+            out.append('<p>' + '<br>'.join(links) + '</p>')
+            links = []
+        if line:
+            out.append(f'<p>{fmt(line)}</p>')
+    return ''.join(out)
 
 def chrome(crumbs, body, pager, gl_json=''):
     cr = ''
@@ -182,23 +197,20 @@ def build_toc_page(p, pages):
         lis.append(f'<li><a href="./{c}.html"><span class="t-ce" lang="ce">{esc(t["ce"])}</span>'
                    f'<span class="t-tr"><span lang="ru">{esc(t["ru"])}</span><span lang="en">{esc(t["en"])}</span></span></a></li>')
     t = p['title']
-    notes = []
-    for l, n in LANGS:
-        paragraphs = p.get('notes', {}).get(l, [])
-        if paragraphs:
-            notes.append(f'<div class="toc-notes" lang="{l}"><p class="lang-tag">{n}</p>'
-                         + ''.join(f'<p>{fmt(para)}</p>' for para in paragraphs) + '</div>')
     body = (f'<h1 class="title" lang="ce">{esc(t["ce"])}</h1><p class="sub" lang="ru">{esc(t["ru"])}</p>'
-            f'<p class="sub" lang="en">{esc(t["en"])}</p>{"".join(notes)}<ol class="toc">{"".join(lis)}</ol>')
+            f'<p class="sub" lang="en">{esc(t["en"])}</p><ol class="toc">{"".join(lis)}</ol>')
     return body
 
-def build_text_page(pid, p, ents, GI, used):
+def build_text_page(pid, p, ents, GI, used, pages):
     langs = LANGS[:1] if p.get('ce_only') else LANGS
     tabs = ''.join(f'<button type="button" role="tab" id="t-{l}" data-l="{l}" aria-controls="p-{l}" lang="{l}">{n}</button>'
                    for l, n in langs)
     panels = []
     for l, n in langs:
-        inner = (songs_panel if p['kind'] == 'songs' else prose_panel)(p, l, ents, GI, used)
+        if pid == 'c549' and l == 'ce':
+            inner = index_panel(p, pages)
+        else:
+            inner = (songs_panel if p['kind'] == 'songs' else prose_panel)(p, l, ents, GI, used)
         panels.append(f'<section class="panel" id="p-{l}" role="tabpanel" aria-labelledby="t-{l}" lang="{l}">'
                       f'<p class="lang-tag">{n}</p><h1 class="title">{esc(p["title"][l])}</h1>{inner}</section>')
     bar = f'<div class="tabs" role="tablist" aria-label="Язык текста">{tabs}</div>' if len(langs) > 1 else ''
@@ -270,6 +282,8 @@ def main():
     order = list(dict.fromkeys(x for r in roots for x in walk(r, pages)))
     titles = {k: v['title']['ce'] for k, v in pages.items()}
     OUT.mkdir(exist_ok=True)
+    src = sources.parse(pages['c549']['paras']['ce'])
+    src.pop('c549', None)
     root_crumb = '<a lang="ce" href="./index.html">Нохчийн фольклор</a>'
     for pid, p in pages.items():
         i = order.index(pid)
@@ -285,7 +299,9 @@ def main():
         if p.get('ce_only'):
             desc = 'Источники записи текстов сборника Ш.А. Джамбекова (на чеченском языке).'
         body = (build_toc_page(p, pages) if p['kind'] == 'toc'
-                else build_text_page(pid, p, ents, GI, used))
+                else build_text_page(pid, p, ents, GI, used, pages))
+        if p['kind'] != 'toc' or pid == 'c215':
+            body += note_html(src.get(pid))
         gl = ''
         if used:
             data = {i: {k: GI[i][k] for k in ('hw', 'pl', 'cls', 'ru', 'en') if k in GI[i]} for i in sorted(used)}

@@ -12,7 +12,7 @@
    "n": null,
    "ce": [
     [
-     "I",   
+     "I",
      "Буьйса сирла еача, гӀали гонах хьийзаш,",
      "Мох-дерз даьлча, цу гӀалин го толлуш,",
      "Буьйса Ӏаьржа еача, гӀали чу леташ,",
@@ -36,7 +36,7 @@
      "Аьлла, дӀавахара и динан ва бере."
     ],
     [
-     "II",   
+     "II",
      "ЙогӀучу Ӏуьйренца, кхетачу малхаца,",
      "Дуьгу нускал санна, шен гила кечбина,",
      "Чал дера герзаш шен юкъах дихкина,",
@@ -64,7 +64,7 @@
      "Аьлла дӀавахар бах и Таймин Биболат."
     ],
     [
-     "III",   
+     "III",
      "И ваьлла вахара шайн юьртан пхоьхана.",
      "- Ассалам Ӏалайкум, юьртара ва кӀентий",
      "Шоьхий, делахий волийла со,",
@@ -210,7 +210,7 @@
    ],
    "ru": [
     [
-     "I",   
+     "I",
      "Когда наступает светлая ночь, кружа вокруг города,",
      "В ветер и непогоду обходя тот город дозором,",
      "Когда наступает тёмная ночь, врываясь в город,",
@@ -234,7 +234,7 @@
      "Так сказав, уехал тот всадник."
     ],
     [
-     "II",   
+     "II",
      "Наутро, с восходом солнца,",
      "Убрав своего коня, словно невесту в дорогу,",
      "Отважно опоясавшись своим оружием,",
@@ -262,7 +262,7 @@
      "Так сказав, уехал Биболат, сын Таймы."
     ],
     [
-     "III",   
+     "III",
      "Отправился он на сход родного села:",
      "«Ассалам алейкум, сельские молодцы,",
      "Да буду я во всём заодно с вами,",
@@ -295,7 +295,7 @@
      "Завязался бой невиданно жестокий."
     ],
     [
-     "IV",   
+     "IV",
      "Бой, начатый утром, затянулся до вечера,",
      "Пороховой дым встал туманом,",
      "От запаха серы захрапели кони,",
@@ -408,7 +408,7 @@
    ],
    "en": [
     [
-     "I",   
+     "I",
      "When the bright night came, circling round the town,",
      "In wind and storm keeping watch upon that town,",
      "When the dark night came, breaking into the town,",
@@ -432,7 +432,7 @@
      "So saying, away went the rider."
     ],
     [
-     "II",   
+     "II",
      "Next morning, as the sun came up,",
      "Decking his horse like a bride for the road,",
      "Boldly girding on his arms,",
@@ -460,7 +460,7 @@
      "So saying, off went Bibolat, son of Taima."
     ],
     [
-     "III",   
+     "III",
      "He made his way to the gathering place of his village:",
      "“Assalamu alaikum, young men of the village,",
      "May I be one with you in all things,",
@@ -493,7 +493,7 @@
      "A battle began, fierce beyond belief."
     ],
     [
-     "IV",   
+     "IV",
      "The battle begun at morning lasted till evening,",
      "The smoke of powder stood like mist,",
      "The horses snorted at the reek of sulphur,",
@@ -603,11 +603,7 @@
      "Many were the old healers’ remedies,",
      "And Bibolat, son of Taima, rose and went out to the gathering."
     ]
-   ],
-   "note": {
-    "text": "Зорбатуху 1959 шарахь араяьллачу \"Нохчийн иллеш, эшарш\" цӀе йолчу фольклоран сборник тӀера.",
-    "range": null
-   }
+   ]
   }
  ]
 }
