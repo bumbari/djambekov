@@ -10,6 +10,7 @@ c003.json for prose), list it in its parent's "children", add glossary entries
 Numbered song collections can set a localized "item_label" to replace "Вариант".
 """
 import json, re, html, pathlib, string
+import villages
 
 ROOT = pathlib.Path(__file__).resolve().parent
 OUT = ROOT.parent / 'folklore'
@@ -248,6 +249,7 @@ def build_index(book, pages):
             f'{SEARCH}<ol class="toc found" data-filter>{found}</ol>'
             f'<ul class="toc book">{"".join(lis)}</ul>'
             f'<details class="note"><summary>Выходные данные книги</summary><div class="colophon">{col}</div></details>'
+            '<p><a href="./villages.html">Что записано в вашем селе / Ярташ</a></p>'
             '<p><a href="./words.html">Редкие и диалектные слова / Rare and dialect words</a></p>'
             )
     desc = ('Чеченский фольклор: сборник Ш.А. Джамбекова (Грозный, 1990). '
@@ -294,6 +296,8 @@ def main():
         print('built', pid, f'({len(used)} glossary words)')
     build_index(book, pages)
     build_words(G, titles)
+    (OUT / 'villages.html').write_text(head('Ярташ', 'Чеченский фольклор по сёлам, где он записан.', 'villages.html')
+                                       + chrome([root_crumb], villages.body(pages, esc), ''), encoding='utf-8')
 
 if __name__ == '__main__':
     main()
