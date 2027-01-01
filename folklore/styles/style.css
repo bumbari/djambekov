@@ -147,3 +147,4 @@ ol.toc a:hover .t-ce{text-decoration:underline}
 .pager a{flex-direction:column;justify-content:center;flex:1;text-align:center;min-width:0}
 .pager small{max-width:100%;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;color:var(--muted)}
 .ent dd a{display:block;font-size:.9rem}
+.toc.book .t-tr{font-weight:400}

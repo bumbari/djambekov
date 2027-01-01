@@ -244,9 +244,12 @@ def build_index(book, pages):
             last = dict(it, kids=[])
             top.append(last)
     def entry(it):
-        if it['id'] in pages:
-            return f'<a lang="ce" href="./{it["id"]}.html">{esc(it["title"])}</a>'
-        return f'<span class="soon" lang="ce" title="Появится позже">{esc(it["title"])}</span>'
+        t = pages[it['id']]['title'] if it['id'] in pages else {}
+        tr = ''.join(f'<span lang="{l}">{esc(t[l])}</span>' for l in ('ru', 'en') if t.get(l))
+        inner = f'<span class="t-ce" lang="ce">{esc(it["title"])}</span><span class="t-tr">{tr}</span>'
+        if t:
+            return f'<a href="./{it["id"]}.html">{inner}</a>'
+        return f'<span class="soon" title="Появится позже">{inner}</span>'
     lis = []
     for it in top:
         kids = ''
@@ -257,6 +260,7 @@ def build_index(book, pages):
     found = ''.join(f'<li hidden><a href="./{k}.html"><span class="t-ce" lang="ce">{esc(p["title"]["ce"])}</span>'
                     f'<span class="t-tr">{esc(p["title"]["ru"])} / {esc(p["title"]["en"])}</span></a></li>' for k, p in pages.items())
     body = ('<h1 class="title" lang="ce">Нохчийн фольклор</h1>'
+            '<p class="sub" lang="ru">Чеченский фольклор</p><p class="sub" lang="en">Chechen Folklore</p>'
             '<p class="sub">Сборник Ш.А. Джамбекова. Оригинал, переводы на русский и английский, слова для запоминания.</p>'
             f'{SEARCH}<ol class="toc found" data-filter>{found}</ol>'
             f'<ul class="toc book">{"".join(lis)}</ul>'
