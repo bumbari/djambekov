@@ -10,7 +10,7 @@ c003.json for prose), list it in its parent's "children", add glossary entries
 Numbered song collections can set a localized "item_label" to replace "Вариант".
 """
 import json, re, html, pathlib, string
-import villages, sources
+import villages, sources, words
 
 ROOT = pathlib.Path(__file__).resolve().parent
 OUT = ROOT.parent / 'folklore'
@@ -38,8 +38,7 @@ def fmt(s):
 def mark(line, ents):
     """Wrap glossary words of a Chechen line. Returns (html, [entry ids in order])."""
     spans = []
-    for e in ents:
-        rx = re.compile(('' if e.get('anywhere') else r'(?<!\w)') + '(?:' + e['re'] + ')', re.I)
+    for e, rx in ents:
         spans += [(m.start(), m.end(), e['id']) for m in rx.finditer(line)]
     spans.sort(key=lambda t: (t[0], -(t[1] - t[0])))
     out, pos, ids = [], 0, []
@@ -74,7 +73,7 @@ def vocab(ids, G):
     return ('<details class="vocab"><summary>Слова / Words</summary><dl>' + ''.join(rows) + '</dl></details>')
 
 def songs_panel(p, l, ents, G, used):
-    out = []
+    out, page_ids = [], []
     label = p.get('item_label', {}).get(l, 'Variant' if l == 'en' else 'Вариант')
     nums = [v['n'] for v in p['variants'] if v['n']]
     long = len(nums) > 5
@@ -101,12 +100,13 @@ def songs_panel(p, l, ents, G, used):
             out.append('<p class="stz">' + ''.join(lines) + '</p>')
         if v.get('foot', {}).get(l):
             out.append(f'<p class="foot">{fmt(v["foot"][l])}</p>')
-        if l == 'ce':
-            out.append(vocab(ids, G))
-            used.update(ids)
+        page_ids += ids
         out.append('</article>')
     if long:
         out.append('<a class="top" href="#main">↑ Наверх</a>')
+    if l == 'ce':
+        out.append(vocab(page_ids, G))
+        used.update(page_ids)
     return ''.join(out)
 
 def prose_panel(p, l, ents, G, used):
@@ -215,9 +215,6 @@ def build_text_page(pid, p, ents, GI, used, pages):
                       f'<p class="lang-tag">{n}</p><h1 class="title">{esc(p["title"][l])}</h1>{inner}</section>')
     bar = f'<div class="tabs" role="tablist" aria-label="Язык текста">{tabs}</div>' if len(langs) > 1 else ''
     body = bar + ''.join(panels)
-    miss = [e['hw'][0] for e in ents if e['id'] not in used]
-    if miss:
-        print(f'WARNING {pid}: glossary words not found in the text: {miss}')
     return body
 
 def build_words(G, titles):
@@ -285,6 +282,7 @@ def main():
     roots = [t['id'] for t in book['toc'] if t['id'] in set(book['toc_ids'])]
     order = list(dict.fromkeys(x for r in roots for x in walk(r, pages)))
     titles = {k: v['title']['ce'] for k, v in pages.items()}
+    compiled = words.compile_all(G, pages)
     OUT.mkdir(exist_ok=True)
     src = sources.parse(pages['c549']['paras']['ce'])
     src.pop('c549', None)
@@ -296,7 +294,7 @@ def main():
         if p.get('parent'):
             crumbs.append(f'<a lang="ce" href="./{p["parent"]}.html">{esc(titles[p["parent"]])}</a>')
         crumbs.append(f'<span lang="ce" aria-current="page">{esc(p["title"]["ce"])}</span>')
-        ents = [e for e in G if e['page'] == pid]
+        ents = words.for_page(compiled, pid, p)
         used = set()
         desc = (f'{p["title"]["ru"]}. Чеченский фольклор из сборника Ш.А. Джамбекова: '
                 'оригинал, переводы на русский и английский, слова для запоминания.')
